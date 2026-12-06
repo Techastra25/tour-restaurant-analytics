@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TOUR Restaurant – Business Analytics Dashboard</title>
+<style>
+:root{--bg:#fff;--card:#f5f6f8;--text:#1c1f23;--muted:#5d6670;--line:#e1e4e8;--c1:#1f3864;--c2:#e07a1f;--c3:#2a9d8f;--c4:#8a5cf6;--good:#1a9d5f;--bad:#d64545;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171a;--card:#1d2125;--text:#eceff2;--muted:#9aa4af;--line:#2c3238;--c1:#6ea8ff;--c2:#f0a050;--c3:#4fd1c0;--c4:#b794ff;--good:#4ade80;--bad:#ff7b7b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14171a;--card:#1d2125;--text:#eceff2;--muted:#9aa4af;--line:#2c3238;--c1:#6ea8ff;--c2:#f0a050;--c3:#4fd1c0;--c4:#b794ff;--good:#4ade80;--bad:#ff7b7b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:1.45rem;margin:.1rem 0}.sub{color:var(--muted);margin:0 0 10px}
+.note{background:var(--card);border-left:4px solid var(--c2);padding:8px 12px;border-radius:6px;font-size:.85rem;margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kpi,.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi b{display:block;font-size:1.3rem}.kpi span{color:var(--muted);font-size:.78rem}.good{color:var(--good)}.bad{color:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:12px;margin-bottom:12px}.wide{grid-column:1/-1}
+.card h2{font-size:.95rem;margin:0 0 8px}.box{position:relative;height:250px}.tall{height:300px}
+table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+.tw{overflow-x:auto}input[type=range]{width:100%}ul{margin:.3rem 0 0;padding-left:1.1rem}li{margin:.3rem 0}
+footer{color:var(--muted);font-size:.8rem;margin:10px 0 16px}
+</style></head><body><main>
+<h1>🍽️ T.O.U.R. – Taste Of Urban Rasoi</h1>
+<p class="sub">Business analytics dashboard · Kasia, Kushinagar · ★ 4.5 Google rating · Dec 2025 – Nov 2026</p>
+<div class="note"><b>Modeled data.</b> Built from TOUR’s printed menu and prices and the owner’s fixed costs. Daily volumes are modeled and calibrated to the owner’s estimate of about ₹9 lakh yearly profit. These are not billing records.</div>
+<section class="kpis" id="kpis"></section>
+<div class="grid">
+<div class="card"><h2>Monthly revenue and net profit</h2><div class="box"><canvas id="m"></canvas></div></div>
+<div class="card"><h2>Monthly cost breakdown (average)</h2><div class="box"><canvas id="e"></canvas></div></div>
+<div class="card wide"><h2>Daily profit and loss: last 60 days and 30-day outlook (lighter bars = forecast)</h2><div class="box tall"><canvas id="dl"></canvas></div></div>
+<div class="card"><h2>Top 10 items by revenue</h2><div class="box tall"><canvas id="it"></canvas></div></div>
+<div class="card"><h2>Revenue by category</h2><div class="box tall"><canvas id="ct"></canvas></div></div>
+<div class="card"><h2>Average profit by day of week</h2><div class="box"><canvas id="wk"></canvas></div></div>
+<div class="card"><h2>Revenue by channel</h2><div class="box"><canvas id="chn"></canvas></div></div>
+</div>
+<div class="grid">
+<div class="card"><h2>Monthly expenses</h2><div class="tw"><table id="tb"></table></div></div>
+<div class="card"><h2>What if? Customers per day</h2><input id="sl" type="range" min="25" max="120" step="1"><p id="sc"></p></div>
+</div>
+<div class="card"><h2>Key insights</h2><ul id="ins"></ul></div>
+<footer>Net profit = revenue − food cost − platform commission (Zomato 22%, Swiggy 20%, assumed) − packaging − staff, electricity and other fixed costs. Chef ₹21,000, waiters ₹15,000 each (2) and helper ₹12,000 are given by the owner. Built with Python, Pandas and Chart.js.</footer>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+const D={"months": ["2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "mrev": [328896.0, 328528.0, 292328.0, 293343.0, 294900.0, 303408.0, 270213.0, 259270.0, 285090.0, 273533.0, 311559.0, 342874.0], "mprofit": [91584.0, 91151.0, 71910.0, 72162.0, 72797.0, 77368.0, 59541.0, 53328.0, 66981.0, 61489.0, 82403.0, 99335.0], "d": {"dates": ["02 Oct", "03 Oct", "04 Oct", "05 Oct", "06 Oct", "07 Oct", "08 Oct", "09 Oct", "10 Oct", "11 Oct", "12 Oct", "13 Oct", "14 Oct", "15 Oct", "16 Oct", "17 Oct", "18 Oct", "19 Oct", "20 Oct", "21 Oct", "22 Oct", "23 Oct", "24 Oct", "25 Oct", "26 Oct", "27 Oct", "28 Oct", "29 Oct", "30 Oct", "31 Oct", "01 Nov", "02 Nov", "03 Nov", "04 Nov", "05 Nov", "06 Nov", "07 Nov", "08 Nov", "09 Nov", "10 Nov", "11 Nov", "12 Nov", "13 Nov", "14 Nov", "15 Nov", "16 Nov", "17 Nov", "18 Nov", "19 Nov", "20 Nov", "21 Nov", "22 Nov", "23 Nov", "24 Nov", "25 Nov", "26 Nov", "27 Nov", "28 Nov", "29 Nov", "30 Nov"], "rev": [11847.0, 11324.0, 13646.0, 9570.0, 8450.0, 7734.0, 9512.0, 9356.0, 12954.0, 11195.0, 6244.0, 7693.0, 12394.0, 6999.0, 10277.0, 12758.0, 11274.0, 9001.0, 9907.0, 10143.0, 10793.0, 9395.0, 11494.0, 9708.0, 5834.0, 8022.0, 9903.0, 8668.0, 11695.0, 11637.0, 14717.0, 9881.0, 8989.0, 10177.0, 12601.0, 12468.0, 15895.0, 13387.0, 6472.0, 11012.0, 11935.0, 9120.0, 10476.0, 14881.0, 13048.0, 9716.0, 12737.0, 12169.0, 10649.0, 11406.0, 13006.0, 11361.0, 11529.0, 8469.0, 9961.0, 10670.0, 12416.0, 12805.0, 11004.0, 9917.0], "profit": [3473.0, 3397.0, 4706.0, 2466.0, 1815.0, 1392.0, 2411.0, 2217.0, 4250.0, 3226.0, 632.0, 1381.0, 3979.0, 982.0, 2759.0, 4155.0, 3294.0, 2028.0, 2678.0, 2698.0, 3037.0, 2226.0, 3432.0, 2592.0, 289.0, 1465.0, 2593.0, 1952.0, 3517.0, 3536.0, 5102.0, 2457.0, 2063.0, 2627.0, 3904.0, 4070.0, 5644.0, 4286.0, 540.0, 3039.0, 3510.0, 2053.0, 2893.0, 5243.0, 4332.0, 2425.0, 4032.0, 3814.0, 2839.0, 3234.0, 4075.0, 3397.0, 3287.0, 1710.0, 2440.0, 2961.0, 3721.0, 4099.0, 3046.0, 2492.0]}, "f": {"dates": ["01 Dec", "02 Dec", "03 Dec", "04 Dec", "05 Dec", "06 Dec", "07 Dec", "08 Dec", "09 Dec", "10 Dec", "11 Dec", "12 Dec", "13 Dec", "14 Dec", "15 Dec", "16 Dec", "17 Dec", "18 Dec", "19 Dec", "20 Dec", "21 Dec", "22 Dec", "23 Dec", "24 Dec", "25 Dec", "26 Dec", "27 Dec", "28 Dec", "29 Dec", "30 Dec"], "rev": [9826.0, 10373.0, 10921.0, 12015.0, 13109.0, 13111.0, 9835.0, 9837.0, 10385.0, 10933.0, 12028.0, 13123.0, 13125.0, 9846.0, 9847.0, 10396.0, 10945.0, 12041.0, 13138.0, 13140.0, 9856.0, 9858.0, 10407.0, 10957.0, 12054.0, 13152.0, 13154.0, 9867.0, 9869.0, 10418.0], "profit": [2526.0, 2827.0, 3127.0, 3728.0, 4329.0, 4330.0, 2531.0, 2532.0, 2833.0, 3134.0, 3735.0, 4337.0, 4338.0, 2537.0, 2538.0, 2839.0, 3140.0, 3743.0, 4345.0, 4346.0, 2543.0, 2543.0, 2845.0, 3147.0, 3750.0, 4353.0, 4354.0, 2549.0, 2549.0, 2851.0]}, "exp": [["Grocery & Raw Materials", 817287], ["Meat & Eggs", 319318], ["Beverages & Dairy", 117546], ["Platform commission", 249442], ["Packaging", 112306], ["Chef", 252000], ["Waiters (2)", 360000], ["Helper", 144000], ["Electricity", 84000], ["Gas / LPG", 108000], ["Marketing", 36000], ["Maintenance", 36000], ["Water & Misc", 48000]], "items": [["Chocolate Coffee", 52650], ["TOUR Special Handi Chicken", 49500], ["TOUR Special Paneer", 49400], ["Cold Coffee (Ice Cream)", 45440], ["Butter Naan", 38970], ["Plain Naan", 37920], ["Cold Coffee (Ice)", 35760], ["Malabar Paratha (Lachcha)", 34960], ["Missi Roti", 34580], ["TOUR Special Rice", 32800]], "cats": [["Breakfast", 397625], ["Paneer Sabji", 390190], ["Chicken Main Course", 388120], ["Veg Sabji", 335080], ["Tea & Coffee", 244635], ["Roti & Paratha", 216908], ["Rice", 185310], ["Dal", 157270], ["Noodles", 122320], ["Snacks", 116350]], "wk": [1719, 2013, 2017, 2213, 2681, 3427, 3207], "wkl": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "ch": {"Dine-in": 1971168, "Takeaway": 430073, "Zomato": 645110, "Swiggy": 537591}, "ins": ["Over 12 months the model shows revenue of ₹35.8 L and net profit of ₹9.00 L (25.1% margin).", "Sat is the strongest day (avg profit ₹3,427) and Mon the weakest (₹1,719); 1 days end in a loss.", "Chocolate Coffee earns the most revenue; Breakfast is the biggest category (11% of sales).", "Zomato and Swiggy commissions cost ₹2.5 L a year (7.0% of revenue).", "Break-even is about 37 customers a day; the ₹9 L target needs about 68.", "Outlook for Dec 2026: expected profit ₹0.99 L, with 0 loss days."], "k": {"rev": 3583942, "profit": 900042, "cust": 68, "spend": 144, "loss": 1, "cpc": 78.85731605561567, "fixed": 1068000.0, "target": 900000, "best": "20 Jan 2026", "bestp": 5693, "fprofit": 99279}},K=D.k;let charts=[];
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const R=v=>"₹"+Math.round(v).toLocaleString("en-IN"),L=v=>"₹"+(v/1e5).toFixed(2)+" L",kf=v=>v/1000+"K";
+const mk=(id,c)=>charts.push(new Chart(document.getElementById(id),c));
+const sg=v=>v<0?"bad":"good";
+function tiles(){
+ const t=[["Revenue (12 months)",L(K.rev),""],["Net profit",L(K.profit),sg(K.profit)],["Target ₹9.00 L reached",(K.profit/K.target*100).toFixed(0)+"%",""],["Net margin",(K.profit/K.rev*100).toFixed(1)+"%",""],["Customers per day (avg)",K.cust,""],["Spend per customer",R(K.spend),""],["Break-even customers/day",Math.round(K.fixed/365/K.cpc),""],["Loss days",K.loss,K.loss?"bad":"good"],["Best day: "+K.best,R(K.bestp),"good"],["Dec 2026 outlook",L(K.fprofit),sg(K.fprofit)]];
+ document.getElementById("kpis").innerHTML=t.map(x=>`<div class="kpi"><b class="${x[2]}">${x[1]}</b><span>${x[0]}</span></div>`).join("");
+}
+function table(){
+ const rv=K.rev;let h="<tr><th>Item</th><th>Per month</th><th>% of sales</th></tr>";
+ D.exp.forEach(e=>h+=`<tr><td>${e[0]}</td><td>${R(e[1]/12)}</td><td>${(e[1]/rv*100).toFixed(1)}%</td></tr>`);
+ const te=D.exp.reduce((a,e)=>a+e[1],0);
+ h+=`<tr><th>Total expenses</th><th>${R(te/12)}</th><th>${(te/rv*100).toFixed(1)}%</th></tr><tr><th>Net profit</th><th class="${sg(K.profit)}">${R(K.profit/12)}</th><th>${(K.profit/rv*100).toFixed(1)}%</th></tr>`;
+ document.getElementById("tb").innerHTML=h;
+}
+function scen(){
+ const s=document.getElementById("sl"),p=s.value*365*K.cpc-K.fixed;
+ document.getElementById("sc").innerHTML=`At <b>${s.value}</b> customers a day, yearly net profit is <b class="${sg(p)}">${p<0?"−":""}${L(Math.abs(p))}</b>.<br>Break-even: <b>${Math.round(K.fixed/365/K.cpc)}</b> customers a day. For ₹9 L: <b>${Math.round((K.target+K.fixed)/365/K.cpc)}</b>.`;
+}
+function draw(){
+ charts.forEach(c=>c.destroy());charts=[];
+ const c1=css("--c1"),c2=css("--c2"),c3=css("--c3"),c4=css("--c4"),g=css("--good"),b=css("--bad");
+ Chart.defaults.color=css("--muted");Chart.defaults.borderColor=css("--line");
+ const o={maintainAspectRatio:false};
+ mk("m",{type:"bar",data:{labels:D.months,datasets:[{type:"bar",label:"Revenue",data:D.mrev,backgroundColor:c1},{type:"line",label:"Net profit",data:D.mprofit,borderColor:g,backgroundColor:g,tension:.3}]},options:{...o,scales:{y:{ticks:{callback:kf}}}}});
+ const pal=D.exp.map((_,i)=>`hsl(${i*360/D.exp.length} 55% 55%)`);
+ mk("e",{type:"doughnut",data:{labels:D.exp.map(e=>e[0]),datasets:[{data:D.exp.map(e=>Math.round(e[1]/12)),backgroundColor:pal,borderColor:css("--card")}]},options:{...o,plugins:{legend:{position:"right",labels:{boxWidth:10,font:{size:10}}}}}});
+ const n1=D.d.dates.length,n2=D.f.dates.length,pad=a=>Array(a).fill(null);
+ const col=(a)=>a.map(v=>v<0?b:g);
+ mk("dl",{type:"bar",data:{labels:[...D.d.dates,...D.f.dates],datasets:[
+  {type:"bar",label:"Profit / loss (model)",data:[...D.d.profit,...pad(n2)],backgroundColor:col(D.d.profit)},
+  {type:"bar",label:"Profit / loss (forecast)",data:[...pad(n1),...D.f.profit],backgroundColor:col(D.f.profit).map(c=>c+"77")},
+  {type:"line",label:"Revenue",data:[...D.d.rev,...D.f.rev],borderColor:c2,backgroundColor:c2,pointRadius:0,tension:.25}]},
+  options:{...o,scales:{y:{ticks:{callback:kf}},x:{ticks:{maxTicksLimit:10}}}}});
+ mk("it",{type:"bar",data:{labels:D.items.map(x=>x[0]),datasets:[{label:"Revenue",data:D.items.map(x=>x[1]),backgroundColor:c3}]},options:{...o,indexAxis:"y",plugins:{legend:{display:false}},scales:{x:{ticks:{callback:kf}},y:{ticks:{font:{size:10}}}}}});
+ mk("ct",{type:"bar",data:{labels:D.cats.map(x=>x[0]),datasets:[{label:"Revenue",data:D.cats.map(x=>x[1]),backgroundColor:c4}]},options:{...o,indexAxis:"y",plugins:{legend:{display:false}},scales:{x:{ticks:{callback:kf}},y:{ticks:{font:{size:10}}}}}});
+ mk("wk",{type:"bar",data:{labels:D.wkl,datasets:[{label:"Avg profit per day",data:D.wk,backgroundColor:col(D.wk)}]},options:{...o,plugins:{legend:{display:false}}}});
+ const cn=Object.keys(D.ch);
+ mk("chn",{type:"doughnut",data:{labels:cn,datasets:[{data:cn.map(k=>D.ch[k]),backgroundColor:[c1,c3,c2,c4],borderColor:css("--card")}]},options:o});
+}
+document.getElementById("ins").innerHTML=D.ins.map(t=>`<li>${t}</li>`).join("");
+const sl=document.getElementById("sl");sl.value=K.cust;sl.oninput=scen;
+tiles();table();scen();draw();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",draw);
+</script></body></html>
