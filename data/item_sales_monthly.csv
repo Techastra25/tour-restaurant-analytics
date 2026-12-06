@@ -1,0 +1,2605 @@
+item,month,qty,category,price,revenue
+Aloo Puri (4 Pc),2025-12,39,Breakfast,50,1950
+Aloo Puri (4 Pc),2026-01,56,Breakfast,50,2800
+Aloo Puri (4 Pc),2026-02,23,Breakfast,50,1150
+Aloo Puri (4 Pc),2026-03,31,Breakfast,50,1550
+Aloo Puri (4 Pc),2026-04,39,Breakfast,50,1950
+Aloo Puri (4 Pc),2026-05,38,Breakfast,50,1900
+Aloo Puri (4 Pc),2026-06,21,Breakfast,50,1050
+Aloo Puri (4 Pc),2026-07,30,Breakfast,50,1500
+Aloo Puri (4 Pc),2026-08,27,Breakfast,50,1350
+Aloo Puri (4 Pc),2026-09,44,Breakfast,50,2200
+Aloo Puri (4 Pc),2026-10,31,Breakfast,50,1550
+Aloo Puri (4 Pc),2026-11,42,Breakfast,50,2100
+Chole Puri (4 Pc),2025-12,30,Breakfast,60,1800
+Chole Puri (4 Pc),2026-01,38,Breakfast,60,2280
+Chole Puri (4 Pc),2026-02,38,Breakfast,60,2280
+Chole Puri (4 Pc),2026-03,35,Breakfast,60,2100
+Chole Puri (4 Pc),2026-04,33,Breakfast,60,1980
+Chole Puri (4 Pc),2026-05,37,Breakfast,60,2220
+Chole Puri (4 Pc),2026-06,31,Breakfast,60,1860
+Chole Puri (4 Pc),2026-07,29,Breakfast,60,1740
+Chole Puri (4 Pc),2026-08,29,Breakfast,60,1740
+Chole Puri (4 Pc),2026-09,37,Breakfast,60,2220
+Chole Puri (4 Pc),2026-10,25,Breakfast,60,1500
+Chole Puri (4 Pc),2026-11,30,Breakfast,60,1800
+Chole Bhature (2 Pc),2025-12,36,Breakfast,60,2160
+Chole Bhature (2 Pc),2026-01,41,Breakfast,60,2460
+Chole Bhature (2 Pc),2026-02,35,Breakfast,60,2100
+Chole Bhature (2 Pc),2026-03,21,Breakfast,60,1260
+Chole Bhature (2 Pc),2026-04,32,Breakfast,60,1920
+Chole Bhature (2 Pc),2026-05,31,Breakfast,60,1860
+Chole Bhature (2 Pc),2026-06,45,Breakfast,60,2700
+Chole Bhature (2 Pc),2026-07,41,Breakfast,60,2460
+Chole Bhature (2 Pc),2026-08,23,Breakfast,60,1380
+Chole Bhature (2 Pc),2026-09,28,Breakfast,60,1680
+Chole Bhature (2 Pc),2026-10,28,Breakfast,60,1680
+Chole Bhature (2 Pc),2026-11,52,Breakfast,60,3120
+Aloo Paratha,2025-12,47,Breakfast,40,1880
+Aloo Paratha,2026-01,40,Breakfast,40,1600
+Aloo Paratha,2026-02,33,Breakfast,40,1320
+Aloo Paratha,2026-03,33,Breakfast,40,1320
+Aloo Paratha,2026-04,41,Breakfast,40,1640
+Aloo Paratha,2026-05,39,Breakfast,40,1560
+Aloo Paratha,2026-06,36,Breakfast,40,1440
+Aloo Paratha,2026-07,36,Breakfast,40,1440
+Aloo Paratha,2026-08,49,Breakfast,40,1960
+Aloo Paratha,2026-09,30,Breakfast,40,1200
+Aloo Paratha,2026-10,41,Breakfast,40,1640
+Aloo Paratha,2026-11,42,Breakfast,40,1680
+Aloo Pyaz Paratha,2025-12,31,Breakfast,45,1395
+Aloo Pyaz Paratha,2026-01,26,Breakfast,45,1170
+Aloo Pyaz Paratha,2026-02,38,Breakfast,45,1710
+Aloo Pyaz Paratha,2026-03,33,Breakfast,45,1485
+Aloo Pyaz Paratha,2026-04,24,Breakfast,45,1080
+Aloo Pyaz Paratha,2026-05,24,Breakfast,45,1080
+Aloo Pyaz Paratha,2026-06,43,Breakfast,45,1935
+Aloo Pyaz Paratha,2026-07,34,Breakfast,45,1530
+Aloo Pyaz Paratha,2026-08,34,Breakfast,45,1530
+Aloo Pyaz Paratha,2026-09,36,Breakfast,45,1620
+Aloo Pyaz Paratha,2026-10,44,Breakfast,45,1980
+Aloo Pyaz Paratha,2026-11,35,Breakfast,45,1575
+Gobhi Paratha,2025-12,43,Breakfast,50,2150
+Gobhi Paratha,2026-01,37,Breakfast,50,1850
+Gobhi Paratha,2026-02,26,Breakfast,50,1300
+Gobhi Paratha,2026-03,25,Breakfast,50,1250
+Gobhi Paratha,2026-04,27,Breakfast,50,1350
+Gobhi Paratha,2026-05,33,Breakfast,50,1650
+Gobhi Paratha,2026-06,34,Breakfast,50,1700
+Gobhi Paratha,2026-07,35,Breakfast,50,1750
+Gobhi Paratha,2026-08,36,Breakfast,50,1800
+Gobhi Paratha,2026-09,33,Breakfast,50,1650
+Gobhi Paratha,2026-10,38,Breakfast,50,1900
+Gobhi Paratha,2026-11,40,Breakfast,50,2000
+Mix Paratha,2025-12,29,Breakfast,60,1740
+Mix Paratha,2026-01,43,Breakfast,60,2580
+Mix Paratha,2026-02,31,Breakfast,60,1860
+Mix Paratha,2026-03,26,Breakfast,60,1560
+Mix Paratha,2026-04,30,Breakfast,60,1800
+Mix Paratha,2026-05,24,Breakfast,60,1440
+Mix Paratha,2026-06,29,Breakfast,60,1740
+Mix Paratha,2026-07,24,Breakfast,60,1440
+Mix Paratha,2026-08,40,Breakfast,60,2400
+Mix Paratha,2026-09,33,Breakfast,60,1980
+Mix Paratha,2026-10,27,Breakfast,60,1620
+Mix Paratha,2026-11,38,Breakfast,60,2280
+Paneer Paratha,2025-12,33,Breakfast,70,2310
+Paneer Paratha,2026-01,31,Breakfast,70,2170
+Paneer Paratha,2026-02,31,Breakfast,70,2170
+Paneer Paratha,2026-03,27,Breakfast,70,1890
+Paneer Paratha,2026-04,32,Breakfast,70,2240
+Paneer Paratha,2026-05,26,Breakfast,70,1820
+Paneer Paratha,2026-06,17,Breakfast,70,1190
+Paneer Paratha,2026-07,19,Breakfast,70,1330
+Paneer Paratha,2026-08,32,Breakfast,70,2240
+Paneer Paratha,2026-09,27,Breakfast,70,1890
+Paneer Paratha,2026-10,27,Breakfast,70,1890
+Paneer Paratha,2026-11,43,Breakfast,70,3010
+Poha,2025-12,49,Breakfast,40,1960
+Poha,2026-01,46,Breakfast,40,1840
+Poha,2026-02,48,Breakfast,40,1920
+Poha,2026-03,43,Breakfast,40,1720
+Poha,2026-04,45,Breakfast,40,1800
+Poha,2026-05,39,Breakfast,40,1560
+Poha,2026-06,38,Breakfast,40,1520
+Poha,2026-07,37,Breakfast,40,1480
+Poha,2026-08,35,Breakfast,40,1400
+Poha,2026-09,38,Breakfast,40,1520
+Poha,2026-10,47,Breakfast,40,1880
+Poha,2026-11,45,Breakfast,40,1800
+Upma,2025-12,42,Breakfast,50,2100
+Upma,2026-01,40,Breakfast,50,2000
+Upma,2026-02,38,Breakfast,50,1900
+Upma,2026-03,45,Breakfast,50,2250
+Upma,2026-04,31,Breakfast,50,1550
+Upma,2026-05,28,Breakfast,50,1400
+Upma,2026-06,31,Breakfast,50,1550
+Upma,2026-07,31,Breakfast,50,1550
+Upma,2026-08,32,Breakfast,50,1600
+Upma,2026-09,28,Breakfast,50,1400
+Upma,2026-10,25,Breakfast,50,1250
+Upma,2026-11,43,Breakfast,50,2150
+Bun Maska,2025-12,49,Breakfast,25,1225
+Bun Maska,2026-01,56,Breakfast,25,1400
+Bun Maska,2026-02,48,Breakfast,25,1200
+Bun Maska,2026-03,56,Breakfast,25,1400
+Bun Maska,2026-04,43,Breakfast,25,1075
+Bun Maska,2026-05,54,Breakfast,25,1350
+Bun Maska,2026-06,44,Breakfast,25,1100
+Bun Maska,2026-07,40,Breakfast,25,1000
+Bun Maska,2026-08,42,Breakfast,25,1050
+Bun Maska,2026-09,36,Breakfast,25,900
+Bun Maska,2026-10,45,Breakfast,25,1125
+Bun Maska,2026-11,55,Breakfast,25,1375
+Bun Maska Jam,2025-12,54,Breakfast,30,1620
+Bun Maska Jam,2026-01,37,Breakfast,30,1110
+Bun Maska Jam,2026-02,46,Breakfast,30,1380
+Bun Maska Jam,2026-03,37,Breakfast,30,1110
+Bun Maska Jam,2026-04,40,Breakfast,30,1200
+Bun Maska Jam,2026-05,45,Breakfast,30,1350
+Bun Maska Jam,2026-06,38,Breakfast,30,1140
+Bun Maska Jam,2026-07,28,Breakfast,30,840
+Bun Maska Jam,2026-08,31,Breakfast,30,930
+Bun Maska Jam,2026-09,38,Breakfast,30,1140
+Bun Maska Jam,2026-10,50,Breakfast,30,1500
+Bun Maska Jam,2026-11,66,Breakfast,30,1980
+Bread Toast (2 Pc),2025-12,49,Breakfast,25,1225
+Bread Toast (2 Pc),2026-01,56,Breakfast,25,1400
+Bread Toast (2 Pc),2026-02,39,Breakfast,25,975
+Bread Toast (2 Pc),2026-03,45,Breakfast,25,1125
+Bread Toast (2 Pc),2026-04,39,Breakfast,25,975
+Bread Toast (2 Pc),2026-05,40,Breakfast,25,1000
+Bread Toast (2 Pc),2026-06,42,Breakfast,25,1050
+Bread Toast (2 Pc),2026-07,36,Breakfast,25,900
+Bread Toast (2 Pc),2026-08,45,Breakfast,25,1125
+Bread Toast (2 Pc),2026-09,37,Breakfast,25,925
+Bread Toast (2 Pc),2026-10,47,Breakfast,25,1175
+Bread Toast (2 Pc),2026-11,60,Breakfast,25,1500
+Bread Toast Jam (2 Pc),2025-12,56,Breakfast,30,1680
+Bread Toast Jam (2 Pc),2026-01,50,Breakfast,30,1500
+Bread Toast Jam (2 Pc),2026-02,44,Breakfast,30,1320
+Bread Toast Jam (2 Pc),2026-03,51,Breakfast,30,1530
+Bread Toast Jam (2 Pc),2026-04,47,Breakfast,30,1410
+Bread Toast Jam (2 Pc),2026-05,35,Breakfast,30,1050
+Bread Toast Jam (2 Pc),2026-06,46,Breakfast,30,1380
+Bread Toast Jam (2 Pc),2026-07,39,Breakfast,30,1170
+Bread Toast Jam (2 Pc),2026-08,48,Breakfast,30,1440
+Bread Toast Jam (2 Pc),2026-09,36,Breakfast,30,1080
+Bread Toast Jam (2 Pc),2026-10,54,Breakfast,30,1620
+Bread Toast Jam (2 Pc),2026-11,45,Breakfast,30,1350
+Veg Sandwich,2025-12,34,Breakfast,50,1700
+Veg Sandwich,2026-01,39,Breakfast,50,1950
+Veg Sandwich,2026-02,36,Breakfast,50,1800
+Veg Sandwich,2026-03,38,Breakfast,50,1900
+Veg Sandwich,2026-04,42,Breakfast,50,2100
+Veg Sandwich,2026-05,39,Breakfast,50,1950
+Veg Sandwich,2026-06,37,Breakfast,50,1850
+Veg Sandwich,2026-07,28,Breakfast,50,1400
+Veg Sandwich,2026-08,33,Breakfast,50,1650
+Veg Sandwich,2026-09,31,Breakfast,50,1550
+Veg Sandwich,2026-10,28,Breakfast,50,1400
+Veg Sandwich,2026-11,41,Breakfast,50,2050
+Veg Grilled Sandwich,2025-12,20,Breakfast,70,1400
+Veg Grilled Sandwich,2026-01,30,Breakfast,70,2100
+Veg Grilled Sandwich,2026-02,41,Breakfast,70,2870
+Veg Grilled Sandwich,2026-03,24,Breakfast,70,1680
+Veg Grilled Sandwich,2026-04,30,Breakfast,70,2100
+Veg Grilled Sandwich,2026-05,28,Breakfast,70,1960
+Veg Grilled Sandwich,2026-06,36,Breakfast,70,2520
+Veg Grilled Sandwich,2026-07,35,Breakfast,70,2450
+Veg Grilled Sandwich,2026-08,34,Breakfast,70,2380
+Veg Grilled Sandwich,2026-09,26,Breakfast,70,1820
+Veg Grilled Sandwich,2026-10,31,Breakfast,70,2170
+Veg Grilled Sandwich,2026-11,22,Breakfast,70,1540
+Paneer Grilled Sandwich,2025-12,34,Breakfast,90,3060
+Paneer Grilled Sandwich,2026-01,36,Breakfast,90,3240
+Paneer Grilled Sandwich,2026-02,25,Breakfast,90,2250
+Paneer Grilled Sandwich,2026-03,23,Breakfast,90,2070
+Paneer Grilled Sandwich,2026-04,29,Breakfast,90,2610
+Paneer Grilled Sandwich,2026-05,31,Breakfast,90,2790
+Paneer Grilled Sandwich,2026-06,21,Breakfast,90,1890
+Paneer Grilled Sandwich,2026-07,20,Breakfast,90,1800
+Paneer Grilled Sandwich,2026-08,17,Breakfast,90,1530
+Paneer Grilled Sandwich,2026-09,31,Breakfast,90,2790
+Paneer Grilled Sandwich,2026-10,30,Breakfast,90,2700
+Paneer Grilled Sandwich,2026-11,26,Breakfast,90,2340
+Chicken Sandwich,2025-12,39,Breakfast,100,3900
+Chicken Sandwich,2026-01,35,Breakfast,100,3500
+Chicken Sandwich,2026-02,20,Breakfast,100,2000
+Chicken Sandwich,2026-03,18,Breakfast,100,1800
+Chicken Sandwich,2026-04,23,Breakfast,100,2300
+Chicken Sandwich,2026-05,17,Breakfast,100,1700
+Chicken Sandwich,2026-06,21,Breakfast,100,2100
+Chicken Sandwich,2026-07,23,Breakfast,100,2300
+Chicken Sandwich,2026-08,29,Breakfast,100,2900
+Chicken Sandwich,2026-09,16,Breakfast,100,1600
+Chicken Sandwich,2026-10,30,Breakfast,100,3000
+Chicken Sandwich,2026-11,18,Breakfast,100,1800
+Bread Omelette,2025-12,35,Breakfast,50,1750
+Bread Omelette,2026-01,44,Breakfast,50,2200
+Bread Omelette,2026-02,35,Breakfast,50,1750
+Bread Omelette,2026-03,39,Breakfast,50,1950
+Bread Omelette,2026-04,26,Breakfast,50,1300
+Bread Omelette,2026-05,27,Breakfast,50,1350
+Bread Omelette,2026-06,23,Breakfast,50,1150
+Bread Omelette,2026-07,32,Breakfast,50,1600
+Bread Omelette,2026-08,28,Breakfast,50,1400
+Bread Omelette,2026-09,31,Breakfast,50,1550
+Bread Omelette,2026-10,40,Breakfast,50,2000
+Bread Omelette,2026-11,36,Breakfast,50,1800
+Tea,2025-12,114,Tea & Coffee,15,1710
+Tea,2026-01,103,Tea & Coffee,15,1545
+Tea,2026-02,101,Tea & Coffee,15,1515
+Tea,2026-03,75,Tea & Coffee,15,1125
+Tea,2026-04,98,Tea & Coffee,15,1470
+Tea,2026-05,96,Tea & Coffee,15,1440
+Tea,2026-06,68,Tea & Coffee,15,1020
+Tea,2026-07,85,Tea & Coffee,15,1275
+Tea,2026-08,93,Tea & Coffee,15,1395
+Tea,2026-09,75,Tea & Coffee,15,1125
+Tea,2026-10,109,Tea & Coffee,15,1635
+Tea,2026-11,108,Tea & Coffee,15,1620
+Black Tea,2025-12,101,Tea & Coffee,15,1515
+Black Tea,2026-01,115,Tea & Coffee,15,1725
+Black Tea,2026-02,81,Tea & Coffee,15,1215
+Black Tea,2026-03,107,Tea & Coffee,15,1605
+Black Tea,2026-04,84,Tea & Coffee,15,1260
+Black Tea,2026-05,101,Tea & Coffee,15,1515
+Black Tea,2026-06,97,Tea & Coffee,15,1455
+Black Tea,2026-07,74,Tea & Coffee,15,1110
+Black Tea,2026-08,89,Tea & Coffee,15,1335
+Black Tea,2026-09,89,Tea & Coffee,15,1335
+Black Tea,2026-10,117,Tea & Coffee,15,1755
+Black Tea,2026-11,105,Tea & Coffee,15,1575
+Masala Tea,2025-12,94,Tea & Coffee,20,1880
+Masala Tea,2026-01,94,Tea & Coffee,20,1880
+Masala Tea,2026-02,69,Tea & Coffee,20,1380
+Masala Tea,2026-03,91,Tea & Coffee,20,1820
+Masala Tea,2026-04,72,Tea & Coffee,20,1440
+Masala Tea,2026-05,86,Tea & Coffee,20,1720
+Masala Tea,2026-06,95,Tea & Coffee,20,1900
+Masala Tea,2026-07,57,Tea & Coffee,20,1140
+Masala Tea,2026-08,89,Tea & Coffee,20,1780
+Masala Tea,2026-09,68,Tea & Coffee,20,1360
+Masala Tea,2026-10,81,Tea & Coffee,20,1620
+Masala Tea,2026-11,101,Tea & Coffee,20,2020
+Lemon Tea,2025-12,106,Tea & Coffee,15,1590
+Lemon Tea,2026-01,126,Tea & Coffee,15,1890
+Lemon Tea,2026-02,100,Tea & Coffee,15,1500
+Lemon Tea,2026-03,88,Tea & Coffee,15,1320
+Lemon Tea,2026-04,89,Tea & Coffee,15,1335
+Lemon Tea,2026-05,107,Tea & Coffee,15,1605
+Lemon Tea,2026-06,94,Tea & Coffee,15,1410
+Lemon Tea,2026-07,56,Tea & Coffee,15,840
+Lemon Tea,2026-08,81,Tea & Coffee,15,1215
+Lemon Tea,2026-09,85,Tea & Coffee,15,1275
+Lemon Tea,2026-10,98,Tea & Coffee,15,1470
+Lemon Tea,2026-11,108,Tea & Coffee,15,1620
+Green Tea,2025-12,98,Tea & Coffee,20,1960
+Green Tea,2026-01,86,Tea & Coffee,20,1720
+Green Tea,2026-02,76,Tea & Coffee,20,1520
+Green Tea,2026-03,86,Tea & Coffee,20,1720
+Green Tea,2026-04,75,Tea & Coffee,20,1500
+Green Tea,2026-05,66,Tea & Coffee,20,1320
+Green Tea,2026-06,79,Tea & Coffee,20,1580
+Green Tea,2026-07,74,Tea & Coffee,20,1480
+Green Tea,2026-08,85,Tea & Coffee,20,1700
+Green Tea,2026-09,81,Tea & Coffee,20,1620
+Green Tea,2026-10,91,Tea & Coffee,20,1820
+Green Tea,2026-11,97,Tea & Coffee,20,1940
+Hot Coffee,2025-12,78,Tea & Coffee,20,1560
+Hot Coffee,2026-01,87,Tea & Coffee,20,1740
+Hot Coffee,2026-02,96,Tea & Coffee,20,1920
+Hot Coffee,2026-03,90,Tea & Coffee,20,1800
+Hot Coffee,2026-04,81,Tea & Coffee,20,1620
+Hot Coffee,2026-05,74,Tea & Coffee,20,1480
+Hot Coffee,2026-06,80,Tea & Coffee,20,1600
+Hot Coffee,2026-07,63,Tea & Coffee,20,1260
+Hot Coffee,2026-08,76,Tea & Coffee,20,1520
+Hot Coffee,2026-09,76,Tea & Coffee,20,1520
+Hot Coffee,2026-10,83,Tea & Coffee,20,1660
+Hot Coffee,2026-11,97,Tea & Coffee,20,1940
+Cold Coffee (Ice),2025-12,52,Tea & Coffee,60,3120
+Cold Coffee (Ice),2026-01,53,Tea & Coffee,60,3180
+Cold Coffee (Ice),2026-02,50,Tea & Coffee,60,3000
+Cold Coffee (Ice),2026-03,61,Tea & Coffee,60,3660
+Cold Coffee (Ice),2026-04,50,Tea & Coffee,60,3000
+Cold Coffee (Ice),2026-05,50,Tea & Coffee,60,3000
+Cold Coffee (Ice),2026-06,31,Tea & Coffee,60,1860
+Cold Coffee (Ice),2026-07,36,Tea & Coffee,60,2160
+Cold Coffee (Ice),2026-08,56,Tea & Coffee,60,3360
+Cold Coffee (Ice),2026-09,43,Tea & Coffee,60,2580
+Cold Coffee (Ice),2026-10,52,Tea & Coffee,60,3120
+Cold Coffee (Ice),2026-11,62,Tea & Coffee,60,3720
+Cold Coffee (Ice Cream),2025-12,48,Tea & Coffee,80,3840
+Cold Coffee (Ice Cream),2026-01,63,Tea & Coffee,80,5040
+Cold Coffee (Ice Cream),2026-02,39,Tea & Coffee,80,3120
+Cold Coffee (Ice Cream),2026-03,58,Tea & Coffee,80,4640
+Cold Coffee (Ice Cream),2026-04,56,Tea & Coffee,80,4480
+Cold Coffee (Ice Cream),2026-05,37,Tea & Coffee,80,2960
+Cold Coffee (Ice Cream),2026-06,33,Tea & Coffee,80,2640
+Cold Coffee (Ice Cream),2026-07,42,Tea & Coffee,80,3360
+Cold Coffee (Ice Cream),2026-08,36,Tea & Coffee,80,2880
+Cold Coffee (Ice Cream),2026-09,40,Tea & Coffee,80,3200
+Cold Coffee (Ice Cream),2026-10,68,Tea & Coffee,80,5440
+Cold Coffee (Ice Cream),2026-11,48,Tea & Coffee,80,3840
+Chocolate Coffee,2025-12,47,Tea & Coffee,90,4230
+Chocolate Coffee,2026-01,50,Tea & Coffee,90,4500
+Chocolate Coffee,2026-02,46,Tea & Coffee,90,4140
+Chocolate Coffee,2026-03,51,Tea & Coffee,90,4590
+Chocolate Coffee,2026-04,53,Tea & Coffee,90,4770
+Chocolate Coffee,2026-05,50,Tea & Coffee,90,4500
+Chocolate Coffee,2026-06,47,Tea & Coffee,90,4230
+Chocolate Coffee,2026-07,36,Tea & Coffee,90,3240
+Chocolate Coffee,2026-08,50,Tea & Coffee,90,4500
+Chocolate Coffee,2026-09,38,Tea & Coffee,90,3420
+Chocolate Coffee,2026-10,57,Tea & Coffee,90,5130
+Chocolate Coffee,2026-11,60,Tea & Coffee,90,5400
+Banana Shake,2025-12,20,Shakes,50,1000
+Banana Shake,2026-01,26,Shakes,50,1300
+Banana Shake,2026-02,21,Shakes,50,1050
+Banana Shake,2026-03,17,Shakes,50,850
+Banana Shake,2026-04,17,Shakes,50,850
+Banana Shake,2026-05,21,Shakes,50,1050
+Banana Shake,2026-06,19,Shakes,50,950
+Banana Shake,2026-07,21,Shakes,50,1050
+Banana Shake,2026-08,22,Shakes,50,1100
+Banana Shake,2026-09,22,Shakes,50,1100
+Banana Shake,2026-10,22,Shakes,50,1100
+Banana Shake,2026-11,24,Shakes,50,1200
+Strawberry Shake,2025-12,18,Shakes,60,1080
+Strawberry Shake,2026-01,24,Shakes,60,1440
+Strawberry Shake,2026-02,18,Shakes,60,1080
+Strawberry Shake,2026-03,16,Shakes,60,960
+Strawberry Shake,2026-04,15,Shakes,60,900
+Strawberry Shake,2026-05,16,Shakes,60,960
+Strawberry Shake,2026-06,20,Shakes,60,1200
+Strawberry Shake,2026-07,17,Shakes,60,1020
+Strawberry Shake,2026-08,12,Shakes,60,720
+Strawberry Shake,2026-09,25,Shakes,60,1500
+Strawberry Shake,2026-10,20,Shakes,60,1200
+Strawberry Shake,2026-11,24,Shakes,60,1440
+Mango Shake,2025-12,22,Shakes,60,1320
+Mango Shake,2026-01,16,Shakes,60,960
+Mango Shake,2026-02,20,Shakes,60,1200
+Mango Shake,2026-03,19,Shakes,60,1140
+Mango Shake,2026-04,18,Shakes,60,1080
+Mango Shake,2026-05,19,Shakes,60,1140
+Mango Shake,2026-06,11,Shakes,60,660
+Mango Shake,2026-07,12,Shakes,60,720
+Mango Shake,2026-08,14,Shakes,60,840
+Mango Shake,2026-09,21,Shakes,60,1260
+Mango Shake,2026-10,28,Shakes,60,1680
+Mango Shake,2026-11,21,Shakes,60,1260
+Chocolate Shake,2025-12,25,Shakes,70,1750
+Chocolate Shake,2026-01,20,Shakes,70,1400
+Chocolate Shake,2026-02,11,Shakes,70,770
+Chocolate Shake,2026-03,18,Shakes,70,1260
+Chocolate Shake,2026-04,14,Shakes,70,980
+Chocolate Shake,2026-05,26,Shakes,70,1820
+Chocolate Shake,2026-06,15,Shakes,70,1050
+Chocolate Shake,2026-07,16,Shakes,70,1120
+Chocolate Shake,2026-08,18,Shakes,70,1260
+Chocolate Shake,2026-09,15,Shakes,70,1050
+Chocolate Shake,2026-10,18,Shakes,70,1260
+Chocolate Shake,2026-11,25,Shakes,70,1750
+Oreo Shake,2025-12,20,Shakes,80,1600
+Oreo Shake,2026-01,19,Shakes,80,1520
+Oreo Shake,2026-02,14,Shakes,80,1120
+Oreo Shake,2026-03,13,Shakes,80,1040
+Oreo Shake,2026-04,11,Shakes,80,880
+Oreo Shake,2026-05,18,Shakes,80,1440
+Oreo Shake,2026-06,25,Shakes,80,2000
+Oreo Shake,2026-07,11,Shakes,80,880
+Oreo Shake,2026-08,11,Shakes,80,880
+Oreo Shake,2026-09,17,Shakes,80,1360
+Oreo Shake,2026-10,13,Shakes,80,1040
+Oreo Shake,2026-11,20,Shakes,80,1600
+Orange Juice,2025-12,11,Juices,50,550
+Orange Juice,2026-01,15,Juices,50,750
+Orange Juice,2026-02,13,Juices,50,650
+Orange Juice,2026-03,12,Juices,50,600
+Orange Juice,2026-04,16,Juices,50,800
+Orange Juice,2026-05,15,Juices,50,750
+Orange Juice,2026-06,5,Juices,50,250
+Orange Juice,2026-07,10,Juices,50,500
+Orange Juice,2026-08,4,Juices,50,200
+Orange Juice,2026-09,7,Juices,50,350
+Orange Juice,2026-10,14,Juices,50,700
+Orange Juice,2026-11,11,Juices,50,550
+Pineapple Juice,2025-12,9,Juices,50,450
+Pineapple Juice,2026-01,9,Juices,50,450
+Pineapple Juice,2026-02,13,Juices,50,650
+Pineapple Juice,2026-03,7,Juices,50,350
+Pineapple Juice,2026-04,16,Juices,50,800
+Pineapple Juice,2026-05,7,Juices,50,350
+Pineapple Juice,2026-06,11,Juices,50,550
+Pineapple Juice,2026-07,11,Juices,50,550
+Pineapple Juice,2026-08,16,Juices,50,800
+Pineapple Juice,2026-09,8,Juices,50,400
+Pineapple Juice,2026-10,13,Juices,50,650
+Pineapple Juice,2026-11,12,Juices,50,600
+Apple Juice,2025-12,9,Juices,60,540
+Apple Juice,2026-01,14,Juices,60,840
+Apple Juice,2026-02,11,Juices,60,660
+Apple Juice,2026-03,11,Juices,60,660
+Apple Juice,2026-04,11,Juices,60,660
+Apple Juice,2026-05,9,Juices,60,540
+Apple Juice,2026-06,11,Juices,60,660
+Apple Juice,2026-07,10,Juices,60,600
+Apple Juice,2026-08,7,Juices,60,420
+Apple Juice,2026-09,10,Juices,60,600
+Apple Juice,2026-10,13,Juices,60,780
+Apple Juice,2026-11,15,Juices,60,900
+Mixed Fruit Juice,2025-12,16,Juices,60,960
+Mixed Fruit Juice,2026-01,10,Juices,60,600
+Mixed Fruit Juice,2026-02,10,Juices,60,600
+Mixed Fruit Juice,2026-03,16,Juices,60,960
+Mixed Fruit Juice,2026-04,10,Juices,60,600
+Mixed Fruit Juice,2026-05,12,Juices,60,720
+Mixed Fruit Juice,2026-06,15,Juices,60,900
+Mixed Fruit Juice,2026-07,10,Juices,60,600
+Mixed Fruit Juice,2026-08,17,Juices,60,1020
+Mixed Fruit Juice,2026-09,13,Juices,60,780
+Mixed Fruit Juice,2026-10,13,Juices,60,780
+Mixed Fruit Juice,2026-11,13,Juices,60,780
+Pomegranate Juice,2025-12,7,Juices,60,420
+Pomegranate Juice,2026-01,16,Juices,60,960
+Pomegranate Juice,2026-02,4,Juices,60,240
+Pomegranate Juice,2026-03,14,Juices,60,840
+Pomegranate Juice,2026-04,13,Juices,60,780
+Pomegranate Juice,2026-05,2,Juices,60,120
+Pomegranate Juice,2026-06,7,Juices,60,420
+Pomegranate Juice,2026-07,15,Juices,60,900
+Pomegranate Juice,2026-08,9,Juices,60,540
+Pomegranate Juice,2026-09,7,Juices,60,420
+Pomegranate Juice,2026-10,15,Juices,60,900
+Pomegranate Juice,2026-11,21,Juices,60,1260
+Virgin Mojito,2025-12,5,Mocktails,100,500
+Virgin Mojito,2026-01,4,Mocktails,100,400
+Virgin Mojito,2026-02,7,Mocktails,100,700
+Virgin Mojito,2026-03,2,Mocktails,100,200
+Virgin Mojito,2026-04,6,Mocktails,100,600
+Virgin Mojito,2026-05,6,Mocktails,100,600
+Virgin Mojito,2026-06,2,Mocktails,100,200
+Virgin Mojito,2026-07,2,Mocktails,100,200
+Virgin Mojito,2026-08,4,Mocktails,100,400
+Virgin Mojito,2026-09,4,Mocktails,100,400
+Virgin Mojito,2026-10,8,Mocktails,100,800
+Virgin Mojito,2026-11,5,Mocktails,100,500
+Blue Lagoon,2025-12,7,Mocktails,120,840
+Blue Lagoon,2026-01,4,Mocktails,120,480
+Blue Lagoon,2026-02,5,Mocktails,120,600
+Blue Lagoon,2026-03,1,Mocktails,120,120
+Blue Lagoon,2026-04,5,Mocktails,120,600
+Blue Lagoon,2026-05,4,Mocktails,120,480
+Blue Lagoon,2026-06,4,Mocktails,120,480
+Blue Lagoon,2026-07,2,Mocktails,120,240
+Blue Lagoon,2026-08,2,Mocktails,120,240
+Blue Lagoon,2026-09,7,Mocktails,120,840
+Blue Lagoon,2026-10,5,Mocktails,120,600
+Blue Lagoon,2026-11,6,Mocktails,120,720
+Aloo Tikki Burger,2025-12,27,Burgers,40,1080
+Aloo Tikki Burger,2026-01,36,Burgers,40,1440
+Aloo Tikki Burger,2026-02,35,Burgers,40,1400
+Aloo Tikki Burger,2026-03,21,Burgers,40,840
+Aloo Tikki Burger,2026-04,15,Burgers,40,600
+Aloo Tikki Burger,2026-05,32,Burgers,40,1280
+Aloo Tikki Burger,2026-06,31,Burgers,40,1240
+Aloo Tikki Burger,2026-07,30,Burgers,40,1200
+Aloo Tikki Burger,2026-08,22,Burgers,40,880
+Aloo Tikki Burger,2026-09,35,Burgers,40,1400
+Aloo Tikki Burger,2026-10,22,Burgers,40,880
+Aloo Tikki Burger,2026-11,35,Burgers,40,1400
+Aloo Tikki Cheese Burger,2025-12,24,Burgers,50,1200
+Aloo Tikki Cheese Burger,2026-01,23,Burgers,50,1150
+Aloo Tikki Cheese Burger,2026-02,26,Burgers,50,1300
+Aloo Tikki Cheese Burger,2026-03,27,Burgers,50,1350
+Aloo Tikki Cheese Burger,2026-04,18,Burgers,50,900
+Aloo Tikki Cheese Burger,2026-05,29,Burgers,50,1450
+Aloo Tikki Cheese Burger,2026-06,31,Burgers,50,1550
+Aloo Tikki Cheese Burger,2026-07,21,Burgers,50,1050
+Aloo Tikki Cheese Burger,2026-08,22,Burgers,50,1100
+Aloo Tikki Cheese Burger,2026-09,22,Burgers,50,1100
+Aloo Tikki Cheese Burger,2026-10,28,Burgers,50,1400
+Aloo Tikki Cheese Burger,2026-11,32,Burgers,50,1600
+Veg Burger,2025-12,19,Burgers,40,760
+Veg Burger,2026-01,40,Burgers,40,1600
+Veg Burger,2026-02,22,Burgers,40,880
+Veg Burger,2026-03,26,Burgers,40,1040
+Veg Burger,2026-04,26,Burgers,40,1040
+Veg Burger,2026-05,30,Burgers,40,1200
+Veg Burger,2026-06,21,Burgers,40,840
+Veg Burger,2026-07,22,Burgers,40,880
+Veg Burger,2026-08,17,Burgers,40,680
+Veg Burger,2026-09,25,Burgers,40,1000
+Veg Burger,2026-10,33,Burgers,40,1320
+Veg Burger,2026-11,28,Burgers,40,1120
+Chicken Burger,2025-12,21,Burgers,70,1470
+Chicken Burger,2026-01,19,Burgers,70,1330
+Chicken Burger,2026-02,19,Burgers,70,1330
+Chicken Burger,2026-03,21,Burgers,70,1470
+Chicken Burger,2026-04,18,Burgers,70,1260
+Chicken Burger,2026-05,20,Burgers,70,1400
+Chicken Burger,2026-06,19,Burgers,70,1330
+Chicken Burger,2026-07,16,Burgers,70,1120
+Chicken Burger,2026-08,10,Burgers,70,700
+Chicken Burger,2026-09,23,Burgers,70,1610
+Chicken Burger,2026-10,22,Burgers,70,1540
+Chicken Burger,2026-11,22,Burgers,70,1540
+Cheese Chicken Burger,2025-12,19,Burgers,80,1520
+Cheese Chicken Burger,2026-01,22,Burgers,80,1760
+Cheese Chicken Burger,2026-02,19,Burgers,80,1520
+Cheese Chicken Burger,2026-03,16,Burgers,80,1280
+Cheese Chicken Burger,2026-04,24,Burgers,80,1920
+Cheese Chicken Burger,2026-05,27,Burgers,80,2160
+Cheese Chicken Burger,2026-06,18,Burgers,80,1440
+Cheese Chicken Burger,2026-07,11,Burgers,80,880
+Cheese Chicken Burger,2026-08,23,Burgers,80,1840
+Cheese Chicken Burger,2026-09,14,Burgers,80,1120
+Cheese Chicken Burger,2026-10,21,Burgers,80,1680
+Cheese Chicken Burger,2026-11,27,Burgers,80,2160
+French Fries,2025-12,25,Snacks,50,1250
+French Fries,2026-01,17,Snacks,50,850
+French Fries,2026-02,17,Snacks,50,850
+French Fries,2026-03,26,Snacks,50,1300
+French Fries,2026-04,21,Snacks,50,1050
+French Fries,2026-05,15,Snacks,50,750
+French Fries,2026-06,17,Snacks,50,850
+French Fries,2026-07,19,Snacks,50,950
+French Fries,2026-08,18,Snacks,50,900
+French Fries,2026-09,15,Snacks,50,750
+French Fries,2026-10,25,Snacks,50,1250
+French Fries,2026-11,21,Snacks,50,1050
+Peri Peri French Fries,2025-12,18,Snacks,60,1080
+Peri Peri French Fries,2026-01,22,Snacks,60,1320
+Peri Peri French Fries,2026-02,23,Snacks,60,1380
+Peri Peri French Fries,2026-03,17,Snacks,60,1020
+Peri Peri French Fries,2026-04,14,Snacks,60,840
+Peri Peri French Fries,2026-05,19,Snacks,60,1140
+Peri Peri French Fries,2026-06,22,Snacks,60,1320
+Peri Peri French Fries,2026-07,23,Snacks,60,1380
+Peri Peri French Fries,2026-08,16,Snacks,60,960
+Peri Peri French Fries,2026-09,31,Snacks,60,1860
+Peri Peri French Fries,2026-10,16,Snacks,60,960
+Peri Peri French Fries,2026-11,27,Snacks,60,1620
+Cheese Loaded Fries,2025-12,20,Snacks,70,1400
+Cheese Loaded Fries,2026-01,19,Snacks,70,1330
+Cheese Loaded Fries,2026-02,16,Snacks,70,1120
+Cheese Loaded Fries,2026-03,20,Snacks,70,1400
+Cheese Loaded Fries,2026-04,15,Snacks,70,1050
+Cheese Loaded Fries,2026-05,28,Snacks,70,1960
+Cheese Loaded Fries,2026-06,12,Snacks,70,840
+Cheese Loaded Fries,2026-07,18,Snacks,70,1260
+Cheese Loaded Fries,2026-08,17,Snacks,70,1190
+Cheese Loaded Fries,2026-09,14,Snacks,70,980
+Cheese Loaded Fries,2026-10,20,Snacks,70,1400
+Cheese Loaded Fries,2026-11,31,Snacks,70,2170
+Chilli Potato,2025-12,20,Snacks,60,1200
+Chilli Potato,2026-01,18,Snacks,60,1080
+Chilli Potato,2026-02,13,Snacks,60,780
+Chilli Potato,2026-03,29,Snacks,60,1740
+Chilli Potato,2026-04,15,Snacks,60,900
+Chilli Potato,2026-05,18,Snacks,60,1080
+Chilli Potato,2026-06,28,Snacks,60,1680
+Chilli Potato,2026-07,16,Snacks,60,960
+Chilli Potato,2026-08,15,Snacks,60,900
+Chilli Potato,2026-09,19,Snacks,60,1140
+Chilli Potato,2026-10,27,Snacks,60,1620
+Chilli Potato,2026-11,19,Snacks,60,1140
+Veg Manchurian (Dry),2025-12,22,Snacks,70,1540
+Veg Manchurian (Dry),2026-01,21,Snacks,70,1470
+Veg Manchurian (Dry),2026-02,17,Snacks,70,1190
+Veg Manchurian (Dry),2026-03,22,Snacks,70,1540
+Veg Manchurian (Dry),2026-04,24,Snacks,70,1680
+Veg Manchurian (Dry),2026-05,17,Snacks,70,1190
+Veg Manchurian (Dry),2026-06,15,Snacks,70,1050
+Veg Manchurian (Dry),2026-07,28,Snacks,70,1960
+Veg Manchurian (Dry),2026-08,15,Snacks,70,1050
+Veg Manchurian (Dry),2026-09,16,Snacks,70,1120
+Veg Manchurian (Dry),2026-10,25,Snacks,70,1750
+Veg Manchurian (Dry),2026-11,27,Snacks,70,1890
+Veg Manchurian (Gravy),2025-12,22,Snacks,80,1760
+Veg Manchurian (Gravy),2026-01,17,Snacks,80,1360
+Veg Manchurian (Gravy),2026-02,19,Snacks,80,1520
+Veg Manchurian (Gravy),2026-03,13,Snacks,80,1040
+Veg Manchurian (Gravy),2026-04,24,Snacks,80,1920
+Veg Manchurian (Gravy),2026-05,21,Snacks,80,1680
+Veg Manchurian (Gravy),2026-06,22,Snacks,80,1760
+Veg Manchurian (Gravy),2026-07,19,Snacks,80,1520
+Veg Manchurian (Gravy),2026-08,21,Snacks,80,1680
+Veg Manchurian (Gravy),2026-09,18,Snacks,80,1440
+Veg Manchurian (Gravy),2026-10,20,Snacks,80,1600
+Veg Manchurian (Gravy),2026-11,23,Snacks,80,1840
+Chilli Paneer (Dry/Gravy),2025-12,20,Snacks,120,2400
+Chilli Paneer (Dry/Gravy),2026-01,14,Snacks,120,1680
+Chilli Paneer (Dry/Gravy),2026-02,14,Snacks,120,1680
+Chilli Paneer (Dry/Gravy),2026-03,19,Snacks,120,2280
+Chilli Paneer (Dry/Gravy),2026-04,18,Snacks,120,2160
+Chilli Paneer (Dry/Gravy),2026-05,14,Snacks,120,1680
+Chilli Paneer (Dry/Gravy),2026-06,13,Snacks,120,1560
+Chilli Paneer (Dry/Gravy),2026-07,11,Snacks,120,1320
+Chilli Paneer (Dry/Gravy),2026-08,19,Snacks,120,2280
+Chilli Paneer (Dry/Gravy),2026-09,10,Snacks,120,1200
+Chilli Paneer (Dry/Gravy),2026-10,18,Snacks,120,2160
+Chilli Paneer (Dry/Gravy),2026-11,20,Snacks,120,2400
+Classic Pizza,2025-12,14,Pizza,99,1386
+Classic Pizza,2026-01,23,Pizza,99,2277
+Classic Pizza,2026-02,8,Pizza,99,792
+Classic Pizza,2026-03,6,Pizza,99,594
+Classic Pizza,2026-04,14,Pizza,99,1386
+Classic Pizza,2026-05,8,Pizza,99,792
+Classic Pizza,2026-06,5,Pizza,99,495
+Classic Pizza,2026-07,13,Pizza,99,1287
+Classic Pizza,2026-08,7,Pizza,99,693
+Classic Pizza,2026-09,10,Pizza,99,990
+Classic Pizza,2026-10,10,Pizza,99,990
+Classic Pizza,2026-11,16,Pizza,99,1584
+Farm Fresh Pizza,2025-12,19,Pizza,129,2451
+Farm Fresh Pizza,2026-01,5,Pizza,129,645
+Farm Fresh Pizza,2026-02,9,Pizza,129,1161
+Farm Fresh Pizza,2026-03,4,Pizza,129,516
+Farm Fresh Pizza,2026-04,5,Pizza,129,645
+Farm Fresh Pizza,2026-05,7,Pizza,129,903
+Farm Fresh Pizza,2026-06,8,Pizza,129,1032
+Farm Fresh Pizza,2026-07,8,Pizza,129,1032
+Farm Fresh Pizza,2026-08,15,Pizza,129,1935
+Farm Fresh Pizza,2026-09,6,Pizza,129,774
+Farm Fresh Pizza,2026-10,10,Pizza,129,1290
+Farm Fresh Pizza,2026-11,14,Pizza,129,1806
+Tandoori Paneer Pizza,2025-12,9,Pizza,139,1251
+Tandoori Paneer Pizza,2026-01,8,Pizza,139,1112
+Tandoori Paneer Pizza,2026-02,7,Pizza,139,973
+Tandoori Paneer Pizza,2026-03,6,Pizza,139,834
+Tandoori Paneer Pizza,2026-04,10,Pizza,139,1390
+Tandoori Paneer Pizza,2026-05,6,Pizza,139,834
+Tandoori Paneer Pizza,2026-06,8,Pizza,139,1112
+Tandoori Paneer Pizza,2026-07,6,Pizza,139,834
+Tandoori Paneer Pizza,2026-08,8,Pizza,139,1112
+Tandoori Paneer Pizza,2026-09,7,Pizza,139,973
+Tandoori Paneer Pizza,2026-10,9,Pizza,139,1251
+Tandoori Paneer Pizza,2026-11,10,Pizza,139,1390
+Margherita Pizza,2025-12,9,Pizza,139,1251
+Margherita Pizza,2026-01,9,Pizza,139,1251
+Margherita Pizza,2026-02,12,Pizza,139,1668
+Margherita Pizza,2026-03,6,Pizza,139,834
+Margherita Pizza,2026-04,10,Pizza,139,1390
+Margherita Pizza,2026-05,9,Pizza,139,1251
+Margherita Pizza,2026-06,4,Pizza,139,556
+Margherita Pizza,2026-07,4,Pizza,139,556
+Margherita Pizza,2026-08,7,Pizza,139,973
+Margherita Pizza,2026-09,5,Pizza,139,695
+Margherita Pizza,2026-10,7,Pizza,139,973
+Margherita Pizza,2026-11,10,Pizza,139,1390
+Cheese Loaded Veg Pizza,2025-12,9,Pizza,159,1431
+Cheese Loaded Veg Pizza,2026-01,6,Pizza,159,954
+Cheese Loaded Veg Pizza,2026-02,7,Pizza,159,1113
+Cheese Loaded Veg Pizza,2026-03,13,Pizza,159,2067
+Cheese Loaded Veg Pizza,2026-04,4,Pizza,159,636
+Cheese Loaded Veg Pizza,2026-05,7,Pizza,159,1113
+Cheese Loaded Veg Pizza,2026-06,11,Pizza,159,1749
+Cheese Loaded Veg Pizza,2026-07,6,Pizza,159,954
+Cheese Loaded Veg Pizza,2026-08,6,Pizza,159,954
+Cheese Loaded Veg Pizza,2026-09,8,Pizza,159,1272
+Cheese Loaded Veg Pizza,2026-10,4,Pizza,159,636
+Cheese Loaded Veg Pizza,2026-11,11,Pizza,159,1749
+TOUR Special Pizza,2025-12,10,Pizza,199,1990
+TOUR Special Pizza,2026-01,4,Pizza,199,796
+TOUR Special Pizza,2026-02,3,Pizza,199,597
+TOUR Special Pizza,2026-03,8,Pizza,199,1592
+TOUR Special Pizza,2026-04,2,Pizza,199,398
+TOUR Special Pizza,2026-05,7,Pizza,199,1393
+TOUR Special Pizza,2026-06,9,Pizza,199,1791
+TOUR Special Pizza,2026-07,10,Pizza,199,1990
+TOUR Special Pizza,2026-08,6,Pizza,199,1194
+TOUR Special Pizza,2026-09,3,Pizza,199,597
+TOUR Special Pizza,2026-10,11,Pizza,199,2189
+TOUR Special Pizza,2026-11,11,Pizza,199,2189
+Aloo Pakoda,2025-12,10,Pakoda,50,500
+Aloo Pakoda,2026-01,18,Pakoda,50,900
+Aloo Pakoda,2026-02,12,Pakoda,50,600
+Aloo Pakoda,2026-03,17,Pakoda,50,850
+Aloo Pakoda,2026-04,11,Pakoda,50,550
+Aloo Pakoda,2026-05,12,Pakoda,50,600
+Aloo Pakoda,2026-06,12,Pakoda,50,600
+Aloo Pakoda,2026-07,14,Pakoda,50,700
+Aloo Pakoda,2026-08,13,Pakoda,50,650
+Aloo Pakoda,2026-09,7,Pakoda,50,350
+Aloo Pakoda,2026-10,8,Pakoda,50,400
+Aloo Pakoda,2026-11,17,Pakoda,50,850
+Pyaz Pakoda,2025-12,10,Pakoda,50,500
+Pyaz Pakoda,2026-01,17,Pakoda,50,850
+Pyaz Pakoda,2026-02,17,Pakoda,50,850
+Pyaz Pakoda,2026-03,7,Pakoda,50,350
+Pyaz Pakoda,2026-04,7,Pakoda,50,350
+Pyaz Pakoda,2026-05,16,Pakoda,50,800
+Pyaz Pakoda,2026-06,16,Pakoda,50,800
+Pyaz Pakoda,2026-07,20,Pakoda,50,1000
+Pyaz Pakoda,2026-08,12,Pakoda,50,600
+Pyaz Pakoda,2026-09,7,Pakoda,50,350
+Pyaz Pakoda,2026-10,12,Pakoda,50,600
+Pyaz Pakoda,2026-11,10,Pakoda,50,500
+Mix Veg Pakoda,2025-12,15,Pakoda,60,900
+Mix Veg Pakoda,2026-01,20,Pakoda,60,1200
+Mix Veg Pakoda,2026-02,11,Pakoda,60,660
+Mix Veg Pakoda,2026-03,8,Pakoda,60,480
+Mix Veg Pakoda,2026-04,12,Pakoda,60,720
+Mix Veg Pakoda,2026-05,14,Pakoda,60,840
+Mix Veg Pakoda,2026-06,10,Pakoda,60,600
+Mix Veg Pakoda,2026-07,10,Pakoda,60,600
+Mix Veg Pakoda,2026-08,11,Pakoda,60,660
+Mix Veg Pakoda,2026-09,12,Pakoda,60,720
+Mix Veg Pakoda,2026-10,8,Pakoda,60,480
+Mix Veg Pakoda,2026-11,12,Pakoda,60,720
+Paneer Pakoda,2025-12,12,Pakoda,100,1200
+Paneer Pakoda,2026-01,7,Pakoda,100,700
+Paneer Pakoda,2026-02,11,Pakoda,100,1100
+Paneer Pakoda,2026-03,14,Pakoda,100,1400
+Paneer Pakoda,2026-04,8,Pakoda,100,800
+Paneer Pakoda,2026-05,8,Pakoda,100,800
+Paneer Pakoda,2026-06,11,Pakoda,100,1100
+Paneer Pakoda,2026-07,10,Pakoda,100,1000
+Paneer Pakoda,2026-08,10,Pakoda,100,1000
+Paneer Pakoda,2026-09,6,Pakoda,100,600
+Paneer Pakoda,2026-10,6,Pakoda,100,600
+Paneer Pakoda,2026-11,8,Pakoda,100,800
+Plain Maggie,2025-12,31,Maggie,40,1240
+Plain Maggie,2026-01,17,Maggie,40,680
+Plain Maggie,2026-02,17,Maggie,40,680
+Plain Maggie,2026-03,26,Maggie,40,1040
+Plain Maggie,2026-04,22,Maggie,40,880
+Plain Maggie,2026-05,16,Maggie,40,640
+Plain Maggie,2026-06,18,Maggie,40,720
+Plain Maggie,2026-07,21,Maggie,40,840
+Plain Maggie,2026-08,19,Maggie,40,760
+Plain Maggie,2026-09,22,Maggie,40,880
+Plain Maggie,2026-10,19,Maggie,40,760
+Plain Maggie,2026-11,21,Maggie,40,840
+Veg Maggie,2025-12,27,Maggie,50,1350
+Veg Maggie,2026-01,25,Maggie,50,1250
+Veg Maggie,2026-02,17,Maggie,50,850
+Veg Maggie,2026-03,17,Maggie,50,850
+Veg Maggie,2026-04,17,Maggie,50,850
+Veg Maggie,2026-05,25,Maggie,50,1250
+Veg Maggie,2026-06,14,Maggie,50,700
+Veg Maggie,2026-07,17,Maggie,50,850
+Veg Maggie,2026-08,10,Maggie,50,500
+Veg Maggie,2026-09,17,Maggie,50,850
+Veg Maggie,2026-10,20,Maggie,50,1000
+Veg Maggie,2026-11,29,Maggie,50,1450
+Paneer Maggie,2025-12,20,Maggie,60,1200
+Paneer Maggie,2026-01,22,Maggie,60,1320
+Paneer Maggie,2026-02,18,Maggie,60,1080
+Paneer Maggie,2026-03,15,Maggie,60,900
+Paneer Maggie,2026-04,18,Maggie,60,1080
+Paneer Maggie,2026-05,17,Maggie,60,1020
+Paneer Maggie,2026-06,23,Maggie,60,1380
+Paneer Maggie,2026-07,17,Maggie,60,1020
+Paneer Maggie,2026-08,12,Maggie,60,720
+Paneer Maggie,2026-09,13,Maggie,60,780
+Paneer Maggie,2026-10,13,Maggie,60,780
+Paneer Maggie,2026-11,30,Maggie,60,1800
+Egg Maggie,2025-12,23,Maggie,70,1610
+Egg Maggie,2026-01,24,Maggie,70,1680
+Egg Maggie,2026-02,8,Maggie,70,560
+Egg Maggie,2026-03,13,Maggie,70,910
+Egg Maggie,2026-04,27,Maggie,70,1890
+Egg Maggie,2026-05,11,Maggie,70,770
+Egg Maggie,2026-06,12,Maggie,70,840
+Egg Maggie,2026-07,14,Maggie,70,980
+Egg Maggie,2026-08,11,Maggie,70,770
+Egg Maggie,2026-09,14,Maggie,70,980
+Egg Maggie,2026-10,13,Maggie,70,910
+Egg Maggie,2026-11,16,Maggie,70,1120
+Chicken Maggie,2025-12,16,Maggie,90,1440
+Chicken Maggie,2026-01,15,Maggie,90,1350
+Chicken Maggie,2026-02,8,Maggie,90,720
+Chicken Maggie,2026-03,15,Maggie,90,1350
+Chicken Maggie,2026-04,15,Maggie,90,1350
+Chicken Maggie,2026-05,12,Maggie,90,1080
+Chicken Maggie,2026-06,14,Maggie,90,1260
+Chicken Maggie,2026-07,12,Maggie,90,1080
+Chicken Maggie,2026-08,24,Maggie,90,2160
+Chicken Maggie,2026-09,14,Maggie,90,1260
+Chicken Maggie,2026-10,19,Maggie,90,1710
+Chicken Maggie,2026-11,15,Maggie,90,1350
+Cheese Corn Maggie,2025-12,19,Maggie,70,1330
+Cheese Corn Maggie,2026-01,17,Maggie,70,1190
+Cheese Corn Maggie,2026-02,12,Maggie,70,840
+Cheese Corn Maggie,2026-03,12,Maggie,70,840
+Cheese Corn Maggie,2026-04,12,Maggie,70,840
+Cheese Corn Maggie,2026-05,18,Maggie,70,1260
+Cheese Corn Maggie,2026-06,10,Maggie,70,700
+Cheese Corn Maggie,2026-07,10,Maggie,70,700
+Cheese Corn Maggie,2026-08,18,Maggie,70,1260
+Cheese Corn Maggie,2026-09,10,Maggie,70,700
+Cheese Corn Maggie,2026-10,17,Maggie,70,1190
+Cheese Corn Maggie,2026-11,19,Maggie,70,1330
+Peanut Masala,2025-12,19,Extras,50,950
+Peanut Masala,2026-01,18,Extras,50,900
+Peanut Masala,2026-02,19,Extras,50,950
+Peanut Masala,2026-03,16,Extras,50,800
+Peanut Masala,2026-04,14,Extras,50,700
+Peanut Masala,2026-05,18,Extras,50,900
+Peanut Masala,2026-06,14,Extras,50,700
+Peanut Masala,2026-07,14,Extras,50,700
+Peanut Masala,2026-08,11,Extras,50,550
+Peanut Masala,2026-09,18,Extras,50,900
+Peanut Masala,2026-10,13,Extras,50,650
+Peanut Masala,2026-11,22,Extras,50,1100
+Chana Kolhapuri,2025-12,17,Extras,50,850
+Chana Kolhapuri,2026-01,21,Extras,50,1050
+Chana Kolhapuri,2026-02,25,Extras,50,1250
+Chana Kolhapuri,2026-03,19,Extras,50,950
+Chana Kolhapuri,2026-04,11,Extras,50,550
+Chana Kolhapuri,2026-05,12,Extras,50,600
+Chana Kolhapuri,2026-06,15,Extras,50,750
+Chana Kolhapuri,2026-07,12,Extras,50,600
+Chana Kolhapuri,2026-08,15,Extras,50,750
+Chana Kolhapuri,2026-09,17,Extras,50,850
+Chana Kolhapuri,2026-10,16,Extras,50,800
+Chana Kolhapuri,2026-11,18,Extras,50,900
+Dry Papad,2025-12,27,Extras,10,270
+Dry Papad,2026-01,38,Extras,10,380
+Dry Papad,2026-02,29,Extras,10,290
+Dry Papad,2026-03,35,Extras,10,350
+Dry Papad,2026-04,25,Extras,10,250
+Dry Papad,2026-05,21,Extras,10,210
+Dry Papad,2026-06,39,Extras,10,390
+Dry Papad,2026-07,27,Extras,10,270
+Dry Papad,2026-08,38,Extras,10,380
+Dry Papad,2026-09,32,Extras,10,320
+Dry Papad,2026-10,36,Extras,10,360
+Dry Papad,2026-11,40,Extras,10,400
+Fry Papad,2025-12,27,Extras,15,405
+Fry Papad,2026-01,27,Extras,15,405
+Fry Papad,2026-02,32,Extras,15,480
+Fry Papad,2026-03,26,Extras,15,390
+Fry Papad,2026-04,27,Extras,15,405
+Fry Papad,2026-05,30,Extras,15,450
+Fry Papad,2026-06,36,Extras,15,540
+Fry Papad,2026-07,22,Extras,15,330
+Fry Papad,2026-08,19,Extras,15,285
+Fry Papad,2026-09,22,Extras,15,330
+Fry Papad,2026-10,26,Extras,15,390
+Fry Papad,2026-11,34,Extras,15,510
+Masala Papad,2025-12,19,Extras,35,665
+Masala Papad,2026-01,25,Extras,35,875
+Masala Papad,2026-02,13,Extras,35,455
+Masala Papad,2026-03,20,Extras,35,700
+Masala Papad,2026-04,20,Extras,35,700
+Masala Papad,2026-05,13,Extras,35,455
+Masala Papad,2026-06,16,Extras,35,560
+Masala Papad,2026-07,20,Extras,35,700
+Masala Papad,2026-08,14,Extras,35,490
+Masala Papad,2026-09,17,Extras,35,595
+Masala Papad,2026-10,23,Extras,35,805
+Masala Papad,2026-11,19,Extras,35,665
+Veg Roll,2025-12,13,Rolls,40,520
+Veg Roll,2026-01,7,Rolls,40,280
+Veg Roll,2026-02,14,Rolls,40,560
+Veg Roll,2026-03,11,Rolls,40,440
+Veg Roll,2026-04,6,Rolls,40,240
+Veg Roll,2026-05,15,Rolls,40,600
+Veg Roll,2026-06,13,Rolls,40,520
+Veg Roll,2026-07,17,Rolls,40,680
+Veg Roll,2026-08,16,Rolls,40,640
+Veg Roll,2026-09,16,Rolls,40,640
+Veg Roll,2026-10,21,Rolls,40,840
+Veg Roll,2026-11,15,Rolls,40,600
+Paneer Roll,2025-12,15,Rolls,60,900
+Paneer Roll,2026-01,22,Rolls,60,1320
+Paneer Roll,2026-02,13,Rolls,60,780
+Paneer Roll,2026-03,24,Rolls,60,1440
+Paneer Roll,2026-04,9,Rolls,60,540
+Paneer Roll,2026-05,14,Rolls,60,840
+Paneer Roll,2026-06,4,Rolls,60,240
+Paneer Roll,2026-07,15,Rolls,60,900
+Paneer Roll,2026-08,11,Rolls,60,660
+Paneer Roll,2026-09,5,Rolls,60,300
+Paneer Roll,2026-10,18,Rolls,60,1080
+Paneer Roll,2026-11,13,Rolls,60,780
+Egg Roll,2025-12,18,Rolls,60,1080
+Egg Roll,2026-01,18,Rolls,60,1080
+Egg Roll,2026-02,14,Rolls,60,840
+Egg Roll,2026-03,19,Rolls,60,1140
+Egg Roll,2026-04,11,Rolls,60,660
+Egg Roll,2026-05,12,Rolls,60,720
+Egg Roll,2026-06,14,Rolls,60,840
+Egg Roll,2026-07,16,Rolls,60,960
+Egg Roll,2026-08,13,Rolls,60,780
+Egg Roll,2026-09,11,Rolls,60,660
+Egg Roll,2026-10,12,Rolls,60,720
+Egg Roll,2026-11,14,Rolls,60,840
+Chicken Roll,2025-12,18,Rolls,80,1440
+Chicken Roll,2026-01,13,Rolls,80,1040
+Chicken Roll,2026-02,11,Rolls,80,880
+Chicken Roll,2026-03,16,Rolls,80,1280
+Chicken Roll,2026-04,12,Rolls,80,960
+Chicken Roll,2026-05,13,Rolls,80,1040
+Chicken Roll,2026-06,10,Rolls,80,800
+Chicken Roll,2026-07,13,Rolls,80,1040
+Chicken Roll,2026-08,8,Rolls,80,640
+Chicken Roll,2026-09,13,Rolls,80,1040
+Chicken Roll,2026-10,12,Rolls,80,960
+Chicken Roll,2026-11,10,Rolls,80,800
+Veg Noodles,2025-12,28,Noodles,40,1120
+Veg Noodles,2026-01,24,Noodles,40,960
+Veg Noodles,2026-02,31,Noodles,40,1240
+Veg Noodles,2026-03,33,Noodles,40,1320
+Veg Noodles,2026-04,27,Noodles,40,1080
+Veg Noodles,2026-05,19,Noodles,40,760
+Veg Noodles,2026-06,22,Noodles,40,880
+Veg Noodles,2026-07,13,Noodles,40,520
+Veg Noodles,2026-08,23,Noodles,40,920
+Veg Noodles,2026-09,18,Noodles,40,720
+Veg Noodles,2026-10,25,Noodles,40,1000
+Veg Noodles,2026-11,29,Noodles,40,1160
+Veg Hakka Noodles,2025-12,24,Noodles,50,1200
+Veg Hakka Noodles,2026-01,21,Noodles,50,1050
+Veg Hakka Noodles,2026-02,22,Noodles,50,1100
+Veg Hakka Noodles,2026-03,19,Noodles,50,950
+Veg Hakka Noodles,2026-04,19,Noodles,50,950
+Veg Hakka Noodles,2026-05,17,Noodles,50,850
+Veg Hakka Noodles,2026-06,17,Noodles,50,850
+Veg Hakka Noodles,2026-07,22,Noodles,50,1100
+Veg Hakka Noodles,2026-08,21,Noodles,50,1050
+Veg Hakka Noodles,2026-09,25,Noodles,50,1250
+Veg Hakka Noodles,2026-10,21,Noodles,50,1050
+Veg Hakka Noodles,2026-11,27,Noodles,50,1350
+Paneer Noodles,2025-12,27,Noodles,60,1620
+Paneer Noodles,2026-01,20,Noodles,60,1200
+Paneer Noodles,2026-02,18,Noodles,60,1080
+Paneer Noodles,2026-03,22,Noodles,60,1320
+Paneer Noodles,2026-04,20,Noodles,60,1200
+Paneer Noodles,2026-05,18,Noodles,60,1080
+Paneer Noodles,2026-06,14,Noodles,60,840
+Paneer Noodles,2026-07,25,Noodles,60,1500
+Paneer Noodles,2026-08,9,Noodles,60,540
+Paneer Noodles,2026-09,24,Noodles,60,1440
+Paneer Noodles,2026-10,18,Noodles,60,1080
+Paneer Noodles,2026-11,25,Noodles,60,1500
+Veg Chilli Garlic Noodles,2025-12,22,Noodles,50,1100
+Veg Chilli Garlic Noodles,2026-01,20,Noodles,50,1000
+Veg Chilli Garlic Noodles,2026-02,24,Noodles,50,1200
+Veg Chilli Garlic Noodles,2026-03,26,Noodles,50,1300
+Veg Chilli Garlic Noodles,2026-04,23,Noodles,50,1150
+Veg Chilli Garlic Noodles,2026-05,22,Noodles,50,1100
+Veg Chilli Garlic Noodles,2026-06,20,Noodles,50,1000
+Veg Chilli Garlic Noodles,2026-07,21,Noodles,50,1050
+Veg Chilli Garlic Noodles,2026-08,25,Noodles,50,1250
+Veg Chilli Garlic Noodles,2026-09,20,Noodles,50,1000
+Veg Chilli Garlic Noodles,2026-10,25,Noodles,50,1250
+Veg Chilli Garlic Noodles,2026-11,20,Noodles,50,1000
+Schezwan Noodles,2025-12,20,Noodles,50,1000
+Schezwan Noodles,2026-01,19,Noodles,50,950
+Schezwan Noodles,2026-02,23,Noodles,50,1150
+Schezwan Noodles,2026-03,26,Noodles,50,1300
+Schezwan Noodles,2026-04,13,Noodles,50,650
+Schezwan Noodles,2026-05,18,Noodles,50,900
+Schezwan Noodles,2026-06,20,Noodles,50,1000
+Schezwan Noodles,2026-07,22,Noodles,50,1100
+Schezwan Noodles,2026-08,17,Noodles,50,850
+Schezwan Noodles,2026-09,18,Noodles,50,900
+Schezwan Noodles,2026-10,16,Noodles,50,800
+Schezwan Noodles,2026-11,26,Noodles,50,1300
+Egg Noodles,2025-12,23,Noodles,60,1380
+Egg Noodles,2026-01,16,Noodles,60,960
+Egg Noodles,2026-02,16,Noodles,60,960
+Egg Noodles,2026-03,26,Noodles,60,1560
+Egg Noodles,2026-04,20,Noodles,60,1200
+Egg Noodles,2026-05,20,Noodles,60,1200
+Egg Noodles,2026-06,23,Noodles,60,1380
+Egg Noodles,2026-07,23,Noodles,60,1380
+Egg Noodles,2026-08,14,Noodles,60,840
+Egg Noodles,2026-09,23,Noodles,60,1380
+Egg Noodles,2026-10,23,Noodles,60,1380
+Egg Noodles,2026-11,23,Noodles,60,1380
+Chicken Noodles,2025-12,14,Noodles,70,980
+Chicken Noodles,2026-01,24,Noodles,70,1680
+Chicken Noodles,2026-02,20,Noodles,70,1400
+Chicken Noodles,2026-03,14,Noodles,70,980
+Chicken Noodles,2026-04,15,Noodles,70,1050
+Chicken Noodles,2026-05,18,Noodles,70,1260
+Chicken Noodles,2026-06,8,Noodles,70,560
+Chicken Noodles,2026-07,13,Noodles,70,910
+Chicken Noodles,2026-08,16,Noodles,70,1120
+Chicken Noodles,2026-09,12,Noodles,70,840
+Chicken Noodles,2026-10,22,Noodles,70,1540
+Chicken Noodles,2026-11,17,Noodles,70,1190
+Chilli Garlic Chicken Noodles,2025-12,21,Noodles,70,1470
+Chilli Garlic Chicken Noodles,2026-01,19,Noodles,70,1330
+Chilli Garlic Chicken Noodles,2026-02,10,Noodles,70,700
+Chilli Garlic Chicken Noodles,2026-03,21,Noodles,70,1470
+Chilli Garlic Chicken Noodles,2026-04,19,Noodles,70,1330
+Chilli Garlic Chicken Noodles,2026-05,25,Noodles,70,1750
+Chilli Garlic Chicken Noodles,2026-06,20,Noodles,70,1400
+Chilli Garlic Chicken Noodles,2026-07,16,Noodles,70,1120
+Chilli Garlic Chicken Noodles,2026-08,13,Noodles,70,910
+Chilli Garlic Chicken Noodles,2026-09,11,Noodles,70,770
+Chilli Garlic Chicken Noodles,2026-10,24,Noodles,70,1680
+Chilli Garlic Chicken Noodles,2026-11,19,Noodles,70,1330
+Schezwan Chicken Noodles,2025-12,12,Noodles,70,840
+Schezwan Chicken Noodles,2026-01,29,Noodles,70,2030
+Schezwan Chicken Noodles,2026-02,24,Noodles,70,1680
+Schezwan Chicken Noodles,2026-03,19,Noodles,70,1330
+Schezwan Chicken Noodles,2026-04,16,Noodles,70,1120
+Schezwan Chicken Noodles,2026-05,16,Noodles,70,1120
+Schezwan Chicken Noodles,2026-06,12,Noodles,70,840
+Schezwan Chicken Noodles,2026-07,16,Noodles,70,1120
+Schezwan Chicken Noodles,2026-08,12,Noodles,70,840
+Schezwan Chicken Noodles,2026-09,15,Noodles,70,1050
+Schezwan Chicken Noodles,2026-10,21,Noodles,70,1470
+Schezwan Chicken Noodles,2026-11,14,Noodles,70,980
+Veg Fried Rice,2025-12,27,Fried Rice,50,1350
+Veg Fried Rice,2026-01,17,Fried Rice,50,850
+Veg Fried Rice,2026-02,22,Fried Rice,50,1100
+Veg Fried Rice,2026-03,19,Fried Rice,50,950
+Veg Fried Rice,2026-04,17,Fried Rice,50,850
+Veg Fried Rice,2026-05,24,Fried Rice,50,1200
+Veg Fried Rice,2026-06,23,Fried Rice,50,1150
+Veg Fried Rice,2026-07,13,Fried Rice,50,650
+Veg Fried Rice,2026-08,29,Fried Rice,50,1450
+Veg Fried Rice,2026-09,20,Fried Rice,50,1000
+Veg Fried Rice,2026-10,23,Fried Rice,50,1150
+Veg Fried Rice,2026-11,24,Fried Rice,50,1200
+Paneer Fried Rice,2025-12,16,Fried Rice,70,1120
+Paneer Fried Rice,2026-01,16,Fried Rice,70,1120
+Paneer Fried Rice,2026-02,21,Fried Rice,70,1470
+Paneer Fried Rice,2026-03,21,Fried Rice,70,1470
+Paneer Fried Rice,2026-04,18,Fried Rice,70,1260
+Paneer Fried Rice,2026-05,21,Fried Rice,70,1470
+Paneer Fried Rice,2026-06,20,Fried Rice,70,1400
+Paneer Fried Rice,2026-07,19,Fried Rice,70,1330
+Paneer Fried Rice,2026-08,14,Fried Rice,70,980
+Paneer Fried Rice,2026-09,17,Fried Rice,70,1190
+Paneer Fried Rice,2026-10,25,Fried Rice,70,1750
+Paneer Fried Rice,2026-11,25,Fried Rice,70,1750
+Schezwan Fried Rice,2025-12,20,Fried Rice,50,1000
+Schezwan Fried Rice,2026-01,24,Fried Rice,50,1200
+Schezwan Fried Rice,2026-02,11,Fried Rice,50,550
+Schezwan Fried Rice,2026-03,17,Fried Rice,50,850
+Schezwan Fried Rice,2026-04,21,Fried Rice,50,1050
+Schezwan Fried Rice,2026-05,17,Fried Rice,50,850
+Schezwan Fried Rice,2026-06,20,Fried Rice,50,1000
+Schezwan Fried Rice,2026-07,17,Fried Rice,50,850
+Schezwan Fried Rice,2026-08,25,Fried Rice,50,1250
+Schezwan Fried Rice,2026-09,19,Fried Rice,50,950
+Schezwan Fried Rice,2026-10,23,Fried Rice,50,1150
+Schezwan Fried Rice,2026-11,20,Fried Rice,50,1000
+Egg Fried Rice,2025-12,17,Fried Rice,60,1020
+Egg Fried Rice,2026-01,18,Fried Rice,60,1080
+Egg Fried Rice,2026-02,20,Fried Rice,60,1200
+Egg Fried Rice,2026-03,10,Fried Rice,60,600
+Egg Fried Rice,2026-04,21,Fried Rice,60,1260
+Egg Fried Rice,2026-05,18,Fried Rice,60,1080
+Egg Fried Rice,2026-06,12,Fried Rice,60,720
+Egg Fried Rice,2026-07,16,Fried Rice,60,960
+Egg Fried Rice,2026-08,22,Fried Rice,60,1320
+Egg Fried Rice,2026-09,19,Fried Rice,60,1140
+Egg Fried Rice,2026-10,21,Fried Rice,60,1260
+Egg Fried Rice,2026-11,26,Fried Rice,60,1560
+Chicken Fried Rice,2025-12,18,Fried Rice,80,1440
+Chicken Fried Rice,2026-01,14,Fried Rice,80,1120
+Chicken Fried Rice,2026-02,20,Fried Rice,80,1600
+Chicken Fried Rice,2026-03,12,Fried Rice,80,960
+Chicken Fried Rice,2026-04,15,Fried Rice,80,1200
+Chicken Fried Rice,2026-05,13,Fried Rice,80,1040
+Chicken Fried Rice,2026-06,16,Fried Rice,80,1280
+Chicken Fried Rice,2026-07,16,Fried Rice,80,1280
+Chicken Fried Rice,2026-08,15,Fried Rice,80,1200
+Chicken Fried Rice,2026-09,24,Fried Rice,80,1920
+Chicken Fried Rice,2026-10,19,Fried Rice,80,1520
+Chicken Fried Rice,2026-11,22,Fried Rice,80,1760
+Schezwan Chicken Fried Rice,2025-12,16,Fried Rice,80,1280
+Schezwan Chicken Fried Rice,2026-01,16,Fried Rice,80,1280
+Schezwan Chicken Fried Rice,2026-02,20,Fried Rice,80,1600
+Schezwan Chicken Fried Rice,2026-03,15,Fried Rice,80,1200
+Schezwan Chicken Fried Rice,2026-04,14,Fried Rice,80,1120
+Schezwan Chicken Fried Rice,2026-05,21,Fried Rice,80,1680
+Schezwan Chicken Fried Rice,2026-06,17,Fried Rice,80,1360
+Schezwan Chicken Fried Rice,2026-07,9,Fried Rice,80,720
+Schezwan Chicken Fried Rice,2026-08,13,Fried Rice,80,1040
+Schezwan Chicken Fried Rice,2026-09,14,Fried Rice,80,1120
+Schezwan Chicken Fried Rice,2026-10,16,Fried Rice,80,1280
+Schezwan Chicken Fried Rice,2026-11,20,Fried Rice,80,1600
+Veg Manchow Soup,2025-12,8,Soup,50,400
+Veg Manchow Soup,2026-01,9,Soup,50,450
+Veg Manchow Soup,2026-02,11,Soup,50,550
+Veg Manchow Soup,2026-03,11,Soup,50,550
+Veg Manchow Soup,2026-04,4,Soup,50,200
+Veg Manchow Soup,2026-05,7,Soup,50,350
+Veg Manchow Soup,2026-06,5,Soup,50,250
+Veg Manchow Soup,2026-07,3,Soup,50,150
+Veg Manchow Soup,2026-08,8,Soup,50,400
+Veg Manchow Soup,2026-09,5,Soup,50,250
+Veg Manchow Soup,2026-10,16,Soup,50,800
+Veg Manchow Soup,2026-11,13,Soup,50,650
+Tomato Soup,2025-12,10,Soup,50,500
+Tomato Soup,2026-01,9,Soup,50,450
+Tomato Soup,2026-02,8,Soup,50,400
+Tomato Soup,2026-03,9,Soup,50,450
+Tomato Soup,2026-04,5,Soup,50,250
+Tomato Soup,2026-05,6,Soup,50,300
+Tomato Soup,2026-06,7,Soup,50,350
+Tomato Soup,2026-07,13,Soup,50,650
+Tomato Soup,2026-08,8,Soup,50,400
+Tomato Soup,2026-09,7,Soup,50,350
+Tomato Soup,2026-10,7,Soup,50,350
+Tomato Soup,2026-11,14,Soup,50,700
+Creamy Soup,2025-12,13,Soup,60,780
+Creamy Soup,2026-01,11,Soup,60,660
+Creamy Soup,2026-02,12,Soup,60,720
+Creamy Soup,2026-03,4,Soup,60,240
+Creamy Soup,2026-04,7,Soup,60,420
+Creamy Soup,2026-05,6,Soup,60,360
+Creamy Soup,2026-06,7,Soup,60,420
+Creamy Soup,2026-07,9,Soup,60,540
+Creamy Soup,2026-08,7,Soup,60,420
+Creamy Soup,2026-09,10,Soup,60,600
+Creamy Soup,2026-10,8,Soup,60,480
+Creamy Soup,2026-11,6,Soup,60,360
+TOUR Special Soup,2025-12,0,Soup,70,0
+TOUR Special Soup,2026-01,7,Soup,70,490
+TOUR Special Soup,2026-02,7,Soup,70,490
+TOUR Special Soup,2026-03,10,Soup,70,700
+TOUR Special Soup,2026-04,6,Soup,70,420
+TOUR Special Soup,2026-05,10,Soup,70,700
+TOUR Special Soup,2026-06,5,Soup,70,350
+TOUR Special Soup,2026-07,9,Soup,70,630
+TOUR Special Soup,2026-08,8,Soup,70,560
+TOUR Special Soup,2026-09,8,Soup,70,560
+TOUR Special Soup,2026-10,8,Soup,70,560
+TOUR Special Soup,2026-11,3,Soup,70,210
+Chicken Soup,2025-12,6,Soup,70,420
+Chicken Soup,2026-01,9,Soup,70,630
+Chicken Soup,2026-02,2,Soup,70,140
+Chicken Soup,2026-03,13,Soup,70,910
+Chicken Soup,2026-04,6,Soup,70,420
+Chicken Soup,2026-05,9,Soup,70,630
+Chicken Soup,2026-06,9,Soup,70,630
+Chicken Soup,2026-07,12,Soup,70,840
+Chicken Soup,2026-08,7,Soup,70,490
+Chicken Soup,2026-09,7,Soup,70,490
+Chicken Soup,2026-10,10,Soup,70,700
+Chicken Soup,2026-11,7,Soup,70,490
+Chicken Fry,2025-12,18,Non-Veg Starters,80,1440
+Chicken Fry,2026-01,22,Non-Veg Starters,80,1760
+Chicken Fry,2026-02,18,Non-Veg Starters,80,1440
+Chicken Fry,2026-03,10,Non-Veg Starters,80,800
+Chicken Fry,2026-04,13,Non-Veg Starters,80,1040
+Chicken Fry,2026-05,14,Non-Veg Starters,80,1120
+Chicken Fry,2026-06,18,Non-Veg Starters,80,1440
+Chicken Fry,2026-07,8,Non-Veg Starters,80,640
+Chicken Fry,2026-08,7,Non-Veg Starters,80,560
+Chicken Fry,2026-09,15,Non-Veg Starters,80,1200
+Chicken Fry,2026-10,15,Non-Veg Starters,80,1200
+Chicken Fry,2026-11,18,Non-Veg Starters,80,1440
+Chicken Roast,2025-12,18,Non-Veg Starters,100,1800
+Chicken Roast,2026-01,15,Non-Veg Starters,100,1500
+Chicken Roast,2026-02,11,Non-Veg Starters,100,1100
+Chicken Roast,2026-03,9,Non-Veg Starters,100,900
+Chicken Roast,2026-04,9,Non-Veg Starters,100,900
+Chicken Roast,2026-05,13,Non-Veg Starters,100,1300
+Chicken Roast,2026-06,15,Non-Veg Starters,100,1500
+Chicken Roast,2026-07,10,Non-Veg Starters,100,1000
+Chicken Roast,2026-08,12,Non-Veg Starters,100,1200
+Chicken Roast,2026-09,10,Non-Veg Starters,100,1000
+Chicken Roast,2026-10,24,Non-Veg Starters,100,2400
+Chicken Roast,2026-11,14,Non-Veg Starters,100,1400
+Chicken 65,2025-12,10,Non-Veg Starters,100,1000
+Chicken 65,2026-01,15,Non-Veg Starters,100,1500
+Chicken 65,2026-02,15,Non-Veg Starters,100,1500
+Chicken 65,2026-03,16,Non-Veg Starters,100,1600
+Chicken 65,2026-04,12,Non-Veg Starters,100,1200
+Chicken 65,2026-05,22,Non-Veg Starters,100,2200
+Chicken 65,2026-06,9,Non-Veg Starters,100,900
+Chicken 65,2026-07,15,Non-Veg Starters,100,1500
+Chicken 65,2026-08,16,Non-Veg Starters,100,1600
+Chicken 65,2026-09,9,Non-Veg Starters,100,900
+Chicken 65,2026-10,8,Non-Veg Starters,100,800
+Chicken 65,2026-11,18,Non-Veg Starters,100,1800
+Chicken Lollipop,2025-12,19,Non-Veg Starters,120,2280
+Chicken Lollipop,2026-01,15,Non-Veg Starters,120,1800
+Chicken Lollipop,2026-02,13,Non-Veg Starters,120,1560
+Chicken Lollipop,2026-03,17,Non-Veg Starters,120,2040
+Chicken Lollipop,2026-04,14,Non-Veg Starters,120,1680
+Chicken Lollipop,2026-05,9,Non-Veg Starters,120,1080
+Chicken Lollipop,2026-06,13,Non-Veg Starters,120,1560
+Chicken Lollipop,2026-07,11,Non-Veg Starters,120,1320
+Chicken Lollipop,2026-08,15,Non-Veg Starters,120,1800
+Chicken Lollipop,2026-09,15,Non-Veg Starters,120,1800
+Chicken Lollipop,2026-10,12,Non-Veg Starters,120,1440
+Chicken Lollipop,2026-11,17,Non-Veg Starters,120,2040
+Chilli Chicken (Dry),2025-12,14,Non-Veg Starters,120,1680
+Chilli Chicken (Dry),2026-01,11,Non-Veg Starters,120,1320
+Chilli Chicken (Dry),2026-02,14,Non-Veg Starters,120,1680
+Chilli Chicken (Dry),2026-03,9,Non-Veg Starters,120,1080
+Chilli Chicken (Dry),2026-04,16,Non-Veg Starters,120,1920
+Chilli Chicken (Dry),2026-05,16,Non-Veg Starters,120,1920
+Chilli Chicken (Dry),2026-06,12,Non-Veg Starters,120,1440
+Chilli Chicken (Dry),2026-07,11,Non-Veg Starters,120,1320
+Chilli Chicken (Dry),2026-08,11,Non-Veg Starters,120,1320
+Chilli Chicken (Dry),2026-09,12,Non-Veg Starters,120,1440
+Chilli Chicken (Dry),2026-10,17,Non-Veg Starters,120,2040
+Chilli Chicken (Dry),2026-11,12,Non-Veg Starters,120,1440
+Chilli Chicken (Gravy),2025-12,9,Non-Veg Starters,130,1170
+Chilli Chicken (Gravy),2026-01,9,Non-Veg Starters,130,1170
+Chilli Chicken (Gravy),2026-02,14,Non-Veg Starters,130,1820
+Chilli Chicken (Gravy),2026-03,19,Non-Veg Starters,130,2470
+Chilli Chicken (Gravy),2026-04,10,Non-Veg Starters,130,1300
+Chilli Chicken (Gravy),2026-05,17,Non-Veg Starters,130,2210
+Chilli Chicken (Gravy),2026-06,13,Non-Veg Starters,130,1690
+Chilli Chicken (Gravy),2026-07,11,Non-Veg Starters,130,1430
+Chilli Chicken (Gravy),2026-08,10,Non-Veg Starters,130,1300
+Chilli Chicken (Gravy),2026-09,10,Non-Veg Starters,130,1300
+Chilli Chicken (Gravy),2026-10,12,Non-Veg Starters,130,1560
+Chilli Chicken (Gravy),2026-11,16,Non-Veg Starters,130,2080
+Plain Rice,2025-12,40,Rice,50,2000
+Plain Rice,2026-01,43,Rice,50,2150
+Plain Rice,2026-02,41,Rice,50,2050
+Plain Rice,2026-03,43,Rice,50,2150
+Plain Rice,2026-04,36,Rice,50,1800
+Plain Rice,2026-05,27,Rice,50,1350
+Plain Rice,2026-06,33,Rice,50,1650
+Plain Rice,2026-07,35,Rice,50,1750
+Plain Rice,2026-08,32,Rice,50,1600
+Plain Rice,2026-09,35,Rice,50,1750
+Plain Rice,2026-10,46,Rice,50,2300
+Plain Rice,2026-11,38,Rice,50,1900
+Jeera Rice,2025-12,48,Rice,60,2880
+Jeera Rice,2026-01,31,Rice,60,1860
+Jeera Rice,2026-02,35,Rice,60,2100
+Jeera Rice,2026-03,27,Rice,60,1620
+Jeera Rice,2026-04,32,Rice,60,1920
+Jeera Rice,2026-05,34,Rice,60,2040
+Jeera Rice,2026-06,22,Rice,60,1320
+Jeera Rice,2026-07,41,Rice,60,2460
+Jeera Rice,2026-08,13,Rice,60,780
+Jeera Rice,2026-09,29,Rice,60,1740
+Jeera Rice,2026-10,25,Rice,60,1500
+Jeera Rice,2026-11,36,Rice,60,2160
+Masala Rice,2025-12,54,Rice,60,3240
+Masala Rice,2026-01,35,Rice,60,2100
+Masala Rice,2026-02,32,Rice,60,1920
+Masala Rice,2026-03,37,Rice,60,2220
+Masala Rice,2026-04,36,Rice,60,2160
+Masala Rice,2026-05,30,Rice,60,1800
+Masala Rice,2026-06,44,Rice,60,2640
+Masala Rice,2026-07,28,Rice,60,1680
+Masala Rice,2026-08,38,Rice,60,2280
+Masala Rice,2026-09,29,Rice,60,1740
+Masala Rice,2026-10,28,Rice,60,1680
+Masala Rice,2026-11,41,Rice,60,2460
+Matar Pulao,2025-12,39,Rice,70,2730
+Matar Pulao,2026-01,37,Rice,70,2590
+Matar Pulao,2026-02,22,Rice,70,1540
+Matar Pulao,2026-03,35,Rice,70,2450
+Matar Pulao,2026-04,33,Rice,70,2310
+Matar Pulao,2026-05,29,Rice,70,2030
+Matar Pulao,2026-06,34,Rice,70,2380
+Matar Pulao,2026-07,26,Rice,70,1820
+Matar Pulao,2026-08,29,Rice,70,2030
+Matar Pulao,2026-09,36,Rice,70,2520
+Matar Pulao,2026-10,27,Rice,70,1890
+Matar Pulao,2026-11,29,Rice,70,2030
+Curd Rice,2025-12,31,Rice,80,2480
+Curd Rice,2026-01,37,Rice,80,2960
+Curd Rice,2026-02,36,Rice,80,2880
+Curd Rice,2026-03,29,Rice,80,2320
+Curd Rice,2026-04,22,Rice,80,1760
+Curd Rice,2026-05,28,Rice,80,2240
+Curd Rice,2026-06,24,Rice,80,1920
+Curd Rice,2026-07,32,Rice,80,2560
+Curd Rice,2026-08,28,Rice,80,2240
+Curd Rice,2026-09,28,Rice,80,2240
+Curd Rice,2026-10,28,Rice,80,2240
+Curd Rice,2026-11,32,Rice,80,2560
+Veg Pulao,2025-12,36,Rice,80,2880
+Veg Pulao,2026-01,39,Rice,80,3120
+Veg Pulao,2026-02,29,Rice,80,2320
+Veg Pulao,2026-03,23,Rice,80,1840
+Veg Pulao,2026-04,27,Rice,80,2160
+Veg Pulao,2026-05,28,Rice,80,2240
+Veg Pulao,2026-06,25,Rice,80,2000
+Veg Pulao,2026-07,25,Rice,80,2000
+Veg Pulao,2026-08,20,Rice,80,1600
+Veg Pulao,2026-09,28,Rice,80,2240
+Veg Pulao,2026-10,27,Rice,80,2160
+Veg Pulao,2026-11,31,Rice,80,2480
+TOUR Special Rice,2025-12,22,Rice,100,2200
+TOUR Special Rice,2026-01,27,Rice,100,2700
+TOUR Special Rice,2026-02,29,Rice,100,2900
+TOUR Special Rice,2026-03,30,Rice,100,3000
+TOUR Special Rice,2026-04,23,Rice,100,2300
+TOUR Special Rice,2026-05,36,Rice,100,3600
+TOUR Special Rice,2026-06,33,Rice,100,3300
+TOUR Special Rice,2026-07,19,Rice,100,1900
+TOUR Special Rice,2026-08,21,Rice,100,2100
+TOUR Special Rice,2026-09,24,Rice,100,2400
+TOUR Special Rice,2026-10,30,Rice,100,3000
+TOUR Special Rice,2026-11,34,Rice,100,3400
+Veg Biryani,2025-12,21,Veg Biryani,80,1680
+Veg Biryani,2026-01,10,Veg Biryani,80,800
+Veg Biryani,2026-02,12,Veg Biryani,80,960
+Veg Biryani,2026-03,12,Veg Biryani,80,960
+Veg Biryani,2026-04,11,Veg Biryani,80,880
+Veg Biryani,2026-05,16,Veg Biryani,80,1280
+Veg Biryani,2026-06,14,Veg Biryani,80,1120
+Veg Biryani,2026-07,15,Veg Biryani,80,1200
+Veg Biryani,2026-08,15,Veg Biryani,80,1200
+Veg Biryani,2026-09,15,Veg Biryani,80,1200
+Veg Biryani,2026-10,16,Veg Biryani,80,1280
+Veg Biryani,2026-11,15,Veg Biryani,80,1200
+Paneer Biryani,2025-12,15,Veg Biryani,100,1500
+Paneer Biryani,2026-01,17,Veg Biryani,100,1700
+Paneer Biryani,2026-02,15,Veg Biryani,100,1500
+Paneer Biryani,2026-03,21,Veg Biryani,100,2100
+Paneer Biryani,2026-04,11,Veg Biryani,100,1100
+Paneer Biryani,2026-05,8,Veg Biryani,100,800
+Paneer Biryani,2026-06,10,Veg Biryani,100,1000
+Paneer Biryani,2026-07,10,Veg Biryani,100,1000
+Paneer Biryani,2026-08,17,Veg Biryani,100,1700
+Paneer Biryani,2026-09,19,Veg Biryani,100,1900
+Paneer Biryani,2026-10,24,Veg Biryani,100,2400
+Paneer Biryani,2026-11,7,Veg Biryani,100,700
+Egg Biryani,2025-12,16,Non-Veg Biryani,80,1280
+Egg Biryani,2026-01,17,Non-Veg Biryani,80,1360
+Egg Biryani,2026-02,22,Non-Veg Biryani,80,1760
+Egg Biryani,2026-03,21,Non-Veg Biryani,80,1680
+Egg Biryani,2026-04,17,Non-Veg Biryani,80,1360
+Egg Biryani,2026-05,20,Non-Veg Biryani,80,1600
+Egg Biryani,2026-06,16,Non-Veg Biryani,80,1280
+Egg Biryani,2026-07,13,Non-Veg Biryani,80,1040
+Egg Biryani,2026-08,17,Non-Veg Biryani,80,1360
+Egg Biryani,2026-09,12,Non-Veg Biryani,80,960
+Egg Biryani,2026-10,20,Non-Veg Biryani,80,1600
+Egg Biryani,2026-11,14,Non-Veg Biryani,80,1120
+Hyderabadi Chicken Biryani,2025-12,24,Non-Veg Biryani,90,2160
+Hyderabadi Chicken Biryani,2026-01,21,Non-Veg Biryani,90,1890
+Hyderabadi Chicken Biryani,2026-02,19,Non-Veg Biryani,90,1710
+Hyderabadi Chicken Biryani,2026-03,10,Non-Veg Biryani,90,900
+Hyderabadi Chicken Biryani,2026-04,14,Non-Veg Biryani,90,1260
+Hyderabadi Chicken Biryani,2026-05,12,Non-Veg Biryani,90,1080
+Hyderabadi Chicken Biryani,2026-06,17,Non-Veg Biryani,90,1530
+Hyderabadi Chicken Biryani,2026-07,12,Non-Veg Biryani,90,1080
+Hyderabadi Chicken Biryani,2026-08,19,Non-Veg Biryani,90,1710
+Hyderabadi Chicken Biryani,2026-09,18,Non-Veg Biryani,90,1620
+Hyderabadi Chicken Biryani,2026-10,18,Non-Veg Biryani,90,1620
+Hyderabadi Chicken Biryani,2026-11,21,Non-Veg Biryani,90,1890
+Kolkata Chicken Biryani,2025-12,16,Non-Veg Biryani,100,1600
+Kolkata Chicken Biryani,2026-01,15,Non-Veg Biryani,100,1500
+Kolkata Chicken Biryani,2026-02,15,Non-Veg Biryani,100,1500
+Kolkata Chicken Biryani,2026-03,15,Non-Veg Biryani,100,1500
+Kolkata Chicken Biryani,2026-04,18,Non-Veg Biryani,100,1800
+Kolkata Chicken Biryani,2026-05,17,Non-Veg Biryani,100,1700
+Kolkata Chicken Biryani,2026-06,9,Non-Veg Biryani,100,900
+Kolkata Chicken Biryani,2026-07,16,Non-Veg Biryani,100,1600
+Kolkata Chicken Biryani,2026-08,12,Non-Veg Biryani,100,1200
+Kolkata Chicken Biryani,2026-09,18,Non-Veg Biryani,100,1800
+Kolkata Chicken Biryani,2026-10,18,Non-Veg Biryani,100,1800
+Kolkata Chicken Biryani,2026-11,10,Non-Veg Biryani,100,1000
+Kolhapuri Chicken Biryani,2025-12,19,Non-Veg Biryani,90,1710
+Kolhapuri Chicken Biryani,2026-01,23,Non-Veg Biryani,90,2070
+Kolhapuri Chicken Biryani,2026-02,10,Non-Veg Biryani,90,900
+Kolhapuri Chicken Biryani,2026-03,24,Non-Veg Biryani,90,2160
+Kolhapuri Chicken Biryani,2026-04,15,Non-Veg Biryani,90,1350
+Kolhapuri Chicken Biryani,2026-05,17,Non-Veg Biryani,90,1530
+Kolhapuri Chicken Biryani,2026-06,18,Non-Veg Biryani,90,1620
+Kolhapuri Chicken Biryani,2026-07,12,Non-Veg Biryani,90,1080
+Kolhapuri Chicken Biryani,2026-08,18,Non-Veg Biryani,90,1620
+Kolhapuri Chicken Biryani,2026-09,12,Non-Veg Biryani,90,1080
+Kolhapuri Chicken Biryani,2026-10,18,Non-Veg Biryani,90,1620
+Kolhapuri Chicken Biryani,2026-11,19,Non-Veg Biryani,90,1710
+TOUR Special Mutton Biryani,2025-12,12,Non-Veg Biryani,160,1920
+TOUR Special Mutton Biryani,2026-01,15,Non-Veg Biryani,160,2400
+TOUR Special Mutton Biryani,2026-02,17,Non-Veg Biryani,160,2720
+TOUR Special Mutton Biryani,2026-03,12,Non-Veg Biryani,160,1920
+TOUR Special Mutton Biryani,2026-04,15,Non-Veg Biryani,160,2400
+TOUR Special Mutton Biryani,2026-05,14,Non-Veg Biryani,160,2240
+TOUR Special Mutton Biryani,2026-06,20,Non-Veg Biryani,160,3200
+TOUR Special Mutton Biryani,2026-07,6,Non-Veg Biryani,160,960
+TOUR Special Mutton Biryani,2026-08,16,Non-Veg Biryani,160,2560
+TOUR Special Mutton Biryani,2026-09,8,Non-Veg Biryani,160,1280
+TOUR Special Mutton Biryani,2026-10,6,Non-Veg Biryani,160,960
+TOUR Special Mutton Biryani,2026-11,14,Non-Veg Biryani,160,2240
+Plain Curd,2025-12,21,Raita,30,630
+Plain Curd,2026-01,19,Raita,30,570
+Plain Curd,2026-02,17,Raita,30,510
+Plain Curd,2026-03,17,Raita,30,510
+Plain Curd,2026-04,13,Raita,30,390
+Plain Curd,2026-05,22,Raita,30,660
+Plain Curd,2026-06,20,Raita,30,600
+Plain Curd,2026-07,18,Raita,30,540
+Plain Curd,2026-08,18,Raita,30,540
+Plain Curd,2026-09,16,Raita,30,480
+Plain Curd,2026-10,22,Raita,30,660
+Plain Curd,2026-11,21,Raita,30,630
+Bundi Raita,2025-12,13,Raita,40,520
+Bundi Raita,2026-01,17,Raita,40,680
+Bundi Raita,2026-02,12,Raita,40,480
+Bundi Raita,2026-03,19,Raita,40,760
+Bundi Raita,2026-04,17,Raita,40,680
+Bundi Raita,2026-05,21,Raita,40,840
+Bundi Raita,2026-06,8,Raita,40,320
+Bundi Raita,2026-07,13,Raita,40,520
+Bundi Raita,2026-08,8,Raita,40,320
+Bundi Raita,2026-09,11,Raita,40,440
+Bundi Raita,2026-10,13,Raita,40,520
+Bundi Raita,2026-11,12,Raita,40,480
+Veg Raita,2025-12,23,Raita,45,1035
+Veg Raita,2026-01,17,Raita,45,765
+Veg Raita,2026-02,14,Raita,45,630
+Veg Raita,2026-03,14,Raita,45,630
+Veg Raita,2026-04,10,Raita,45,450
+Veg Raita,2026-05,10,Raita,45,450
+Veg Raita,2026-06,13,Raita,45,585
+Veg Raita,2026-07,11,Raita,45,495
+Veg Raita,2026-08,10,Raita,45,450
+Veg Raita,2026-09,13,Raita,45,585
+Veg Raita,2026-10,22,Raita,45,990
+Veg Raita,2026-11,12,Raita,45,540
+Cucumber Raita,2025-12,12,Raita,40,480
+Cucumber Raita,2026-01,19,Raita,40,760
+Cucumber Raita,2026-02,15,Raita,40,600
+Cucumber Raita,2026-03,13,Raita,40,520
+Cucumber Raita,2026-04,12,Raita,40,480
+Cucumber Raita,2026-05,13,Raita,40,520
+Cucumber Raita,2026-06,12,Raita,40,480
+Cucumber Raita,2026-07,8,Raita,40,320
+Cucumber Raita,2026-08,16,Raita,40,640
+Cucumber Raita,2026-09,14,Raita,40,560
+Cucumber Raita,2026-10,19,Raita,40,760
+Cucumber Raita,2026-11,18,Raita,40,720
+Fruit Raita,2025-12,23,Raita,60,1380
+Fruit Raita,2026-01,13,Raita,60,780
+Fruit Raita,2026-02,5,Raita,60,300
+Fruit Raita,2026-03,11,Raita,60,660
+Fruit Raita,2026-04,12,Raita,60,720
+Fruit Raita,2026-05,8,Raita,60,480
+Fruit Raita,2026-06,10,Raita,60,600
+Fruit Raita,2026-07,2,Raita,60,120
+Fruit Raita,2026-08,11,Raita,60,660
+Fruit Raita,2026-09,15,Raita,60,900
+Fruit Raita,2026-10,15,Raita,60,900
+Fruit Raita,2026-11,19,Raita,60,1140
+Plain Dal (Half),2025-12,22,Dal,60,1320
+Plain Dal (Half),2026-01,15,Dal,60,900
+Plain Dal (Half),2026-02,16,Dal,60,960
+Plain Dal (Half),2026-03,14,Dal,60,840
+Plain Dal (Half),2026-04,16,Dal,60,960
+Plain Dal (Half),2026-05,12,Dal,60,720
+Plain Dal (Half),2026-06,11,Dal,60,660
+Plain Dal (Half),2026-07,14,Dal,60,840
+Plain Dal (Half),2026-08,14,Dal,60,840
+Plain Dal (Half),2026-09,18,Dal,60,1080
+Plain Dal (Half),2026-10,15,Dal,60,900
+Plain Dal (Half),2026-11,24,Dal,60,1440
+Plain Dal (Full),2025-12,5,Dal,100,500
+Plain Dal (Full),2026-01,6,Dal,100,600
+Plain Dal (Full),2026-02,12,Dal,100,1200
+Plain Dal (Full),2026-03,13,Dal,100,1300
+Plain Dal (Full),2026-04,11,Dal,100,1100
+Plain Dal (Full),2026-05,6,Dal,100,600
+Plain Dal (Full),2026-06,7,Dal,100,700
+Plain Dal (Full),2026-07,4,Dal,100,400
+Plain Dal (Full),2026-08,9,Dal,100,900
+Plain Dal (Full),2026-09,5,Dal,100,500
+Plain Dal (Full),2026-10,11,Dal,100,1100
+Plain Dal (Full),2026-11,6,Dal,100,600
+Dal Fry (Half),2025-12,15,Dal,70,1050
+Dal Fry (Half),2026-01,22,Dal,70,1540
+Dal Fry (Half),2026-02,11,Dal,70,770
+Dal Fry (Half),2026-03,12,Dal,70,840
+Dal Fry (Half),2026-04,13,Dal,70,910
+Dal Fry (Half),2026-05,15,Dal,70,1050
+Dal Fry (Half),2026-06,17,Dal,70,1190
+Dal Fry (Half),2026-07,12,Dal,70,840
+Dal Fry (Half),2026-08,11,Dal,70,770
+Dal Fry (Half),2026-09,14,Dal,70,980
+Dal Fry (Half),2026-10,18,Dal,70,1260
+Dal Fry (Half),2026-11,17,Dal,70,1190
+Dal Fry (Full),2025-12,14,Dal,120,1680
+Dal Fry (Full),2026-01,10,Dal,120,1200
+Dal Fry (Full),2026-02,6,Dal,120,720
+Dal Fry (Full),2026-03,7,Dal,120,840
+Dal Fry (Full),2026-04,8,Dal,120,960
+Dal Fry (Full),2026-05,7,Dal,120,840
+Dal Fry (Full),2026-06,5,Dal,120,600
+Dal Fry (Full),2026-07,10,Dal,120,1200
+Dal Fry (Full),2026-08,8,Dal,120,960
+Dal Fry (Full),2026-09,7,Dal,120,840
+Dal Fry (Full),2026-10,7,Dal,120,840
+Dal Fry (Full),2026-11,4,Dal,120,480
+Dal Tadka (Half),2025-12,11,Dal,80,880
+Dal Tadka (Half),2026-01,13,Dal,80,1040
+Dal Tadka (Half),2026-02,10,Dal,80,800
+Dal Tadka (Half),2026-03,5,Dal,80,400
+Dal Tadka (Half),2026-04,13,Dal,80,1040
+Dal Tadka (Half),2026-05,14,Dal,80,1120
+Dal Tadka (Half),2026-06,20,Dal,80,1600
+Dal Tadka (Half),2026-07,13,Dal,80,1040
+Dal Tadka (Half),2026-08,16,Dal,80,1280
+Dal Tadka (Half),2026-09,17,Dal,80,1360
+Dal Tadka (Half),2026-10,16,Dal,80,1280
+Dal Tadka (Half),2026-11,11,Dal,80,880
+Dal Tadka (Full),2025-12,8,Dal,140,1120
+Dal Tadka (Full),2026-01,8,Dal,140,1120
+Dal Tadka (Full),2026-02,7,Dal,140,980
+Dal Tadka (Full),2026-03,6,Dal,140,840
+Dal Tadka (Full),2026-04,6,Dal,140,840
+Dal Tadka (Full),2026-05,4,Dal,140,560
+Dal Tadka (Full),2026-06,4,Dal,140,560
+Dal Tadka (Full),2026-07,5,Dal,140,700
+Dal Tadka (Full),2026-08,8,Dal,140,1120
+Dal Tadka (Full),2026-09,4,Dal,140,560
+Dal Tadka (Full),2026-10,12,Dal,140,1680
+Dal Tadka (Full),2026-11,8,Dal,140,1120
+Dal Butter Fry (Half),2025-12,12,Dal,80,960
+Dal Butter Fry (Half),2026-01,19,Dal,80,1520
+Dal Butter Fry (Half),2026-02,12,Dal,80,960
+Dal Butter Fry (Half),2026-03,10,Dal,80,800
+Dal Butter Fry (Half),2026-04,18,Dal,80,1440
+Dal Butter Fry (Half),2026-05,17,Dal,80,1360
+Dal Butter Fry (Half),2026-06,15,Dal,80,1200
+Dal Butter Fry (Half),2026-07,10,Dal,80,800
+Dal Butter Fry (Half),2026-08,10,Dal,80,800
+Dal Butter Fry (Half),2026-09,7,Dal,80,560
+Dal Butter Fry (Half),2026-10,17,Dal,80,1360
+Dal Butter Fry (Half),2026-11,13,Dal,80,1040
+Dal Butter Fry (Full),2025-12,11,Dal,140,1540
+Dal Butter Fry (Full),2026-01,13,Dal,140,1820
+Dal Butter Fry (Full),2026-02,11,Dal,140,1540
+Dal Butter Fry (Full),2026-03,9,Dal,140,1260
+Dal Butter Fry (Full),2026-04,6,Dal,140,840
+Dal Butter Fry (Full),2026-05,5,Dal,140,700
+Dal Butter Fry (Full),2026-06,8,Dal,140,1120
+Dal Butter Fry (Full),2026-07,14,Dal,140,1960
+Dal Butter Fry (Full),2026-08,14,Dal,140,1960
+Dal Butter Fry (Full),2026-09,7,Dal,140,980
+Dal Butter Fry (Full),2026-10,7,Dal,140,980
+Dal Butter Fry (Full),2026-11,16,Dal,140,2240
+Dal Makhani (Half),2025-12,24,Dal,90,2160
+Dal Makhani (Half),2026-01,13,Dal,90,1170
+Dal Makhani (Half),2026-02,17,Dal,90,1530
+Dal Makhani (Half),2026-03,15,Dal,90,1350
+Dal Makhani (Half),2026-04,15,Dal,90,1350
+Dal Makhani (Half),2026-05,19,Dal,90,1710
+Dal Makhani (Half),2026-06,12,Dal,90,1080
+Dal Makhani (Half),2026-07,11,Dal,90,990
+Dal Makhani (Half),2026-08,15,Dal,90,1350
+Dal Makhani (Half),2026-09,13,Dal,90,1170
+Dal Makhani (Half),2026-10,14,Dal,90,1260
+Dal Makhani (Half),2026-11,14,Dal,90,1260
+Dal Makhani (Full),2025-12,12,Dal,160,1920
+Dal Makhani (Full),2026-01,10,Dal,160,1600
+Dal Makhani (Full),2026-02,7,Dal,160,1120
+Dal Makhani (Full),2026-03,6,Dal,160,960
+Dal Makhani (Full),2026-04,6,Dal,160,960
+Dal Makhani (Full),2026-05,12,Dal,160,1920
+Dal Makhani (Full),2026-06,3,Dal,160,480
+Dal Makhani (Full),2026-07,7,Dal,160,1120
+Dal Makhani (Full),2026-08,8,Dal,160,1280
+Dal Makhani (Full),2026-09,4,Dal,160,640
+Dal Makhani (Full),2026-10,6,Dal,160,960
+Dal Makhani (Full),2026-11,7,Dal,160,1120
+TOUR Special Dal (Half),2025-12,10,Dal,100,1000
+TOUR Special Dal (Half),2026-01,11,Dal,100,1100
+TOUR Special Dal (Half),2026-02,11,Dal,100,1100
+TOUR Special Dal (Half),2026-03,5,Dal,100,500
+TOUR Special Dal (Half),2026-04,10,Dal,100,1000
+TOUR Special Dal (Half),2026-05,13,Dal,100,1300
+TOUR Special Dal (Half),2026-06,14,Dal,100,1400
+TOUR Special Dal (Half),2026-07,9,Dal,100,900
+TOUR Special Dal (Half),2026-08,10,Dal,100,1000
+TOUR Special Dal (Half),2026-09,14,Dal,100,1400
+TOUR Special Dal (Half),2026-10,14,Dal,100,1400
+TOUR Special Dal (Half),2026-11,16,Dal,100,1600
+TOUR Special Dal (Full),2025-12,5,Dal,180,900
+TOUR Special Dal (Full),2026-01,6,Dal,180,1080
+TOUR Special Dal (Full),2026-02,10,Dal,180,1800
+TOUR Special Dal (Full),2026-03,12,Dal,180,2160
+TOUR Special Dal (Full),2026-04,9,Dal,180,1620
+TOUR Special Dal (Full),2026-05,4,Dal,180,720
+TOUR Special Dal (Full),2026-06,3,Dal,180,540
+TOUR Special Dal (Full),2026-07,3,Dal,180,540
+TOUR Special Dal (Full),2026-08,7,Dal,180,1260
+TOUR Special Dal (Full),2026-09,5,Dal,180,900
+TOUR Special Dal (Full),2026-10,6,Dal,180,1080
+TOUR Special Dal (Full),2026-11,13,Dal,180,2340
+Aloo Jeera (Half),2025-12,13,Veg Sabji,60,780
+Aloo Jeera (Half),2026-01,19,Veg Sabji,60,1140
+Aloo Jeera (Half),2026-02,14,Veg Sabji,60,840
+Aloo Jeera (Half),2026-03,22,Veg Sabji,60,1320
+Aloo Jeera (Half),2026-04,16,Veg Sabji,60,960
+Aloo Jeera (Half),2026-05,17,Veg Sabji,60,1020
+Aloo Jeera (Half),2026-06,19,Veg Sabji,60,1140
+Aloo Jeera (Half),2026-07,15,Veg Sabji,60,900
+Aloo Jeera (Half),2026-08,19,Veg Sabji,60,1140
+Aloo Jeera (Half),2026-09,13,Veg Sabji,60,780
+Aloo Jeera (Half),2026-10,16,Veg Sabji,60,960
+Aloo Jeera (Half),2026-11,23,Veg Sabji,60,1380
+Aloo Jeera (Full),2025-12,5,Veg Sabji,100,500
+Aloo Jeera (Full),2026-01,5,Veg Sabji,100,500
+Aloo Jeera (Full),2026-02,14,Veg Sabji,100,1400
+Aloo Jeera (Full),2026-03,3,Veg Sabji,100,300
+Aloo Jeera (Full),2026-04,11,Veg Sabji,100,1100
+Aloo Jeera (Full),2026-05,5,Veg Sabji,100,500
+Aloo Jeera (Full),2026-06,11,Veg Sabji,100,1100
+Aloo Jeera (Full),2026-07,7,Veg Sabji,100,700
+Aloo Jeera (Full),2026-08,11,Veg Sabji,100,1100
+Aloo Jeera (Full),2026-09,12,Veg Sabji,100,1200
+Aloo Jeera (Full),2026-10,9,Veg Sabji,100,900
+Aloo Jeera (Full),2026-11,8,Veg Sabji,100,800
+Aloo Matar (Half),2025-12,16,Veg Sabji,70,1120
+Aloo Matar (Half),2026-01,25,Veg Sabji,70,1750
+Aloo Matar (Half),2026-02,16,Veg Sabji,70,1120
+Aloo Matar (Half),2026-03,17,Veg Sabji,70,1190
+Aloo Matar (Half),2026-04,22,Veg Sabji,70,1540
+Aloo Matar (Half),2026-05,15,Veg Sabji,70,1050
+Aloo Matar (Half),2026-06,17,Veg Sabji,70,1190
+Aloo Matar (Half),2026-07,6,Veg Sabji,70,420
+Aloo Matar (Half),2026-08,18,Veg Sabji,70,1260
+Aloo Matar (Half),2026-09,20,Veg Sabji,70,1400
+Aloo Matar (Half),2026-10,15,Veg Sabji,70,1050
+Aloo Matar (Half),2026-11,27,Veg Sabji,70,1890
+Aloo Matar (Full),2025-12,11,Veg Sabji,110,1210
+Aloo Matar (Full),2026-01,11,Veg Sabji,110,1210
+Aloo Matar (Full),2026-02,9,Veg Sabji,110,990
+Aloo Matar (Full),2026-03,8,Veg Sabji,110,880
+Aloo Matar (Full),2026-04,9,Veg Sabji,110,990
+Aloo Matar (Full),2026-05,9,Veg Sabji,110,990
+Aloo Matar (Full),2026-06,11,Veg Sabji,110,1210
+Aloo Matar (Full),2026-07,7,Veg Sabji,110,770
+Aloo Matar (Full),2026-08,4,Veg Sabji,110,440
+Aloo Matar (Full),2026-09,10,Veg Sabji,110,1100
+Aloo Matar (Full),2026-10,10,Veg Sabji,110,1100
+Aloo Matar (Full),2026-11,11,Veg Sabji,110,1210
+Aloo Shimla (Half),2025-12,14,Veg Sabji,70,980
+Aloo Shimla (Half),2026-01,17,Veg Sabji,70,1190
+Aloo Shimla (Half),2026-02,18,Veg Sabji,70,1260
+Aloo Shimla (Half),2026-03,22,Veg Sabji,70,1540
+Aloo Shimla (Half),2026-04,9,Veg Sabji,70,630
+Aloo Shimla (Half),2026-05,16,Veg Sabji,70,1120
+Aloo Shimla (Half),2026-06,12,Veg Sabji,70,840
+Aloo Shimla (Half),2026-07,12,Veg Sabji,70,840
+Aloo Shimla (Half),2026-08,11,Veg Sabji,70,770
+Aloo Shimla (Half),2026-09,15,Veg Sabji,70,1050
+Aloo Shimla (Half),2026-10,18,Veg Sabji,70,1260
+Aloo Shimla (Half),2026-11,23,Veg Sabji,70,1610
+Aloo Shimla (Full),2025-12,10,Veg Sabji,110,1100
+Aloo Shimla (Full),2026-01,15,Veg Sabji,110,1650
+Aloo Shimla (Full),2026-02,10,Veg Sabji,110,1100
+Aloo Shimla (Full),2026-03,10,Veg Sabji,110,1100
+Aloo Shimla (Full),2026-04,12,Veg Sabji,110,1320
+Aloo Shimla (Full),2026-05,8,Veg Sabji,110,880
+Aloo Shimla (Full),2026-06,9,Veg Sabji,110,990
+Aloo Shimla (Full),2026-07,8,Veg Sabji,110,880
+Aloo Shimla (Full),2026-08,7,Veg Sabji,110,770
+Aloo Shimla (Full),2026-09,9,Veg Sabji,110,990
+Aloo Shimla (Full),2026-10,13,Veg Sabji,110,1430
+Aloo Shimla (Full),2026-11,13,Veg Sabji,110,1430
+Sev Tamatar (Half),2025-12,26,Veg Sabji,80,2080
+Sev Tamatar (Half),2026-01,15,Veg Sabji,80,1200
+Sev Tamatar (Half),2026-02,14,Veg Sabji,80,1120
+Sev Tamatar (Half),2026-03,21,Veg Sabji,80,1680
+Sev Tamatar (Half),2026-04,20,Veg Sabji,80,1600
+Sev Tamatar (Half),2026-05,19,Veg Sabji,80,1520
+Sev Tamatar (Half),2026-06,18,Veg Sabji,80,1440
+Sev Tamatar (Half),2026-07,14,Veg Sabji,80,1120
+Sev Tamatar (Half),2026-08,24,Veg Sabji,80,1920
+Sev Tamatar (Half),2026-09,13,Veg Sabji,80,1040
+Sev Tamatar (Half),2026-10,9,Veg Sabji,80,720
+Sev Tamatar (Half),2026-11,21,Veg Sabji,80,1680
+Sev Tamatar (Full),2025-12,5,Veg Sabji,140,700
+Sev Tamatar (Full),2026-01,9,Veg Sabji,140,1260
+Sev Tamatar (Full),2026-02,11,Veg Sabji,140,1540
+Sev Tamatar (Full),2026-03,8,Veg Sabji,140,1120
+Sev Tamatar (Full),2026-04,8,Veg Sabji,140,1120
+Sev Tamatar (Full),2026-05,13,Veg Sabji,140,1820
+Sev Tamatar (Full),2026-06,10,Veg Sabji,140,1400
+Sev Tamatar (Full),2026-07,7,Veg Sabji,140,980
+Sev Tamatar (Full),2026-08,5,Veg Sabji,140,700
+Sev Tamatar (Full),2026-09,11,Veg Sabji,140,1540
+Sev Tamatar (Full),2026-10,10,Veg Sabji,140,1400
+Sev Tamatar (Full),2026-11,16,Veg Sabji,140,2240
+Doodh Sev Bhaji (Half),2025-12,13,Veg Sabji,80,1040
+Doodh Sev Bhaji (Half),2026-01,17,Veg Sabji,80,1360
+Doodh Sev Bhaji (Half),2026-02,20,Veg Sabji,80,1600
+Doodh Sev Bhaji (Half),2026-03,23,Veg Sabji,80,1840
+Doodh Sev Bhaji (Half),2026-04,11,Veg Sabji,80,880
+Doodh Sev Bhaji (Half),2026-05,15,Veg Sabji,80,1200
+Doodh Sev Bhaji (Half),2026-06,14,Veg Sabji,80,1120
+Doodh Sev Bhaji (Half),2026-07,15,Veg Sabji,80,1200
+Doodh Sev Bhaji (Half),2026-08,18,Veg Sabji,80,1440
+Doodh Sev Bhaji (Half),2026-09,14,Veg Sabji,80,1120
+Doodh Sev Bhaji (Half),2026-10,21,Veg Sabji,80,1680
+Doodh Sev Bhaji (Half),2026-11,20,Veg Sabji,80,1600
+Doodh Sev Bhaji (Full),2025-12,7,Veg Sabji,140,980
+Doodh Sev Bhaji (Full),2026-01,8,Veg Sabji,140,1120
+Doodh Sev Bhaji (Full),2026-02,9,Veg Sabji,140,1260
+Doodh Sev Bhaji (Full),2026-03,10,Veg Sabji,140,1400
+Doodh Sev Bhaji (Full),2026-04,7,Veg Sabji,140,980
+Doodh Sev Bhaji (Full),2026-05,9,Veg Sabji,140,1260
+Doodh Sev Bhaji (Full),2026-06,9,Veg Sabji,140,1260
+Doodh Sev Bhaji (Full),2026-07,11,Veg Sabji,140,1540
+Doodh Sev Bhaji (Full),2026-08,7,Veg Sabji,140,980
+Doodh Sev Bhaji (Full),2026-09,9,Veg Sabji,140,1260
+Doodh Sev Bhaji (Full),2026-10,12,Veg Sabji,140,1680
+Doodh Sev Bhaji (Full),2026-11,14,Veg Sabji,140,1960
+Mix Veg (Half),2025-12,16,Veg Sabji,100,1600
+Mix Veg (Half),2026-01,27,Veg Sabji,100,2700
+Mix Veg (Half),2026-02,19,Veg Sabji,100,1900
+Mix Veg (Half),2026-03,20,Veg Sabji,100,2000
+Mix Veg (Half),2026-04,10,Veg Sabji,100,1000
+Mix Veg (Half),2026-05,10,Veg Sabji,100,1000
+Mix Veg (Half),2026-06,15,Veg Sabji,100,1500
+Mix Veg (Half),2026-07,10,Veg Sabji,100,1000
+Mix Veg (Half),2026-08,14,Veg Sabji,100,1400
+Mix Veg (Half),2026-09,14,Veg Sabji,100,1400
+Mix Veg (Half),2026-10,16,Veg Sabji,100,1600
+Mix Veg (Half),2026-11,19,Veg Sabji,100,1900
+Mix Veg (Full),2025-12,4,Veg Sabji,180,720
+Mix Veg (Full),2026-01,13,Veg Sabji,180,2340
+Mix Veg (Full),2026-02,10,Veg Sabji,180,1800
+Mix Veg (Full),2026-03,8,Veg Sabji,180,1440
+Mix Veg (Full),2026-04,5,Veg Sabji,180,900
+Mix Veg (Full),2026-05,12,Veg Sabji,180,2160
+Mix Veg (Full),2026-06,10,Veg Sabji,180,1800
+Mix Veg (Full),2026-07,10,Veg Sabji,180,1800
+Mix Veg (Full),2026-08,6,Veg Sabji,180,1080
+Mix Veg (Full),2026-09,6,Veg Sabji,180,1080
+Mix Veg (Full),2026-10,8,Veg Sabji,180,1440
+Mix Veg (Full),2026-11,10,Veg Sabji,180,1800
+Veg Jhalfrezi (Half),2025-12,23,Veg Sabji,110,2530
+Veg Jhalfrezi (Half),2026-01,20,Veg Sabji,110,2200
+Veg Jhalfrezi (Half),2026-02,12,Veg Sabji,110,1320
+Veg Jhalfrezi (Half),2026-03,11,Veg Sabji,110,1210
+Veg Jhalfrezi (Half),2026-04,17,Veg Sabji,110,1870
+Veg Jhalfrezi (Half),2026-05,17,Veg Sabji,110,1870
+Veg Jhalfrezi (Half),2026-06,9,Veg Sabji,110,990
+Veg Jhalfrezi (Half),2026-07,11,Veg Sabji,110,1210
+Veg Jhalfrezi (Half),2026-08,10,Veg Sabji,110,1100
+Veg Jhalfrezi (Half),2026-09,11,Veg Sabji,110,1210
+Veg Jhalfrezi (Half),2026-10,20,Veg Sabji,110,2200
+Veg Jhalfrezi (Half),2026-11,13,Veg Sabji,110,1430
+Veg Jhalfrezi (Full),2025-12,12,Veg Sabji,190,2280
+Veg Jhalfrezi (Full),2026-01,3,Veg Sabji,190,570
+Veg Jhalfrezi (Full),2026-02,8,Veg Sabji,190,1520
+Veg Jhalfrezi (Full),2026-03,4,Veg Sabji,190,760
+Veg Jhalfrezi (Full),2026-04,13,Veg Sabji,190,2470
+Veg Jhalfrezi (Full),2026-05,10,Veg Sabji,190,1900
+Veg Jhalfrezi (Full),2026-06,10,Veg Sabji,190,1900
+Veg Jhalfrezi (Full),2026-07,3,Veg Sabji,190,570
+Veg Jhalfrezi (Full),2026-08,8,Veg Sabji,190,1520
+Veg Jhalfrezi (Full),2026-09,14,Veg Sabji,190,2660
+Veg Jhalfrezi (Full),2026-10,8,Veg Sabji,190,1520
+Veg Jhalfrezi (Full),2026-11,11,Veg Sabji,190,2090
+Veg Kolhapuri (Half),2025-12,19,Veg Sabji,110,2090
+Veg Kolhapuri (Half),2026-01,9,Veg Sabji,110,990
+Veg Kolhapuri (Half),2026-02,17,Veg Sabji,110,1870
+Veg Kolhapuri (Half),2026-03,22,Veg Sabji,110,2420
+Veg Kolhapuri (Half),2026-04,18,Veg Sabji,110,1980
+Veg Kolhapuri (Half),2026-05,13,Veg Sabji,110,1430
+Veg Kolhapuri (Half),2026-06,19,Veg Sabji,110,2090
+Veg Kolhapuri (Half),2026-07,12,Veg Sabji,110,1320
+Veg Kolhapuri (Half),2026-08,21,Veg Sabji,110,2310
+Veg Kolhapuri (Half),2026-09,18,Veg Sabji,110,1980
+Veg Kolhapuri (Half),2026-10,18,Veg Sabji,110,1980
+Veg Kolhapuri (Half),2026-11,16,Veg Sabji,110,1760
+Veg Kolhapuri (Full),2025-12,7,Veg Sabji,190,1330
+Veg Kolhapuri (Full),2026-01,6,Veg Sabji,190,1140
+Veg Kolhapuri (Full),2026-02,9,Veg Sabji,190,1710
+Veg Kolhapuri (Full),2026-03,10,Veg Sabji,190,1900
+Veg Kolhapuri (Full),2026-04,10,Veg Sabji,190,1900
+Veg Kolhapuri (Full),2026-05,12,Veg Sabji,190,2280
+Veg Kolhapuri (Full),2026-06,5,Veg Sabji,190,950
+Veg Kolhapuri (Full),2026-07,11,Veg Sabji,190,2090
+Veg Kolhapuri (Full),2026-08,9,Veg Sabji,190,1710
+Veg Kolhapuri (Full),2026-09,7,Veg Sabji,190,1330
+Veg Kolhapuri (Full),2026-10,4,Veg Sabji,190,760
+Veg Kolhapuri (Full),2026-11,6,Veg Sabji,190,1140
+Mushroom Masala (Half),2025-12,21,Veg Sabji,100,2100
+Mushroom Masala (Half),2026-01,15,Veg Sabji,100,1500
+Mushroom Masala (Half),2026-02,19,Veg Sabji,100,1900
+Mushroom Masala (Half),2026-03,20,Veg Sabji,100,2000
+Mushroom Masala (Half),2026-04,15,Veg Sabji,100,1500
+Mushroom Masala (Half),2026-05,12,Veg Sabji,100,1200
+Mushroom Masala (Half),2026-06,15,Veg Sabji,100,1500
+Mushroom Masala (Half),2026-07,11,Veg Sabji,100,1100
+Mushroom Masala (Half),2026-08,13,Veg Sabji,100,1300
+Mushroom Masala (Half),2026-09,17,Veg Sabji,100,1700
+Mushroom Masala (Half),2026-10,16,Veg Sabji,100,1600
+Mushroom Masala (Half),2026-11,18,Veg Sabji,100,1800
+Mushroom Masala (Full),2025-12,10,Veg Sabji,180,1800
+Mushroom Masala (Full),2026-01,8,Veg Sabji,180,1440
+Mushroom Masala (Full),2026-02,12,Veg Sabji,180,2160
+Mushroom Masala (Full),2026-03,5,Veg Sabji,180,900
+Mushroom Masala (Full),2026-04,11,Veg Sabji,180,1980
+Mushroom Masala (Full),2026-05,10,Veg Sabji,180,1800
+Mushroom Masala (Full),2026-06,4,Veg Sabji,180,720
+Mushroom Masala (Full),2026-07,2,Veg Sabji,180,360
+Mushroom Masala (Full),2026-08,11,Veg Sabji,180,1980
+Mushroom Masala (Full),2026-09,10,Veg Sabji,180,1800
+Mushroom Masala (Full),2026-10,6,Veg Sabji,180,1080
+Mushroom Masala (Full),2026-11,9,Veg Sabji,180,1620
+Matar Mushroom (Half),2025-12,18,Veg Sabji,110,1980
+Matar Mushroom (Half),2026-01,16,Veg Sabji,110,1760
+Matar Mushroom (Half),2026-02,15,Veg Sabji,110,1650
+Matar Mushroom (Half),2026-03,10,Veg Sabji,110,1100
+Matar Mushroom (Half),2026-04,16,Veg Sabji,110,1760
+Matar Mushroom (Half),2026-05,16,Veg Sabji,110,1760
+Matar Mushroom (Half),2026-06,13,Veg Sabji,110,1430
+Matar Mushroom (Half),2026-07,17,Veg Sabji,110,1870
+Matar Mushroom (Half),2026-08,15,Veg Sabji,110,1650
+Matar Mushroom (Half),2026-09,21,Veg Sabji,110,2310
+Matar Mushroom (Half),2026-10,18,Veg Sabji,110,1980
+Matar Mushroom (Half),2026-11,14,Veg Sabji,110,1540
+Matar Mushroom (Full),2025-12,5,Veg Sabji,190,950
+Matar Mushroom (Full),2026-01,11,Veg Sabji,190,2090
+Matar Mushroom (Full),2026-02,7,Veg Sabji,190,1330
+Matar Mushroom (Full),2026-03,5,Veg Sabji,190,950
+Matar Mushroom (Full),2026-04,7,Veg Sabji,190,1330
+Matar Mushroom (Full),2026-05,12,Veg Sabji,190,2280
+Matar Mushroom (Full),2026-06,10,Veg Sabji,190,1900
+Matar Mushroom (Full),2026-07,10,Veg Sabji,190,1900
+Matar Mushroom (Full),2026-08,3,Veg Sabji,190,570
+Matar Mushroom (Full),2026-09,11,Veg Sabji,190,2090
+Matar Mushroom (Full),2026-10,6,Veg Sabji,190,1140
+Matar Mushroom (Full),2026-11,17,Veg Sabji,190,3230
+Matar Paneer (Half),2025-12,12,Paneer Sabji,110,1320
+Matar Paneer (Half),2026-01,13,Paneer Sabji,110,1430
+Matar Paneer (Half),2026-02,11,Paneer Sabji,110,1210
+Matar Paneer (Half),2026-03,19,Paneer Sabji,110,2090
+Matar Paneer (Half),2026-04,23,Paneer Sabji,110,2530
+Matar Paneer (Half),2026-05,11,Paneer Sabji,110,1210
+Matar Paneer (Half),2026-06,17,Paneer Sabji,110,1870
+Matar Paneer (Half),2026-07,14,Paneer Sabji,110,1540
+Matar Paneer (Half),2026-08,12,Paneer Sabji,110,1320
+Matar Paneer (Half),2026-09,23,Paneer Sabji,110,2530
+Matar Paneer (Half),2026-10,23,Paneer Sabji,110,2530
+Matar Paneer (Half),2026-11,19,Paneer Sabji,110,2090
+Matar Paneer (Full),2025-12,9,Paneer Sabji,200,1800
+Matar Paneer (Full),2026-01,5,Paneer Sabji,200,1000
+Matar Paneer (Full),2026-02,5,Paneer Sabji,200,1000
+Matar Paneer (Full),2026-03,6,Paneer Sabji,200,1200
+Matar Paneer (Full),2026-04,17,Paneer Sabji,200,3400
+Matar Paneer (Full),2026-05,12,Paneer Sabji,200,2400
+Matar Paneer (Full),2026-06,4,Paneer Sabji,200,800
+Matar Paneer (Full),2026-07,11,Paneer Sabji,200,2200
+Matar Paneer (Full),2026-08,10,Paneer Sabji,200,2000
+Matar Paneer (Full),2026-09,8,Paneer Sabji,200,1600
+Matar Paneer (Full),2026-10,8,Paneer Sabji,200,1600
+Matar Paneer (Full),2026-11,8,Paneer Sabji,200,1600
+Shahi Paneer (Half),2025-12,15,Paneer Sabji,150,2250
+Shahi Paneer (Half),2026-01,16,Paneer Sabji,150,2400
+Shahi Paneer (Half),2026-02,15,Paneer Sabji,150,2250
+Shahi Paneer (Half),2026-03,11,Paneer Sabji,150,1650
+Shahi Paneer (Half),2026-04,16,Paneer Sabji,150,2400
+Shahi Paneer (Half),2026-05,15,Paneer Sabji,150,2250
+Shahi Paneer (Half),2026-06,13,Paneer Sabji,150,1950
+Shahi Paneer (Half),2026-07,8,Paneer Sabji,150,1200
+Shahi Paneer (Half),2026-08,12,Paneer Sabji,150,1800
+Shahi Paneer (Half),2026-09,9,Paneer Sabji,150,1350
+Shahi Paneer (Half),2026-10,10,Paneer Sabji,150,1500
+Shahi Paneer (Half),2026-11,20,Paneer Sabji,150,3000
+Shahi Paneer (Full),2025-12,7,Paneer Sabji,260,1820
+Shahi Paneer (Full),2026-01,8,Paneer Sabji,260,2080
+Shahi Paneer (Full),2026-02,3,Paneer Sabji,260,780
+Shahi Paneer (Full),2026-03,8,Paneer Sabji,260,2080
+Shahi Paneer (Full),2026-04,6,Paneer Sabji,260,1560
+Shahi Paneer (Full),2026-05,11,Paneer Sabji,260,2860
+Shahi Paneer (Full),2026-06,6,Paneer Sabji,260,1560
+Shahi Paneer (Full),2026-07,8,Paneer Sabji,260,2080
+Shahi Paneer (Full),2026-08,8,Paneer Sabji,260,2080
+Shahi Paneer (Full),2026-09,6,Paneer Sabji,260,1560
+Shahi Paneer (Full),2026-10,7,Paneer Sabji,260,1820
+Shahi Paneer (Full),2026-11,8,Paneer Sabji,260,2080
+Kadai Paneer (Half),2025-12,19,Paneer Sabji,120,2280
+Kadai Paneer (Half),2026-01,16,Paneer Sabji,120,1920
+Kadai Paneer (Half),2026-02,11,Paneer Sabji,120,1320
+Kadai Paneer (Half),2026-03,16,Paneer Sabji,120,1920
+Kadai Paneer (Half),2026-04,13,Paneer Sabji,120,1560
+Kadai Paneer (Half),2026-05,12,Paneer Sabji,120,1440
+Kadai Paneer (Half),2026-06,12,Paneer Sabji,120,1440
+Kadai Paneer (Half),2026-07,13,Paneer Sabji,120,1560
+Kadai Paneer (Half),2026-08,12,Paneer Sabji,120,1440
+Kadai Paneer (Half),2026-09,15,Paneer Sabji,120,1800
+Kadai Paneer (Half),2026-10,15,Paneer Sabji,120,1800
+Kadai Paneer (Half),2026-11,24,Paneer Sabji,120,2880
+Kadai Paneer (Full),2025-12,10,Paneer Sabji,220,2200
+Kadai Paneer (Full),2026-01,9,Paneer Sabji,220,1980
+Kadai Paneer (Full),2026-02,8,Paneer Sabji,220,1760
+Kadai Paneer (Full),2026-03,5,Paneer Sabji,220,1100
+Kadai Paneer (Full),2026-04,8,Paneer Sabji,220,1760
+Kadai Paneer (Full),2026-05,7,Paneer Sabji,220,1540
+Kadai Paneer (Full),2026-06,11,Paneer Sabji,220,2420
+Kadai Paneer (Full),2026-07,6,Paneer Sabji,220,1320
+Kadai Paneer (Full),2026-08,11,Paneer Sabji,220,2420
+Kadai Paneer (Full),2026-09,7,Paneer Sabji,220,1540
+Kadai Paneer (Full),2026-10,8,Paneer Sabji,220,1760
+Kadai Paneer (Full),2026-11,6,Paneer Sabji,220,1320
+Paneer Masala (Half),2025-12,18,Paneer Sabji,120,2160
+Paneer Masala (Half),2026-01,15,Paneer Sabji,120,1800
+Paneer Masala (Half),2026-02,18,Paneer Sabji,120,2160
+Paneer Masala (Half),2026-03,10,Paneer Sabji,120,1200
+Paneer Masala (Half),2026-04,6,Paneer Sabji,120,720
+Paneer Masala (Half),2026-05,22,Paneer Sabji,120,2640
+Paneer Masala (Half),2026-06,10,Paneer Sabji,120,1200
+Paneer Masala (Half),2026-07,9,Paneer Sabji,120,1080
+Paneer Masala (Half),2026-08,13,Paneer Sabji,120,1560
+Paneer Masala (Half),2026-09,20,Paneer Sabji,120,2400
+Paneer Masala (Half),2026-10,13,Paneer Sabji,120,1560
+Paneer Masala (Half),2026-11,13,Paneer Sabji,120,1560
+Paneer Masala (Full),2025-12,6,Paneer Sabji,220,1320
+Paneer Masala (Full),2026-01,11,Paneer Sabji,220,2420
+Paneer Masala (Full),2026-02,4,Paneer Sabji,220,880
+Paneer Masala (Full),2026-03,14,Paneer Sabji,220,3080
+Paneer Masala (Full),2026-04,6,Paneer Sabji,220,1320
+Paneer Masala (Full),2026-05,2,Paneer Sabji,220,440
+Paneer Masala (Full),2026-06,5,Paneer Sabji,220,1100
+Paneer Masala (Full),2026-07,7,Paneer Sabji,220,1540
+Paneer Masala (Full),2026-08,9,Paneer Sabji,220,1980
+Paneer Masala (Full),2026-09,8,Paneer Sabji,220,1760
+Paneer Masala (Full),2026-10,5,Paneer Sabji,220,1100
+Paneer Masala (Full),2026-11,8,Paneer Sabji,220,1760
+Paneer Butter Masala (Half),2025-12,21,Paneer Sabji,140,2940
+Paneer Butter Masala (Half),2026-01,17,Paneer Sabji,140,2380
+Paneer Butter Masala (Half),2026-02,18,Paneer Sabji,140,2520
+Paneer Butter Masala (Half),2026-03,12,Paneer Sabji,140,1680
+Paneer Butter Masala (Half),2026-04,10,Paneer Sabji,140,1400
+Paneer Butter Masala (Half),2026-05,14,Paneer Sabji,140,1960
+Paneer Butter Masala (Half),2026-06,10,Paneer Sabji,140,1400
+Paneer Butter Masala (Half),2026-07,7,Paneer Sabji,140,980
+Paneer Butter Masala (Half),2026-08,18,Paneer Sabji,140,2520
+Paneer Butter Masala (Half),2026-09,20,Paneer Sabji,140,2800
+Paneer Butter Masala (Half),2026-10,13,Paneer Sabji,140,1820
+Paneer Butter Masala (Half),2026-11,13,Paneer Sabji,140,1820
+Paneer Butter Masala (Full),2025-12,6,Paneer Sabji,250,1500
+Paneer Butter Masala (Full),2026-01,8,Paneer Sabji,250,2000
+Paneer Butter Masala (Full),2026-02,7,Paneer Sabji,250,1750
+Paneer Butter Masala (Full),2026-03,11,Paneer Sabji,250,2750
+Paneer Butter Masala (Full),2026-04,7,Paneer Sabji,250,1750
+Paneer Butter Masala (Full),2026-05,7,Paneer Sabji,250,1750
+Paneer Butter Masala (Full),2026-06,8,Paneer Sabji,250,2000
+Paneer Butter Masala (Full),2026-07,4,Paneer Sabji,250,1000
+Paneer Butter Masala (Full),2026-08,6,Paneer Sabji,250,1500
+Paneer Butter Masala (Full),2026-09,10,Paneer Sabji,250,2500
+Paneer Butter Masala (Full),2026-10,8,Paneer Sabji,250,2000
+Paneer Butter Masala (Full),2026-11,3,Paneer Sabji,250,750
+Paneer Lababdar (Half),2025-12,14,Paneer Sabji,140,1960
+Paneer Lababdar (Half),2026-01,8,Paneer Sabji,140,1120
+Paneer Lababdar (Half),2026-02,13,Paneer Sabji,140,1820
+Paneer Lababdar (Half),2026-03,17,Paneer Sabji,140,2380
+Paneer Lababdar (Half),2026-04,14,Paneer Sabji,140,1960
+Paneer Lababdar (Half),2026-05,26,Paneer Sabji,140,3640
+Paneer Lababdar (Half),2026-06,6,Paneer Sabji,140,840
+Paneer Lababdar (Half),2026-07,11,Paneer Sabji,140,1540
+Paneer Lababdar (Half),2026-08,12,Paneer Sabji,140,1680
+Paneer Lababdar (Half),2026-09,13,Paneer Sabji,140,1820
+Paneer Lababdar (Half),2026-10,16,Paneer Sabji,140,2240
+Paneer Lababdar (Half),2026-11,16,Paneer Sabji,140,2240
+Paneer Lababdar (Full),2025-12,7,Paneer Sabji,250,1750
+Paneer Lababdar (Full),2026-01,13,Paneer Sabji,250,3250
+Paneer Lababdar (Full),2026-02,4,Paneer Sabji,250,1000
+Paneer Lababdar (Full),2026-03,5,Paneer Sabji,250,1250
+Paneer Lababdar (Full),2026-04,10,Paneer Sabji,250,2500
+Paneer Lababdar (Full),2026-05,8,Paneer Sabji,250,2000
+Paneer Lababdar (Full),2026-06,8,Paneer Sabji,250,2000
+Paneer Lababdar (Full),2026-07,3,Paneer Sabji,250,750
+Paneer Lababdar (Full),2026-08,5,Paneer Sabji,250,1250
+Paneer Lababdar (Full),2026-09,4,Paneer Sabji,250,1000
+Paneer Lababdar (Full),2026-10,2,Paneer Sabji,250,500
+Paneer Lababdar (Full),2026-11,5,Paneer Sabji,250,1250
+Paneer Do Pyaza (Half),2025-12,15,Paneer Sabji,130,1950
+Paneer Do Pyaza (Half),2026-01,12,Paneer Sabji,130,1560
+Paneer Do Pyaza (Half),2026-02,13,Paneer Sabji,130,1690
+Paneer Do Pyaza (Half),2026-03,15,Paneer Sabji,130,1950
+Paneer Do Pyaza (Half),2026-04,9,Paneer Sabji,130,1170
+Paneer Do Pyaza (Half),2026-05,12,Paneer Sabji,130,1560
+Paneer Do Pyaza (Half),2026-06,18,Paneer Sabji,130,2340
+Paneer Do Pyaza (Half),2026-07,16,Paneer Sabji,130,2080
+Paneer Do Pyaza (Half),2026-08,15,Paneer Sabji,130,1950
+Paneer Do Pyaza (Half),2026-09,17,Paneer Sabji,130,2210
+Paneer Do Pyaza (Half),2026-10,9,Paneer Sabji,130,1170
+Paneer Do Pyaza (Half),2026-11,19,Paneer Sabji,130,2470
+Paneer Do Pyaza (Full),2025-12,11,Paneer Sabji,230,2530
+Paneer Do Pyaza (Full),2026-01,8,Paneer Sabji,230,1840
+Paneer Do Pyaza (Full),2026-02,2,Paneer Sabji,230,460
+Paneer Do Pyaza (Full),2026-03,13,Paneer Sabji,230,2990
+Paneer Do Pyaza (Full),2026-04,6,Paneer Sabji,230,1380
+Paneer Do Pyaza (Full),2026-05,11,Paneer Sabji,230,2530
+Paneer Do Pyaza (Full),2026-06,2,Paneer Sabji,230,460
+Paneer Do Pyaza (Full),2026-07,9,Paneer Sabji,230,2070
+Paneer Do Pyaza (Full),2026-08,5,Paneer Sabji,230,1150
+Paneer Do Pyaza (Full),2026-09,7,Paneer Sabji,230,1610
+Paneer Do Pyaza (Full),2026-10,6,Paneer Sabji,230,1380
+Paneer Do Pyaza (Full),2026-11,9,Paneer Sabji,230,2070
+Palak Paneer (Half),2025-12,13,Paneer Sabji,130,1690
+Palak Paneer (Half),2026-01,20,Paneer Sabji,130,2600
+Palak Paneer (Half),2026-02,15,Paneer Sabji,130,1950
+Palak Paneer (Half),2026-03,9,Paneer Sabji,130,1170
+Palak Paneer (Half),2026-04,11,Paneer Sabji,130,1430
+Palak Paneer (Half),2026-05,18,Paneer Sabji,130,2340
+Palak Paneer (Half),2026-06,8,Paneer Sabji,130,1040
+Palak Paneer (Half),2026-07,14,Paneer Sabji,130,1820
+Palak Paneer (Half),2026-08,14,Paneer Sabji,130,1820
+Palak Paneer (Half),2026-09,9,Paneer Sabji,130,1170
+Palak Paneer (Half),2026-10,9,Paneer Sabji,130,1170
+Palak Paneer (Half),2026-11,28,Paneer Sabji,130,3640
+Palak Paneer (Full),2025-12,9,Paneer Sabji,230,2070
+Palak Paneer (Full),2026-01,3,Paneer Sabji,230,690
+Palak Paneer (Full),2026-02,5,Paneer Sabji,230,1150
+Palak Paneer (Full),2026-03,3,Paneer Sabji,230,690
+Palak Paneer (Full),2026-04,9,Paneer Sabji,230,2070
+Palak Paneer (Full),2026-05,11,Paneer Sabji,230,2530
+Palak Paneer (Full),2026-06,5,Paneer Sabji,230,1150
+Palak Paneer (Full),2026-07,7,Paneer Sabji,230,1610
+Palak Paneer (Full),2026-08,11,Paneer Sabji,230,2530
+Palak Paneer (Full),2026-09,5,Paneer Sabji,230,1150
+Palak Paneer (Full),2026-10,7,Paneer Sabji,230,1610
+Palak Paneer (Full),2026-11,9,Paneer Sabji,230,2070
+TOUR Special Paneer,2025-12,21,Paneer Sabji,200,4200
+TOUR Special Paneer,2026-01,26,Paneer Sabji,200,5200
+TOUR Special Paneer,2026-02,24,Paneer Sabji,200,4800
+TOUR Special Paneer,2026-03,11,Paneer Sabji,200,2200
+TOUR Special Paneer,2026-04,24,Paneer Sabji,200,4800
+TOUR Special Paneer,2026-05,20,Paneer Sabji,200,4000
+TOUR Special Paneer,2026-06,20,Paneer Sabji,200,4000
+TOUR Special Paneer,2026-07,21,Paneer Sabji,200,4200
+TOUR Special Paneer,2026-08,24,Paneer Sabji,200,4800
+TOUR Special Paneer,2026-09,17,Paneer Sabji,200,3400
+TOUR Special Paneer,2026-10,19,Paneer Sabji,200,3800
+TOUR Special Paneer,2026-11,20,Paneer Sabji,200,4000
+Egg Bhurji (Half),2025-12,10,Egg Dishes,40,400
+Egg Bhurji (Half),2026-01,6,Egg Dishes,40,240
+Egg Bhurji (Half),2026-02,8,Egg Dishes,40,320
+Egg Bhurji (Half),2026-03,6,Egg Dishes,40,240
+Egg Bhurji (Half),2026-04,4,Egg Dishes,40,160
+Egg Bhurji (Half),2026-05,19,Egg Dishes,40,760
+Egg Bhurji (Half),2026-06,11,Egg Dishes,40,440
+Egg Bhurji (Half),2026-07,8,Egg Dishes,40,320
+Egg Bhurji (Half),2026-08,6,Egg Dishes,40,240
+Egg Bhurji (Half),2026-09,7,Egg Dishes,40,280
+Egg Bhurji (Half),2026-10,11,Egg Dishes,40,440
+Egg Bhurji (Half),2026-11,10,Egg Dishes,40,400
+Egg Bhurji (Full),2025-12,6,Egg Dishes,80,480
+Egg Bhurji (Full),2026-01,5,Egg Dishes,80,400
+Egg Bhurji (Full),2026-02,7,Egg Dishes,80,560
+Egg Bhurji (Full),2026-03,5,Egg Dishes,80,400
+Egg Bhurji (Full),2026-04,7,Egg Dishes,80,560
+Egg Bhurji (Full),2026-05,2,Egg Dishes,80,160
+Egg Bhurji (Full),2026-06,4,Egg Dishes,80,320
+Egg Bhurji (Full),2026-07,5,Egg Dishes,80,400
+Egg Bhurji (Full),2026-08,2,Egg Dishes,80,160
+Egg Bhurji (Full),2026-09,7,Egg Dishes,80,560
+Egg Bhurji (Full),2026-10,3,Egg Dishes,80,240
+Egg Bhurji (Full),2026-11,3,Egg Dishes,80,240
+Egg Curry (Half),2025-12,7,Egg Dishes,70,490
+Egg Curry (Half),2026-01,5,Egg Dishes,70,350
+Egg Curry (Half),2026-02,11,Egg Dishes,70,770
+Egg Curry (Half),2026-03,10,Egg Dishes,70,700
+Egg Curry (Half),2026-04,7,Egg Dishes,70,490
+Egg Curry (Half),2026-05,9,Egg Dishes,70,630
+Egg Curry (Half),2026-06,4,Egg Dishes,70,280
+Egg Curry (Half),2026-07,2,Egg Dishes,70,140
+Egg Curry (Half),2026-08,10,Egg Dishes,70,700
+Egg Curry (Half),2026-09,9,Egg Dishes,70,630
+Egg Curry (Half),2026-10,9,Egg Dishes,70,630
+Egg Curry (Half),2026-11,10,Egg Dishes,70,700
+Egg Curry (Full),2025-12,5,Egg Dishes,120,600
+Egg Curry (Full),2026-01,6,Egg Dishes,120,720
+Egg Curry (Full),2026-02,7,Egg Dishes,120,840
+Egg Curry (Full),2026-03,1,Egg Dishes,120,120
+Egg Curry (Full),2026-04,3,Egg Dishes,120,360
+Egg Curry (Full),2026-05,3,Egg Dishes,120,360
+Egg Curry (Full),2026-06,2,Egg Dishes,120,240
+Egg Curry (Full),2026-07,5,Egg Dishes,120,600
+Egg Curry (Full),2026-08,4,Egg Dishes,120,480
+Egg Curry (Full),2026-09,1,Egg Dishes,120,120
+Egg Curry (Full),2026-10,4,Egg Dishes,120,480
+Egg Curry (Full),2026-11,10,Egg Dishes,120,1200
+Egg Masala (Half),2025-12,7,Egg Dishes,80,560
+Egg Masala (Half),2026-01,9,Egg Dishes,80,720
+Egg Masala (Half),2026-02,8,Egg Dishes,80,640
+Egg Masala (Half),2026-03,4,Egg Dishes,80,320
+Egg Masala (Half),2026-04,4,Egg Dishes,80,320
+Egg Masala (Half),2026-05,4,Egg Dishes,80,320
+Egg Masala (Half),2026-06,3,Egg Dishes,80,240
+Egg Masala (Half),2026-07,2,Egg Dishes,80,160
+Egg Masala (Half),2026-08,10,Egg Dishes,80,800
+Egg Masala (Half),2026-09,9,Egg Dishes,80,720
+Egg Masala (Half),2026-10,6,Egg Dishes,80,480
+Egg Masala (Half),2026-11,12,Egg Dishes,80,960
+Egg Masala (Full),2025-12,5,Egg Dishes,130,650
+Egg Masala (Full),2026-01,3,Egg Dishes,130,390
+Egg Masala (Full),2026-02,3,Egg Dishes,130,390
+Egg Masala (Full),2026-03,6,Egg Dishes,130,780
+Egg Masala (Full),2026-04,4,Egg Dishes,130,520
+Egg Masala (Full),2026-05,3,Egg Dishes,130,390
+Egg Masala (Full),2026-06,2,Egg Dishes,130,260
+Egg Masala (Full),2026-07,3,Egg Dishes,130,390
+Egg Masala (Full),2026-08,3,Egg Dishes,130,390
+Egg Masala (Full),2026-09,3,Egg Dishes,130,390
+Egg Masala (Full),2026-10,5,Egg Dishes,130,650
+Egg Masala (Full),2026-11,3,Egg Dishes,130,390
+Egg Ghotala Curry (Half),2025-12,5,Egg Dishes,70,350
+Egg Ghotala Curry (Half),2026-01,10,Egg Dishes,70,700
+Egg Ghotala Curry (Half),2026-02,6,Egg Dishes,70,420
+Egg Ghotala Curry (Half),2026-03,11,Egg Dishes,70,770
+Egg Ghotala Curry (Half),2026-04,9,Egg Dishes,70,630
+Egg Ghotala Curry (Half),2026-05,8,Egg Dishes,70,560
+Egg Ghotala Curry (Half),2026-06,7,Egg Dishes,70,490
+Egg Ghotala Curry (Half),2026-07,4,Egg Dishes,70,280
+Egg Ghotala Curry (Half),2026-08,6,Egg Dishes,70,420
+Egg Ghotala Curry (Half),2026-09,5,Egg Dishes,70,350
+Egg Ghotala Curry (Half),2026-10,7,Egg Dishes,70,490
+Egg Ghotala Curry (Half),2026-11,10,Egg Dishes,70,700
+Egg Ghotala Curry (Full),2025-12,5,Egg Dishes,120,600
+Egg Ghotala Curry (Full),2026-01,4,Egg Dishes,120,480
+Egg Ghotala Curry (Full),2026-02,3,Egg Dishes,120,360
+Egg Ghotala Curry (Full),2026-03,6,Egg Dishes,120,720
+Egg Ghotala Curry (Full),2026-04,3,Egg Dishes,120,360
+Egg Ghotala Curry (Full),2026-05,2,Egg Dishes,120,240
+Egg Ghotala Curry (Full),2026-06,4,Egg Dishes,120,480
+Egg Ghotala Curry (Full),2026-07,3,Egg Dishes,120,360
+Egg Ghotala Curry (Full),2026-08,2,Egg Dishes,120,240
+Egg Ghotala Curry (Full),2026-09,3,Egg Dishes,120,360
+Egg Ghotala Curry (Full),2026-10,4,Egg Dishes,120,480
+Egg Ghotala Curry (Full),2026-11,3,Egg Dishes,120,360
+Chicken Curry (Desi Style) (Half),2025-12,18,Chicken Main Course,100,1800
+Chicken Curry (Desi Style) (Half),2026-01,19,Chicken Main Course,100,1900
+Chicken Curry (Desi Style) (Half),2026-02,14,Chicken Main Course,100,1400
+Chicken Curry (Desi Style) (Half),2026-03,13,Chicken Main Course,100,1300
+Chicken Curry (Desi Style) (Half),2026-04,18,Chicken Main Course,100,1800
+Chicken Curry (Desi Style) (Half),2026-05,23,Chicken Main Course,100,2300
+Chicken Curry (Desi Style) (Half),2026-06,9,Chicken Main Course,100,900
+Chicken Curry (Desi Style) (Half),2026-07,10,Chicken Main Course,100,1000
+Chicken Curry (Desi Style) (Half),2026-08,14,Chicken Main Course,100,1400
+Chicken Curry (Desi Style) (Half),2026-09,14,Chicken Main Course,100,1400
+Chicken Curry (Desi Style) (Half),2026-10,12,Chicken Main Course,100,1200
+Chicken Curry (Desi Style) (Half),2026-11,22,Chicken Main Course,100,2200
+Chicken Curry (Desi Style) (Full),2025-12,7,Chicken Main Course,180,1260
+Chicken Curry (Desi Style) (Full),2026-01,8,Chicken Main Course,180,1440
+Chicken Curry (Desi Style) (Full),2026-02,8,Chicken Main Course,180,1440
+Chicken Curry (Desi Style) (Full),2026-03,5,Chicken Main Course,180,900
+Chicken Curry (Desi Style) (Full),2026-04,11,Chicken Main Course,180,1980
+Chicken Curry (Desi Style) (Full),2026-05,7,Chicken Main Course,180,1260
+Chicken Curry (Desi Style) (Full),2026-06,5,Chicken Main Course,180,900
+Chicken Curry (Desi Style) (Full),2026-07,7,Chicken Main Course,180,1260
+Chicken Curry (Desi Style) (Full),2026-08,11,Chicken Main Course,180,1980
+Chicken Curry (Desi Style) (Full),2026-09,7,Chicken Main Course,180,1260
+Chicken Curry (Desi Style) (Full),2026-10,4,Chicken Main Course,180,720
+Chicken Curry (Desi Style) (Full),2026-11,4,Chicken Main Course,180,720
+Chicken Curry (Hotel Style) (Half),2025-12,22,Chicken Main Course,110,2420
+Chicken Curry (Hotel Style) (Half),2026-01,21,Chicken Main Course,110,2310
+Chicken Curry (Hotel Style) (Half),2026-02,14,Chicken Main Course,110,1540
+Chicken Curry (Hotel Style) (Half),2026-03,13,Chicken Main Course,110,1430
+Chicken Curry (Hotel Style) (Half),2026-04,16,Chicken Main Course,110,1760
+Chicken Curry (Hotel Style) (Half),2026-05,25,Chicken Main Course,110,2750
+Chicken Curry (Hotel Style) (Half),2026-06,13,Chicken Main Course,110,1430
+Chicken Curry (Hotel Style) (Half),2026-07,13,Chicken Main Course,110,1430
+Chicken Curry (Hotel Style) (Half),2026-08,13,Chicken Main Course,110,1430
+Chicken Curry (Hotel Style) (Half),2026-09,12,Chicken Main Course,110,1320
+Chicken Curry (Hotel Style) (Half),2026-10,16,Chicken Main Course,110,1760
+Chicken Curry (Hotel Style) (Half),2026-11,12,Chicken Main Course,110,1320
+Chicken Curry (Hotel Style) (Full),2025-12,13,Chicken Main Course,200,2600
+Chicken Curry (Hotel Style) (Full),2026-01,4,Chicken Main Course,200,800
+Chicken Curry (Hotel Style) (Full),2026-02,9,Chicken Main Course,200,1800
+Chicken Curry (Hotel Style) (Full),2026-03,8,Chicken Main Course,200,1600
+Chicken Curry (Hotel Style) (Full),2026-04,13,Chicken Main Course,200,2600
+Chicken Curry (Hotel Style) (Full),2026-05,8,Chicken Main Course,200,1600
+Chicken Curry (Hotel Style) (Full),2026-06,4,Chicken Main Course,200,800
+Chicken Curry (Hotel Style) (Full),2026-07,6,Chicken Main Course,200,1200
+Chicken Curry (Hotel Style) (Full),2026-08,6,Chicken Main Course,200,1200
+Chicken Curry (Hotel Style) (Full),2026-09,8,Chicken Main Course,200,1600
+Chicken Curry (Hotel Style) (Full),2026-10,6,Chicken Main Course,200,1200
+Chicken Curry (Hotel Style) (Full),2026-11,5,Chicken Main Course,200,1000
+Masala Chicken (Half),2025-12,32,Chicken Main Course,110,3520
+Masala Chicken (Half),2026-01,17,Chicken Main Course,110,1870
+Masala Chicken (Half),2026-02,15,Chicken Main Course,110,1650
+Masala Chicken (Half),2026-03,18,Chicken Main Course,110,1980
+Masala Chicken (Half),2026-04,16,Chicken Main Course,110,1760
+Masala Chicken (Half),2026-05,13,Chicken Main Course,110,1430
+Masala Chicken (Half),2026-06,9,Chicken Main Course,110,990
+Masala Chicken (Half),2026-07,9,Chicken Main Course,110,990
+Masala Chicken (Half),2026-08,18,Chicken Main Course,110,1980
+Masala Chicken (Half),2026-09,13,Chicken Main Course,110,1430
+Masala Chicken (Half),2026-10,14,Chicken Main Course,110,1540
+Masala Chicken (Half),2026-11,17,Chicken Main Course,110,1870
+Masala Chicken (Full),2025-12,13,Chicken Main Course,200,2600
+Masala Chicken (Full),2026-01,6,Chicken Main Course,200,1200
+Masala Chicken (Full),2026-02,12,Chicken Main Course,200,2400
+Masala Chicken (Full),2026-03,8,Chicken Main Course,200,1600
+Masala Chicken (Full),2026-04,9,Chicken Main Course,200,1800
+Masala Chicken (Full),2026-05,6,Chicken Main Course,200,1200
+Masala Chicken (Full),2026-06,11,Chicken Main Course,200,2200
+Masala Chicken (Full),2026-07,13,Chicken Main Course,200,2600
+Masala Chicken (Full),2026-08,8,Chicken Main Course,200,1600
+Masala Chicken (Full),2026-09,6,Chicken Main Course,200,1200
+Masala Chicken (Full),2026-10,5,Chicken Main Course,200,1000
+Masala Chicken (Full),2026-11,12,Chicken Main Course,200,2400
+Butter Chicken Masala (Half),2025-12,15,Chicken Main Course,130,1950
+Butter Chicken Masala (Half),2026-01,15,Chicken Main Course,130,1950
+Butter Chicken Masala (Half),2026-02,8,Chicken Main Course,130,1040
+Butter Chicken Masala (Half),2026-03,12,Chicken Main Course,130,1560
+Butter Chicken Masala (Half),2026-04,14,Chicken Main Course,130,1820
+Butter Chicken Masala (Half),2026-05,12,Chicken Main Course,130,1560
+Butter Chicken Masala (Half),2026-06,14,Chicken Main Course,130,1820
+Butter Chicken Masala (Half),2026-07,22,Chicken Main Course,130,2860
+Butter Chicken Masala (Half),2026-08,11,Chicken Main Course,130,1430
+Butter Chicken Masala (Half),2026-09,13,Chicken Main Course,130,1690
+Butter Chicken Masala (Half),2026-10,19,Chicken Main Course,130,2470
+Butter Chicken Masala (Half),2026-11,12,Chicken Main Course,130,1560
+Butter Chicken Masala (Full),2025-12,10,Chicken Main Course,250,2500
+Butter Chicken Masala (Full),2026-01,5,Chicken Main Course,250,1250
+Butter Chicken Masala (Full),2026-02,7,Chicken Main Course,250,1750
+Butter Chicken Masala (Full),2026-03,5,Chicken Main Course,250,1250
+Butter Chicken Masala (Full),2026-04,7,Chicken Main Course,250,1750
+Butter Chicken Masala (Full),2026-05,8,Chicken Main Course,250,2000
+Butter Chicken Masala (Full),2026-06,7,Chicken Main Course,250,1750
+Butter Chicken Masala (Full),2026-07,7,Chicken Main Course,250,1750
+Butter Chicken Masala (Full),2026-08,6,Chicken Main Course,250,1500
+Butter Chicken Masala (Full),2026-09,3,Chicken Main Course,250,750
+Butter Chicken Masala (Full),2026-10,12,Chicken Main Course,250,3000
+Butter Chicken Masala (Full),2026-11,16,Chicken Main Course,250,4000
+Kadhai Chicken (Half),2025-12,14,Chicken Main Course,130,1820
+Kadhai Chicken (Half),2026-01,20,Chicken Main Course,130,2600
+Kadhai Chicken (Half),2026-02,13,Chicken Main Course,130,1690
+Kadhai Chicken (Half),2026-03,11,Chicken Main Course,130,1430
+Kadhai Chicken (Half),2026-04,16,Chicken Main Course,130,2080
+Kadhai Chicken (Half),2026-05,13,Chicken Main Course,130,1690
+Kadhai Chicken (Half),2026-06,8,Chicken Main Course,130,1040
+Kadhai Chicken (Half),2026-07,14,Chicken Main Course,130,1820
+Kadhai Chicken (Half),2026-08,18,Chicken Main Course,130,2340
+Kadhai Chicken (Half),2026-09,16,Chicken Main Course,130,2080
+Kadhai Chicken (Half),2026-10,23,Chicken Main Course,130,2990
+Kadhai Chicken (Half),2026-11,11,Chicken Main Course,130,1430
+Kadhai Chicken (Full),2025-12,7,Chicken Main Course,250,1750
+Kadhai Chicken (Full),2026-01,9,Chicken Main Course,250,2250
+Kadhai Chicken (Full),2026-02,6,Chicken Main Course,250,1500
+Kadhai Chicken (Full),2026-03,5,Chicken Main Course,250,1250
+Kadhai Chicken (Full),2026-04,8,Chicken Main Course,250,2000
+Kadhai Chicken (Full),2026-05,8,Chicken Main Course,250,2000
+Kadhai Chicken (Full),2026-06,8,Chicken Main Course,250,2000
+Kadhai Chicken (Full),2026-07,9,Chicken Main Course,250,2250
+Kadhai Chicken (Full),2026-08,6,Chicken Main Course,250,1500
+Kadhai Chicken (Full),2026-09,6,Chicken Main Course,250,1500
+Kadhai Chicken (Full),2026-10,9,Chicken Main Course,250,2250
+Kadhai Chicken (Full),2026-11,9,Chicken Main Course,250,2250
+Chicken Kolhapuri (Half),2025-12,16,Chicken Main Course,130,2080
+Chicken Kolhapuri (Half),2026-01,13,Chicken Main Course,130,1690
+Chicken Kolhapuri (Half),2026-02,14,Chicken Main Course,130,1820
+Chicken Kolhapuri (Half),2026-03,10,Chicken Main Course,130,1300
+Chicken Kolhapuri (Half),2026-04,12,Chicken Main Course,130,1560
+Chicken Kolhapuri (Half),2026-05,9,Chicken Main Course,130,1170
+Chicken Kolhapuri (Half),2026-06,14,Chicken Main Course,130,1820
+Chicken Kolhapuri (Half),2026-07,13,Chicken Main Course,130,1690
+Chicken Kolhapuri (Half),2026-08,15,Chicken Main Course,130,1950
+Chicken Kolhapuri (Half),2026-09,11,Chicken Main Course,130,1430
+Chicken Kolhapuri (Half),2026-10,23,Chicken Main Course,130,2990
+Chicken Kolhapuri (Half),2026-11,18,Chicken Main Course,130,2340
+Chicken Kolhapuri (Full),2025-12,7,Chicken Main Course,250,1750
+Chicken Kolhapuri (Full),2026-01,5,Chicken Main Course,250,1250
+Chicken Kolhapuri (Full),2026-02,9,Chicken Main Course,250,2250
+Chicken Kolhapuri (Full),2026-03,5,Chicken Main Course,250,1250
+Chicken Kolhapuri (Full),2026-04,12,Chicken Main Course,250,3000
+Chicken Kolhapuri (Full),2026-05,12,Chicken Main Course,250,3000
+Chicken Kolhapuri (Full),2026-06,11,Chicken Main Course,250,2750
+Chicken Kolhapuri (Full),2026-07,5,Chicken Main Course,250,1250
+Chicken Kolhapuri (Full),2026-08,6,Chicken Main Course,250,1500
+Chicken Kolhapuri (Full),2026-09,5,Chicken Main Course,250,1250
+Chicken Kolhapuri (Full),2026-10,13,Chicken Main Course,250,3250
+Chicken Kolhapuri (Full),2026-11,9,Chicken Main Course,250,2250
+Chicken Do Pyaza (Half),2025-12,7,Chicken Main Course,130,910
+Chicken Do Pyaza (Half),2026-01,14,Chicken Main Course,130,1820
+Chicken Do Pyaza (Half),2026-02,12,Chicken Main Course,130,1560
+Chicken Do Pyaza (Half),2026-03,11,Chicken Main Course,130,1430
+Chicken Do Pyaza (Half),2026-04,16,Chicken Main Course,130,2080
+Chicken Do Pyaza (Half),2026-05,19,Chicken Main Course,130,2470
+Chicken Do Pyaza (Half),2026-06,14,Chicken Main Course,130,1820
+Chicken Do Pyaza (Half),2026-07,12,Chicken Main Course,130,1560
+Chicken Do Pyaza (Half),2026-08,14,Chicken Main Course,130,1820
+Chicken Do Pyaza (Half),2026-09,9,Chicken Main Course,130,1170
+Chicken Do Pyaza (Half),2026-10,11,Chicken Main Course,130,1430
+Chicken Do Pyaza (Half),2026-11,16,Chicken Main Course,130,2080
+Chicken Do Pyaza (Full),2025-12,8,Chicken Main Course,250,2000
+Chicken Do Pyaza (Full),2026-01,6,Chicken Main Course,250,1500
+Chicken Do Pyaza (Full),2026-02,5,Chicken Main Course,250,1250
+Chicken Do Pyaza (Full),2026-03,7,Chicken Main Course,250,1750
+Chicken Do Pyaza (Full),2026-04,4,Chicken Main Course,250,1000
+Chicken Do Pyaza (Full),2026-05,6,Chicken Main Course,250,1500
+Chicken Do Pyaza (Full),2026-06,7,Chicken Main Course,250,1750
+Chicken Do Pyaza (Full),2026-07,7,Chicken Main Course,250,1750
+Chicken Do Pyaza (Full),2026-08,6,Chicken Main Course,250,1500
+Chicken Do Pyaza (Full),2026-09,9,Chicken Main Course,250,2250
+Chicken Do Pyaza (Full),2026-10,10,Chicken Main Course,250,2500
+Chicken Do Pyaza (Full),2026-11,5,Chicken Main Course,250,1250
+Chicken Rogan Josh (Half),2025-12,15,Chicken Main Course,140,2100
+Chicken Rogan Josh (Half),2026-01,17,Chicken Main Course,140,2380
+Chicken Rogan Josh (Half),2026-02,15,Chicken Main Course,140,2100
+Chicken Rogan Josh (Half),2026-03,14,Chicken Main Course,140,1960
+Chicken Rogan Josh (Half),2026-04,13,Chicken Main Course,140,1820
+Chicken Rogan Josh (Half),2026-05,12,Chicken Main Course,140,1680
+Chicken Rogan Josh (Half),2026-06,18,Chicken Main Course,140,2520
+Chicken Rogan Josh (Half),2026-07,11,Chicken Main Course,140,1540
+Chicken Rogan Josh (Half),2026-08,26,Chicken Main Course,140,3640
+Chicken Rogan Josh (Half),2026-09,13,Chicken Main Course,140,1820
+Chicken Rogan Josh (Half),2026-10,6,Chicken Main Course,140,840
+Chicken Rogan Josh (Half),2026-11,18,Chicken Main Course,140,2520
+Chicken Rogan Josh (Full),2025-12,10,Chicken Main Course,260,2600
+Chicken Rogan Josh (Full),2026-01,8,Chicken Main Course,260,2080
+Chicken Rogan Josh (Full),2026-02,10,Chicken Main Course,260,2600
+Chicken Rogan Josh (Full),2026-03,3,Chicken Main Course,260,780
+Chicken Rogan Josh (Full),2026-04,12,Chicken Main Course,260,3120
+Chicken Rogan Josh (Full),2026-05,5,Chicken Main Course,260,1300
+Chicken Rogan Josh (Full),2026-06,3,Chicken Main Course,260,780
+Chicken Rogan Josh (Full),2026-07,8,Chicken Main Course,260,2080
+Chicken Rogan Josh (Full),2026-08,4,Chicken Main Course,260,1040
+Chicken Rogan Josh (Full),2026-09,7,Chicken Main Course,260,1820
+Chicken Rogan Josh (Full),2026-10,8,Chicken Main Course,260,2080
+Chicken Rogan Josh (Full),2026-11,3,Chicken Main Course,260,780
+TOUR Special Handi Chicken,2025-12,20,Chicken Main Course,220,4400
+TOUR Special Handi Chicken,2026-01,23,Chicken Main Course,220,5060
+TOUR Special Handi Chicken,2026-02,20,Chicken Main Course,220,4400
+TOUR Special Handi Chicken,2026-03,20,Chicken Main Course,220,4400
+TOUR Special Handi Chicken,2026-04,23,Chicken Main Course,220,5060
+TOUR Special Handi Chicken,2026-05,24,Chicken Main Course,220,5280
+TOUR Special Handi Chicken,2026-06,12,Chicken Main Course,220,2640
+TOUR Special Handi Chicken,2026-07,14,Chicken Main Course,220,3080
+TOUR Special Handi Chicken,2026-08,20,Chicken Main Course,220,4400
+TOUR Special Handi Chicken,2026-09,13,Chicken Main Course,220,2860
+TOUR Special Handi Chicken,2026-10,13,Chicken Main Course,220,2860
+TOUR Special Handi Chicken,2026-11,23,Chicken Main Course,220,5060
+Mutton Curry (Half),2025-12,5,Mutton Main Course,150,750
+Mutton Curry (Half),2026-01,6,Mutton Main Course,150,900
+Mutton Curry (Half),2026-02,7,Mutton Main Course,150,1050
+Mutton Curry (Half),2026-03,3,Mutton Main Course,150,450
+Mutton Curry (Half),2026-04,8,Mutton Main Course,150,1200
+Mutton Curry (Half),2026-05,3,Mutton Main Course,150,450
+Mutton Curry (Half),2026-06,3,Mutton Main Course,150,450
+Mutton Curry (Half),2026-07,4,Mutton Main Course,150,600
+Mutton Curry (Half),2026-08,3,Mutton Main Course,150,450
+Mutton Curry (Half),2026-09,1,Mutton Main Course,150,150
+Mutton Curry (Half),2026-10,3,Mutton Main Course,150,450
+Mutton Curry (Half),2026-11,8,Mutton Main Course,150,1200
+Mutton Curry (Full),2025-12,3,Mutton Main Course,280,840
+Mutton Curry (Full),2026-01,1,Mutton Main Course,280,280
+Mutton Curry (Full),2026-02,3,Mutton Main Course,280,840
+Mutton Curry (Full),2026-03,1,Mutton Main Course,280,280
+Mutton Curry (Full),2026-04,1,Mutton Main Course,280,280
+Mutton Curry (Full),2026-05,2,Mutton Main Course,280,560
+Mutton Curry (Full),2026-06,3,Mutton Main Course,280,840
+Mutton Curry (Full),2026-07,2,Mutton Main Course,280,560
+Mutton Curry (Full),2026-08,2,Mutton Main Course,280,560
+Mutton Curry (Full),2026-09,1,Mutton Main Course,280,280
+Mutton Curry (Full),2026-10,5,Mutton Main Course,280,1400
+Mutton Curry (Full),2026-11,2,Mutton Main Course,280,560
+Mutton Masala (Half),2025-12,9,Mutton Main Course,150,1350
+Mutton Masala (Half),2026-01,7,Mutton Main Course,150,1050
+Mutton Masala (Half),2026-02,2,Mutton Main Course,150,300
+Mutton Masala (Half),2026-03,8,Mutton Main Course,150,1200
+Mutton Masala (Half),2026-04,3,Mutton Main Course,150,450
+Mutton Masala (Half),2026-05,7,Mutton Main Course,150,1050
+Mutton Masala (Half),2026-06,5,Mutton Main Course,150,750
+Mutton Masala (Half),2026-07,2,Mutton Main Course,150,300
+Mutton Masala (Half),2026-08,7,Mutton Main Course,150,1050
+Mutton Masala (Half),2026-09,3,Mutton Main Course,150,450
+Mutton Masala (Half),2026-10,6,Mutton Main Course,150,900
+Mutton Masala (Half),2026-11,2,Mutton Main Course,150,300
+Mutton Masala (Full),2025-12,0,Mutton Main Course,280,0
+Mutton Masala (Full),2026-01,8,Mutton Main Course,280,2240
+Mutton Masala (Full),2026-02,2,Mutton Main Course,280,560
+Mutton Masala (Full),2026-03,5,Mutton Main Course,280,1400
+Mutton Masala (Full),2026-04,4,Mutton Main Course,280,1120
+Mutton Masala (Full),2026-05,2,Mutton Main Course,280,560
+Mutton Masala (Full),2026-06,3,Mutton Main Course,280,840
+Mutton Masala (Full),2026-07,3,Mutton Main Course,280,840
+Mutton Masala (Full),2026-08,2,Mutton Main Course,280,560
+Mutton Masala (Full),2026-09,2,Mutton Main Course,280,560
+Mutton Masala (Full),2026-10,1,Mutton Main Course,280,280
+Mutton Masala (Full),2026-11,2,Mutton Main Course,280,560
+Mutton Do-Pyaza (Half),2025-12,4,Mutton Main Course,160,640
+Mutton Do-Pyaza (Half),2026-01,5,Mutton Main Course,160,800
+Mutton Do-Pyaza (Half),2026-02,2,Mutton Main Course,160,320
+Mutton Do-Pyaza (Half),2026-03,2,Mutton Main Course,160,320
+Mutton Do-Pyaza (Half),2026-04,5,Mutton Main Course,160,800
+Mutton Do-Pyaza (Half),2026-05,6,Mutton Main Course,160,960
+Mutton Do-Pyaza (Half),2026-06,2,Mutton Main Course,160,320
+Mutton Do-Pyaza (Half),2026-07,8,Mutton Main Course,160,1280
+Mutton Do-Pyaza (Half),2026-08,8,Mutton Main Course,160,1280
+Mutton Do-Pyaza (Half),2026-09,5,Mutton Main Course,160,800
+Mutton Do-Pyaza (Half),2026-10,4,Mutton Main Course,160,640
+Mutton Do-Pyaza (Half),2026-11,3,Mutton Main Course,160,480
+Mutton Do-Pyaza (Full),2025-12,2,Mutton Main Course,300,600
+Mutton Do-Pyaza (Full),2026-01,3,Mutton Main Course,300,900
+Mutton Do-Pyaza (Full),2026-02,5,Mutton Main Course,300,1500
+Mutton Do-Pyaza (Full),2026-03,5,Mutton Main Course,300,1500
+Mutton Do-Pyaza (Full),2026-04,0,Mutton Main Course,300,0
+Mutton Do-Pyaza (Full),2026-05,2,Mutton Main Course,300,600
+Mutton Do-Pyaza (Full),2026-06,4,Mutton Main Course,300,1200
+Mutton Do-Pyaza (Full),2026-07,1,Mutton Main Course,300,300
+Mutton Do-Pyaza (Full),2026-08,3,Mutton Main Course,300,900
+Mutton Do-Pyaza (Full),2026-09,2,Mutton Main Course,300,600
+Mutton Do-Pyaza (Full),2026-10,2,Mutton Main Course,300,600
+Mutton Do-Pyaza (Full),2026-11,2,Mutton Main Course,300,600
+Mutton Rogan Josh (Half),2025-12,3,Mutton Main Course,160,480
+Mutton Rogan Josh (Half),2026-01,6,Mutton Main Course,160,960
+Mutton Rogan Josh (Half),2026-02,4,Mutton Main Course,160,640
+Mutton Rogan Josh (Half),2026-03,6,Mutton Main Course,160,960
+Mutton Rogan Josh (Half),2026-04,1,Mutton Main Course,160,160
+Mutton Rogan Josh (Half),2026-05,6,Mutton Main Course,160,960
+Mutton Rogan Josh (Half),2026-06,5,Mutton Main Course,160,800
+Mutton Rogan Josh (Half),2026-07,2,Mutton Main Course,160,320
+Mutton Rogan Josh (Half),2026-08,6,Mutton Main Course,160,960
+Mutton Rogan Josh (Half),2026-09,4,Mutton Main Course,160,640
+Mutton Rogan Josh (Half),2026-10,9,Mutton Main Course,160,1440
+Mutton Rogan Josh (Half),2026-11,3,Mutton Main Course,160,480
+Mutton Rogan Josh (Full),2025-12,3,Mutton Main Course,300,900
+Mutton Rogan Josh (Full),2026-01,2,Mutton Main Course,300,600
+Mutton Rogan Josh (Full),2026-02,0,Mutton Main Course,300,0
+Mutton Rogan Josh (Full),2026-03,5,Mutton Main Course,300,1500
+Mutton Rogan Josh (Full),2026-04,2,Mutton Main Course,300,600
+Mutton Rogan Josh (Full),2026-05,3,Mutton Main Course,300,900
+Mutton Rogan Josh (Full),2026-06,1,Mutton Main Course,300,300
+Mutton Rogan Josh (Full),2026-07,2,Mutton Main Course,300,600
+Mutton Rogan Josh (Full),2026-08,1,Mutton Main Course,300,300
+Mutton Rogan Josh (Full),2026-09,3,Mutton Main Course,300,900
+Mutton Rogan Josh (Full),2026-10,2,Mutton Main Course,300,600
+Mutton Rogan Josh (Full),2026-11,3,Mutton Main Course,300,900
+TOUR Special Handi Mutton,2025-12,2,Mutton Main Course,280,560
+TOUR Special Handi Mutton,2026-01,5,Mutton Main Course,280,1400
+TOUR Special Handi Mutton,2026-02,6,Mutton Main Course,280,1680
+TOUR Special Handi Mutton,2026-03,6,Mutton Main Course,280,1680
+TOUR Special Handi Mutton,2026-04,7,Mutton Main Course,280,1960
+TOUR Special Handi Mutton,2026-05,4,Mutton Main Course,280,1120
+TOUR Special Handi Mutton,2026-06,3,Mutton Main Course,280,840
+TOUR Special Handi Mutton,2026-07,4,Mutton Main Course,280,1120
+TOUR Special Handi Mutton,2026-08,6,Mutton Main Course,280,1680
+TOUR Special Handi Mutton,2026-09,3,Mutton Main Course,280,840
+TOUR Special Handi Mutton,2026-10,7,Mutton Main Course,280,1960
+TOUR Special Handi Mutton,2026-11,8,Mutton Main Course,280,2240
+TOUR Special Nawabi Mutton (Half),2025-12,4,Mutton Main Course,250,1000
+TOUR Special Nawabi Mutton (Half),2026-01,8,Mutton Main Course,250,2000
+TOUR Special Nawabi Mutton (Half),2026-02,4,Mutton Main Course,250,1000
+TOUR Special Nawabi Mutton (Half),2026-03,4,Mutton Main Course,250,1000
+TOUR Special Nawabi Mutton (Half),2026-04,2,Mutton Main Course,250,500
+TOUR Special Nawabi Mutton (Half),2026-05,7,Mutton Main Course,250,1750
+TOUR Special Nawabi Mutton (Half),2026-06,3,Mutton Main Course,250,750
+TOUR Special Nawabi Mutton (Half),2026-07,4,Mutton Main Course,250,1000
+TOUR Special Nawabi Mutton (Half),2026-08,8,Mutton Main Course,250,2000
+TOUR Special Nawabi Mutton (Half),2026-09,2,Mutton Main Course,250,500
+TOUR Special Nawabi Mutton (Half),2026-10,4,Mutton Main Course,250,1000
+TOUR Special Nawabi Mutton (Half),2026-11,6,Mutton Main Course,250,1500
+TOUR Special Nawabi Mutton (Full),2025-12,4,Mutton Main Course,480,1920
+TOUR Special Nawabi Mutton (Full),2026-01,4,Mutton Main Course,480,1920
+TOUR Special Nawabi Mutton (Full),2026-02,2,Mutton Main Course,480,960
+TOUR Special Nawabi Mutton (Full),2026-03,3,Mutton Main Course,480,1440
+TOUR Special Nawabi Mutton (Full),2026-04,4,Mutton Main Course,480,1920
+TOUR Special Nawabi Mutton (Full),2026-05,2,Mutton Main Course,480,960
+TOUR Special Nawabi Mutton (Full),2026-06,1,Mutton Main Course,480,480
+TOUR Special Nawabi Mutton (Full),2026-07,0,Mutton Main Course,480,0
+TOUR Special Nawabi Mutton (Full),2026-08,0,Mutton Main Course,480,0
+TOUR Special Nawabi Mutton (Full),2026-09,2,Mutton Main Course,480,960
+TOUR Special Nawabi Mutton (Full),2026-10,3,Mutton Main Course,480,1440
+TOUR Special Nawabi Mutton (Full),2026-11,4,Mutton Main Course,480,1920
+Tawa Roti,2025-12,161,Roti & Paratha,8,1288
+Tawa Roti,2026-01,153,Roti & Paratha,8,1224
+Tawa Roti,2026-02,139,Roti & Paratha,8,1112
+Tawa Roti,2026-03,144,Roti & Paratha,8,1152
+Tawa Roti,2026-04,159,Roti & Paratha,8,1272
+Tawa Roti,2026-05,142,Roti & Paratha,8,1136
+Tawa Roti,2026-06,121,Roti & Paratha,8,968
+Tawa Roti,2026-07,132,Roti & Paratha,8,1056
+Tawa Roti,2026-08,158,Roti & Paratha,8,1264
+Tawa Roti,2026-09,134,Roti & Paratha,8,1072
+Tawa Roti,2026-10,143,Roti & Paratha,8,1144
+Tawa Roti,2026-11,173,Roti & Paratha,8,1384
+Tawa Butter Roti,2025-12,130,Roti & Paratha,10,1300
+Tawa Butter Roti,2026-01,139,Roti & Paratha,10,1390
+Tawa Butter Roti,2026-02,118,Roti & Paratha,10,1180
+Tawa Butter Roti,2026-03,129,Roti & Paratha,10,1290
+Tawa Butter Roti,2026-04,106,Roti & Paratha,10,1060
+Tawa Butter Roti,2026-05,117,Roti & Paratha,10,1170
+Tawa Butter Roti,2026-06,124,Roti & Paratha,10,1240
+Tawa Butter Roti,2026-07,106,Roti & Paratha,10,1060
+Tawa Butter Roti,2026-08,147,Roti & Paratha,10,1470
+Tawa Butter Roti,2026-09,120,Roti & Paratha,10,1200
+Tawa Butter Roti,2026-10,144,Roti & Paratha,10,1440
+Tawa Butter Roti,2026-11,157,Roti & Paratha,10,1570
+Ghee Roti,2025-12,134,Roti & Paratha,12,1608
+Ghee Roti,2026-01,132,Roti & Paratha,12,1584
+Ghee Roti,2026-02,111,Roti & Paratha,12,1332
+Ghee Roti,2026-03,107,Roti & Paratha,12,1284
+Ghee Roti,2026-04,129,Roti & Paratha,12,1548
+Ghee Roti,2026-05,123,Roti & Paratha,12,1476
+Ghee Roti,2026-06,135,Roti & Paratha,12,1620
+Ghee Roti,2026-07,113,Roti & Paratha,12,1356
+Ghee Roti,2026-08,120,Roti & Paratha,12,1440
+Ghee Roti,2026-09,105,Roti & Paratha,12,1260
+Ghee Roti,2026-10,123,Roti & Paratha,12,1476
+Ghee Roti,2026-11,146,Roti & Paratha,12,1752
+Plain Paratha,2025-12,102,Roti & Paratha,20,2040
+Plain Paratha,2026-01,99,Roti & Paratha,20,1980
+Plain Paratha,2026-02,100,Roti & Paratha,20,2000
+Plain Paratha,2026-03,97,Roti & Paratha,20,1940
+Plain Paratha,2026-04,95,Roti & Paratha,20,1900
+Plain Paratha,2026-05,94,Roti & Paratha,20,1880
+Plain Paratha,2026-06,93,Roti & Paratha,20,1860
+Plain Paratha,2026-07,92,Roti & Paratha,20,1840
+Plain Paratha,2026-08,90,Roti & Paratha,20,1800
+Plain Paratha,2026-09,97,Roti & Paratha,20,1940
+Plain Paratha,2026-10,104,Roti & Paratha,20,2080
+Plain Paratha,2026-11,102,Roti & Paratha,20,2040
+Malabar Paratha (Lachcha),2025-12,77,Roti & Paratha,40,3080
+Malabar Paratha (Lachcha),2026-01,75,Roti & Paratha,40,3000
+Malabar Paratha (Lachcha),2026-02,82,Roti & Paratha,40,3280
+Malabar Paratha (Lachcha),2026-03,62,Roti & Paratha,40,2480
+Malabar Paratha (Lachcha),2026-04,60,Roti & Paratha,40,2400
+Malabar Paratha (Lachcha),2026-05,69,Roti & Paratha,40,2760
+Malabar Paratha (Lachcha),2026-06,78,Roti & Paratha,40,3120
+Malabar Paratha (Lachcha),2026-07,60,Roti & Paratha,40,2400
+Malabar Paratha (Lachcha),2026-08,59,Roti & Paratha,40,2360
+Malabar Paratha (Lachcha),2026-09,77,Roti & Paratha,40,3080
+Malabar Paratha (Lachcha),2026-10,96,Roti & Paratha,40,3840
+Malabar Paratha (Lachcha),2026-11,79,Roti & Paratha,40,3160
+Missi Roti,2025-12,97,Roti & Paratha,35,3395
+Missi Roti,2026-01,84,Roti & Paratha,35,2940
+Missi Roti,2026-02,81,Roti & Paratha,35,2835
+Missi Roti,2026-03,71,Roti & Paratha,35,2485
+Missi Roti,2026-04,76,Roti & Paratha,35,2660
+Missi Roti,2026-05,104,Roti & Paratha,35,3640
+Missi Roti,2026-06,74,Roti & Paratha,35,2590
+Missi Roti,2026-07,68,Roti & Paratha,35,2380
+Missi Roti,2026-08,73,Roti & Paratha,35,2555
+Missi Roti,2026-09,86,Roti & Paratha,35,3010
+Missi Roti,2026-10,94,Roti & Paratha,35,3290
+Missi Roti,2026-11,80,Roti & Paratha,35,2800
+Plain Naan,2025-12,90,Roti & Paratha,40,3600
+Plain Naan,2026-01,78,Roti & Paratha,40,3120
+Plain Naan,2026-02,74,Roti & Paratha,40,2960
+Plain Naan,2026-03,71,Roti & Paratha,40,2840
+Plain Naan,2026-04,72,Roti & Paratha,40,2880
+Plain Naan,2026-05,80,Roti & Paratha,40,3200
+Plain Naan,2026-06,69,Roti & Paratha,40,2760
+Plain Naan,2026-07,76,Roti & Paratha,40,3040
+Plain Naan,2026-08,85,Roti & Paratha,40,3400
+Plain Naan,2026-09,73,Roti & Paratha,40,2920
+Plain Naan,2026-10,94,Roti & Paratha,40,3760
+Plain Naan,2026-11,86,Roti & Paratha,40,3440
+Butter Naan,2025-12,74,Roti & Paratha,45,3330
+Butter Naan,2026-01,80,Roti & Paratha,45,3600
+Butter Naan,2026-02,61,Roti & Paratha,45,2745
+Butter Naan,2026-03,81,Roti & Paratha,45,3645
+Butter Naan,2026-04,71,Roti & Paratha,45,3195
+Butter Naan,2026-05,77,Roti & Paratha,45,3465
+Butter Naan,2026-06,79,Roti & Paratha,45,3555
+Butter Naan,2026-07,61,Roti & Paratha,45,2745
+Butter Naan,2026-08,65,Roti & Paratha,45,2925
+Butter Naan,2026-09,62,Roti & Paratha,45,2790
+Butter Naan,2026-10,71,Roti & Paratha,45,3195
+Butter Naan,2026-11,84,Roti & Paratha,45,3780
+Triple Rice,2025-12,2,Specials (added),400,800
+Triple Rice,2026-01,2,Specials (added),400,800
+Triple Rice,2026-02,3,Specials (added),400,1200
+Triple Rice,2026-03,1,Specials (added),400,400
+Triple Rice,2026-04,4,Specials (added),400,1600
+Triple Rice,2026-05,2,Specials (added),400,800
+Triple Rice,2026-06,0,Specials (added),400,0
+Triple Rice,2026-07,2,Specials (added),400,800
+Triple Rice,2026-08,4,Specials (added),400,1600
+Triple Rice,2026-09,1,Specials (added),400,400
+Triple Rice,2026-10,2,Specials (added),400,800
+Triple Rice,2026-11,4,Specials (added),400,1600
+Mughlai Kabab,2025-12,2,Specials (added),350,700
+Mughlai Kabab,2026-01,4,Specials (added),350,1400
+Mughlai Kabab,2026-02,2,Specials (added),350,700
+Mughlai Kabab,2026-03,5,Specials (added),350,1750
+Mughlai Kabab,2026-04,2,Specials (added),350,700
+Mughlai Kabab,2026-05,3,Specials (added),350,1050
+Mughlai Kabab,2026-06,1,Specials (added),350,350
+Mughlai Kabab,2026-07,2,Specials (added),350,700
+Mughlai Kabab,2026-08,3,Specials (added),350,1050
+Mughlai Kabab,2026-09,4,Specials (added),350,1400
+Mughlai Kabab,2026-10,2,Specials (added),350,700
+Mughlai Kabab,2026-11,2,Specials (added),350,700

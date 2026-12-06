@@ -1,0 +1,218 @@
+item,category,cost_group,price,cost_ratio
+Aloo Puri (4 Pc),Breakfast,Grocery & Raw Materials,50,0.35
+Chole Puri (4 Pc),Breakfast,Grocery & Raw Materials,60,0.35
+Chole Bhature (2 Pc),Breakfast,Grocery & Raw Materials,60,0.35
+Aloo Paratha,Breakfast,Grocery & Raw Materials,40,0.35
+Aloo Pyaz Paratha,Breakfast,Grocery & Raw Materials,45,0.35
+Gobhi Paratha,Breakfast,Grocery & Raw Materials,50,0.35
+Mix Paratha,Breakfast,Grocery & Raw Materials,60,0.35
+Paneer Paratha,Breakfast,Grocery & Raw Materials,70,0.35
+Poha,Breakfast,Grocery & Raw Materials,40,0.35
+Upma,Breakfast,Grocery & Raw Materials,50,0.35
+Bun Maska,Breakfast,Grocery & Raw Materials,25,0.35
+Bun Maska Jam,Breakfast,Grocery & Raw Materials,30,0.35
+Bread Toast (2 Pc),Breakfast,Grocery & Raw Materials,25,0.35
+Bread Toast Jam (2 Pc),Breakfast,Grocery & Raw Materials,30,0.35
+Veg Sandwich,Breakfast,Grocery & Raw Materials,50,0.35
+Veg Grilled Sandwich,Breakfast,Grocery & Raw Materials,70,0.35
+Paneer Grilled Sandwich,Breakfast,Grocery & Raw Materials,90,0.35
+Chicken Sandwich,Breakfast,Grocery & Raw Materials,100,0.35
+Bread Omelette,Breakfast,Grocery & Raw Materials,50,0.35
+Tea,Tea & Coffee,Beverages & Dairy,15,0.25
+Black Tea,Tea & Coffee,Beverages & Dairy,15,0.25
+Masala Tea,Tea & Coffee,Beverages & Dairy,20,0.25
+Lemon Tea,Tea & Coffee,Beverages & Dairy,15,0.25
+Green Tea,Tea & Coffee,Beverages & Dairy,20,0.25
+Hot Coffee,Tea & Coffee,Beverages & Dairy,20,0.25
+Cold Coffee (Ice),Tea & Coffee,Beverages & Dairy,60,0.25
+Cold Coffee (Ice Cream),Tea & Coffee,Beverages & Dairy,80,0.25
+Chocolate Coffee,Tea & Coffee,Beverages & Dairy,90,0.25
+Banana Shake,Shakes,Beverages & Dairy,50,0.38
+Strawberry Shake,Shakes,Beverages & Dairy,60,0.38
+Mango Shake,Shakes,Beverages & Dairy,60,0.38
+Chocolate Shake,Shakes,Beverages & Dairy,70,0.38
+Oreo Shake,Shakes,Beverages & Dairy,80,0.38
+Orange Juice,Juices,Beverages & Dairy,50,0.4
+Pineapple Juice,Juices,Beverages & Dairy,50,0.4
+Apple Juice,Juices,Beverages & Dairy,60,0.4
+Mixed Fruit Juice,Juices,Beverages & Dairy,60,0.4
+Pomegranate Juice,Juices,Beverages & Dairy,60,0.4
+Virgin Mojito,Mocktails,Beverages & Dairy,100,0.3
+Blue Lagoon,Mocktails,Beverages & Dairy,120,0.3
+Aloo Tikki Burger,Burgers,Grocery & Raw Materials,40,0.38
+Aloo Tikki Cheese Burger,Burgers,Grocery & Raw Materials,50,0.38
+Veg Burger,Burgers,Grocery & Raw Materials,40,0.38
+Chicken Burger,Burgers,Grocery & Raw Materials,70,0.38
+Cheese Chicken Burger,Burgers,Grocery & Raw Materials,80,0.38
+French Fries,Snacks,Grocery & Raw Materials,50,0.33
+Peri Peri French Fries,Snacks,Grocery & Raw Materials,60,0.33
+Cheese Loaded Fries,Snacks,Grocery & Raw Materials,70,0.33
+Chilli Potato,Snacks,Grocery & Raw Materials,60,0.33
+Veg Manchurian (Dry),Snacks,Grocery & Raw Materials,70,0.33
+Veg Manchurian (Gravy),Snacks,Grocery & Raw Materials,80,0.33
+Chilli Paneer (Dry/Gravy),Snacks,Grocery & Raw Materials,120,0.33
+Classic Pizza,Pizza,Grocery & Raw Materials,99,0.4
+Farm Fresh Pizza,Pizza,Grocery & Raw Materials,129,0.4
+Tandoori Paneer Pizza,Pizza,Grocery & Raw Materials,139,0.4
+Margherita Pizza,Pizza,Grocery & Raw Materials,139,0.4
+Cheese Loaded Veg Pizza,Pizza,Grocery & Raw Materials,159,0.4
+TOUR Special Pizza,Pizza,Grocery & Raw Materials,199,0.4
+Aloo Pakoda,Pakoda,Grocery & Raw Materials,50,0.3
+Pyaz Pakoda,Pakoda,Grocery & Raw Materials,50,0.3
+Mix Veg Pakoda,Pakoda,Grocery & Raw Materials,60,0.3
+Paneer Pakoda,Pakoda,Grocery & Raw Materials,100,0.3
+Plain Maggie,Maggie,Grocery & Raw Materials,40,0.3
+Veg Maggie,Maggie,Grocery & Raw Materials,50,0.3
+Paneer Maggie,Maggie,Grocery & Raw Materials,60,0.3
+Egg Maggie,Maggie,Grocery & Raw Materials,70,0.3
+Chicken Maggie,Maggie,Grocery & Raw Materials,90,0.3
+Cheese Corn Maggie,Maggie,Grocery & Raw Materials,70,0.3
+Peanut Masala,Extras,Grocery & Raw Materials,50,0.3
+Chana Kolhapuri,Extras,Grocery & Raw Materials,50,0.3
+Dry Papad,Extras,Grocery & Raw Materials,10,0.3
+Fry Papad,Extras,Grocery & Raw Materials,15,0.3
+Masala Papad,Extras,Grocery & Raw Materials,35,0.3
+Veg Roll,Rolls,Grocery & Raw Materials,40,0.35
+Paneer Roll,Rolls,Grocery & Raw Materials,60,0.35
+Egg Roll,Rolls,Grocery & Raw Materials,60,0.35
+Chicken Roll,Rolls,Grocery & Raw Materials,80,0.35
+Veg Noodles,Noodles,Grocery & Raw Materials,40,0.32
+Veg Hakka Noodles,Noodles,Grocery & Raw Materials,50,0.32
+Paneer Noodles,Noodles,Grocery & Raw Materials,60,0.32
+Veg Chilli Garlic Noodles,Noodles,Grocery & Raw Materials,50,0.32
+Schezwan Noodles,Noodles,Grocery & Raw Materials,50,0.32
+Egg Noodles,Noodles,Grocery & Raw Materials,60,0.32
+Chicken Noodles,Noodles,Grocery & Raw Materials,70,0.32
+Chilli Garlic Chicken Noodles,Noodles,Grocery & Raw Materials,70,0.32
+Schezwan Chicken Noodles,Noodles,Grocery & Raw Materials,70,0.32
+Veg Fried Rice,Fried Rice,Grocery & Raw Materials,50,0.33
+Paneer Fried Rice,Fried Rice,Grocery & Raw Materials,70,0.33
+Schezwan Fried Rice,Fried Rice,Grocery & Raw Materials,50,0.33
+Egg Fried Rice,Fried Rice,Grocery & Raw Materials,60,0.33
+Chicken Fried Rice,Fried Rice,Grocery & Raw Materials,80,0.33
+Schezwan Chicken Fried Rice,Fried Rice,Grocery & Raw Materials,80,0.33
+Veg Manchow Soup,Soup,Grocery & Raw Materials,50,0.3
+Tomato Soup,Soup,Grocery & Raw Materials,50,0.3
+Creamy Soup,Soup,Grocery & Raw Materials,60,0.3
+TOUR Special Soup,Soup,Grocery & Raw Materials,70,0.3
+Chicken Soup,Soup,Grocery & Raw Materials,70,0.3
+Chicken Fry,Non-Veg Starters,Meat & Eggs,80,0.4
+Chicken Roast,Non-Veg Starters,Meat & Eggs,100,0.4
+Chicken 65,Non-Veg Starters,Meat & Eggs,100,0.4
+Chicken Lollipop,Non-Veg Starters,Meat & Eggs,120,0.4
+Chilli Chicken (Dry),Non-Veg Starters,Meat & Eggs,120,0.4
+Chilli Chicken (Gravy),Non-Veg Starters,Meat & Eggs,130,0.4
+Plain Rice,Rice,Grocery & Raw Materials,50,0.3
+Jeera Rice,Rice,Grocery & Raw Materials,60,0.3
+Masala Rice,Rice,Grocery & Raw Materials,60,0.3
+Matar Pulao,Rice,Grocery & Raw Materials,70,0.3
+Curd Rice,Rice,Grocery & Raw Materials,80,0.3
+Veg Pulao,Rice,Grocery & Raw Materials,80,0.3
+TOUR Special Rice,Rice,Grocery & Raw Materials,100,0.3
+Veg Biryani,Veg Biryani,Grocery & Raw Materials,80,0.35
+Paneer Biryani,Veg Biryani,Grocery & Raw Materials,100,0.35
+Egg Biryani,Non-Veg Biryani,Meat & Eggs,80,0.42
+Hyderabadi Chicken Biryani,Non-Veg Biryani,Meat & Eggs,90,0.42
+Kolkata Chicken Biryani,Non-Veg Biryani,Meat & Eggs,100,0.42
+Kolhapuri Chicken Biryani,Non-Veg Biryani,Meat & Eggs,90,0.42
+TOUR Special Mutton Biryani,Non-Veg Biryani,Meat & Eggs,160,0.42
+Plain Curd,Raita,Beverages & Dairy,30,0.3
+Bundi Raita,Raita,Beverages & Dairy,40,0.3
+Veg Raita,Raita,Beverages & Dairy,45,0.3
+Cucumber Raita,Raita,Beverages & Dairy,40,0.3
+Fruit Raita,Raita,Beverages & Dairy,60,0.3
+Plain Dal (Half),Dal,Grocery & Raw Materials,60,0.3
+Plain Dal (Full),Dal,Grocery & Raw Materials,100,0.3
+Dal Fry (Half),Dal,Grocery & Raw Materials,70,0.3
+Dal Fry (Full),Dal,Grocery & Raw Materials,120,0.3
+Dal Tadka (Half),Dal,Grocery & Raw Materials,80,0.3
+Dal Tadka (Full),Dal,Grocery & Raw Materials,140,0.3
+Dal Butter Fry (Half),Dal,Grocery & Raw Materials,80,0.3
+Dal Butter Fry (Full),Dal,Grocery & Raw Materials,140,0.3
+Dal Makhani (Half),Dal,Grocery & Raw Materials,90,0.3
+Dal Makhani (Full),Dal,Grocery & Raw Materials,160,0.3
+TOUR Special Dal (Half),Dal,Grocery & Raw Materials,100,0.3
+TOUR Special Dal (Full),Dal,Grocery & Raw Materials,180,0.3
+Aloo Jeera (Half),Veg Sabji,Grocery & Raw Materials,60,0.3
+Aloo Jeera (Full),Veg Sabji,Grocery & Raw Materials,100,0.3
+Aloo Matar (Half),Veg Sabji,Grocery & Raw Materials,70,0.3
+Aloo Matar (Full),Veg Sabji,Grocery & Raw Materials,110,0.3
+Aloo Shimla (Half),Veg Sabji,Grocery & Raw Materials,70,0.3
+Aloo Shimla (Full),Veg Sabji,Grocery & Raw Materials,110,0.3
+Sev Tamatar (Half),Veg Sabji,Grocery & Raw Materials,80,0.3
+Sev Tamatar (Full),Veg Sabji,Grocery & Raw Materials,140,0.3
+Doodh Sev Bhaji (Half),Veg Sabji,Grocery & Raw Materials,80,0.3
+Doodh Sev Bhaji (Full),Veg Sabji,Grocery & Raw Materials,140,0.3
+Mix Veg (Half),Veg Sabji,Grocery & Raw Materials,100,0.3
+Mix Veg (Full),Veg Sabji,Grocery & Raw Materials,180,0.3
+Veg Jhalfrezi (Half),Veg Sabji,Grocery & Raw Materials,110,0.3
+Veg Jhalfrezi (Full),Veg Sabji,Grocery & Raw Materials,190,0.3
+Veg Kolhapuri (Half),Veg Sabji,Grocery & Raw Materials,110,0.3
+Veg Kolhapuri (Full),Veg Sabji,Grocery & Raw Materials,190,0.3
+Mushroom Masala (Half),Veg Sabji,Grocery & Raw Materials,100,0.3
+Mushroom Masala (Full),Veg Sabji,Grocery & Raw Materials,180,0.3
+Matar Mushroom (Half),Veg Sabji,Grocery & Raw Materials,110,0.3
+Matar Mushroom (Full),Veg Sabji,Grocery & Raw Materials,190,0.3
+Matar Paneer (Half),Paneer Sabji,Grocery & Raw Materials,110,0.42
+Matar Paneer (Full),Paneer Sabji,Grocery & Raw Materials,200,0.42
+Shahi Paneer (Half),Paneer Sabji,Grocery & Raw Materials,150,0.42
+Shahi Paneer (Full),Paneer Sabji,Grocery & Raw Materials,260,0.42
+Kadai Paneer (Half),Paneer Sabji,Grocery & Raw Materials,120,0.42
+Kadai Paneer (Full),Paneer Sabji,Grocery & Raw Materials,220,0.42
+Paneer Masala (Half),Paneer Sabji,Grocery & Raw Materials,120,0.42
+Paneer Masala (Full),Paneer Sabji,Grocery & Raw Materials,220,0.42
+Paneer Butter Masala (Half),Paneer Sabji,Grocery & Raw Materials,140,0.42
+Paneer Butter Masala (Full),Paneer Sabji,Grocery & Raw Materials,250,0.42
+Paneer Lababdar (Half),Paneer Sabji,Grocery & Raw Materials,140,0.42
+Paneer Lababdar (Full),Paneer Sabji,Grocery & Raw Materials,250,0.42
+Paneer Do Pyaza (Half),Paneer Sabji,Grocery & Raw Materials,130,0.42
+Paneer Do Pyaza (Full),Paneer Sabji,Grocery & Raw Materials,230,0.42
+Palak Paneer (Half),Paneer Sabji,Grocery & Raw Materials,130,0.42
+Palak Paneer (Full),Paneer Sabji,Grocery & Raw Materials,230,0.42
+TOUR Special Paneer,Paneer Sabji,Grocery & Raw Materials,200,0.42
+Egg Bhurji (Half),Egg Dishes,Meat & Eggs,40,0.35
+Egg Bhurji (Full),Egg Dishes,Meat & Eggs,80,0.35
+Egg Curry (Half),Egg Dishes,Meat & Eggs,70,0.35
+Egg Curry (Full),Egg Dishes,Meat & Eggs,120,0.35
+Egg Masala (Half),Egg Dishes,Meat & Eggs,80,0.35
+Egg Masala (Full),Egg Dishes,Meat & Eggs,130,0.35
+Egg Ghotala Curry (Half),Egg Dishes,Meat & Eggs,70,0.35
+Egg Ghotala Curry (Full),Egg Dishes,Meat & Eggs,120,0.35
+Chicken Curry (Desi Style) (Half),Chicken Main Course,Meat & Eggs,100,0.4
+Chicken Curry (Desi Style) (Full),Chicken Main Course,Meat & Eggs,180,0.4
+Chicken Curry (Hotel Style) (Half),Chicken Main Course,Meat & Eggs,110,0.4
+Chicken Curry (Hotel Style) (Full),Chicken Main Course,Meat & Eggs,200,0.4
+Masala Chicken (Half),Chicken Main Course,Meat & Eggs,110,0.4
+Masala Chicken (Full),Chicken Main Course,Meat & Eggs,200,0.4
+Butter Chicken Masala (Half),Chicken Main Course,Meat & Eggs,130,0.4
+Butter Chicken Masala (Full),Chicken Main Course,Meat & Eggs,250,0.4
+Kadhai Chicken (Half),Chicken Main Course,Meat & Eggs,130,0.4
+Kadhai Chicken (Full),Chicken Main Course,Meat & Eggs,250,0.4
+Chicken Kolhapuri (Half),Chicken Main Course,Meat & Eggs,130,0.4
+Chicken Kolhapuri (Full),Chicken Main Course,Meat & Eggs,250,0.4
+Chicken Do Pyaza (Half),Chicken Main Course,Meat & Eggs,130,0.4
+Chicken Do Pyaza (Full),Chicken Main Course,Meat & Eggs,250,0.4
+Chicken Rogan Josh (Half),Chicken Main Course,Meat & Eggs,140,0.4
+Chicken Rogan Josh (Full),Chicken Main Course,Meat & Eggs,260,0.4
+TOUR Special Handi Chicken,Chicken Main Course,Meat & Eggs,220,0.4
+Mutton Curry (Half),Mutton Main Course,Meat & Eggs,150,0.5
+Mutton Curry (Full),Mutton Main Course,Meat & Eggs,280,0.5
+Mutton Masala (Half),Mutton Main Course,Meat & Eggs,150,0.5
+Mutton Masala (Full),Mutton Main Course,Meat & Eggs,280,0.5
+Mutton Do-Pyaza (Half),Mutton Main Course,Meat & Eggs,160,0.5
+Mutton Do-Pyaza (Full),Mutton Main Course,Meat & Eggs,300,0.5
+Mutton Rogan Josh (Half),Mutton Main Course,Meat & Eggs,160,0.5
+Mutton Rogan Josh (Full),Mutton Main Course,Meat & Eggs,300,0.5
+TOUR Special Handi Mutton,Mutton Main Course,Meat & Eggs,280,0.5
+TOUR Special Nawabi Mutton (Half),Mutton Main Course,Meat & Eggs,250,0.5
+TOUR Special Nawabi Mutton (Full),Mutton Main Course,Meat & Eggs,480,0.5
+Tawa Roti,Roti & Paratha,Grocery & Raw Materials,8,0.3
+Tawa Butter Roti,Roti & Paratha,Grocery & Raw Materials,10,0.3
+Ghee Roti,Roti & Paratha,Grocery & Raw Materials,12,0.3
+Plain Paratha,Roti & Paratha,Grocery & Raw Materials,20,0.3
+Malabar Paratha (Lachcha),Roti & Paratha,Grocery & Raw Materials,40,0.3
+Missi Roti,Roti & Paratha,Grocery & Raw Materials,35,0.3
+Plain Naan,Roti & Paratha,Grocery & Raw Materials,40,0.3
+Butter Naan,Roti & Paratha,Grocery & Raw Materials,45,0.3
+Triple Rice,Specials (added),Meat & Eggs,400,0.42
+Mughlai Kabab,Specials (added),Meat & Eggs,350,0.42
